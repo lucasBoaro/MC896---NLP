@@ -1,0 +1,5 @@
+estratégia,cobertura,acertos,acurácia,F1 macro
+Regras,41/108 (38%),33,0.805,0.777
+Regras + LR (etapa 2),80/108 (74%),62,0.775,0.763
+LLM,108/108 (100%),80,0.741,0.729
+Regras + LLM,108/108 (100%),77,0.713,0.696

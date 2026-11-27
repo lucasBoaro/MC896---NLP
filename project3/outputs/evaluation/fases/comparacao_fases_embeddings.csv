@@ -1,0 +1,8 @@
+estratégia,cobertura,acertos,acurácia,F1 macro
+Regras,41/108 (38%),33,0.805,0.777
+Regras + LR n-gramas (etapa 2),80/108 (74%),62,0.775,0.763
+Regras + LR MiniLM,82/108 (76%),52,0.634,0.595
+Regras + LR MiniLM + entidade/posição/vizinhos,101/108 (94%),67,0.663,0.651
+Regras + LR PubMedBERT,54/108 (50%),38,0.704,0.728
+Regras + LR PubMedBERT + entidade/posição/vizinhos,103/108 (95%),67,0.65,0.639
+LLM sozinho (Gemini),108/108 (100%),80,0.741,0.729
