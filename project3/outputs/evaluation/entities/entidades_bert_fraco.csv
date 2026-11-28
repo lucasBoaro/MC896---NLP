@@ -1,0 +1,110 @@
+﻿case_id,type,mention_text,start,end,fonte
+PMC4835621_01,Symptom,rash,112,116,bert_fraco
+PMC4835621_01,Symptom,fatigue,231,238,bert_fraco
+PMC4835621_01,Condition,hypertension,659,671,bert_fraco
+PMC4835621_01,Exam,Physical Examination,894,914,bert_fraco
+PMC4835621_01,Exam,physical examination,1056,1076,bert_fraco
+PMC4835621_01,Exam,physical examination,1165,1185,bert_fraco
+PMC4835621_01,Exam,CT,1534,1536,bert_fraco
+PMC4835621_01,Exam,biopsy,2311,2317,bert_fraco
+PMC4835621_01,Exam,computed tomography,2612,2631,bert_fraco
+PMC4835621_01,Exam,CT,2773,2775,bert_fraco
+PMC4835621_01,Condition,gastritis,3403,3412,bert_fraco
+PMC4835621_01,Exam,biopsy,3422,3428,bert_fraco
+PMC4835621_01,Condition,gastritis,3459,3468,bert_fraco
+PMC4835621_01,Exam,Colonoscopy,3528,3539,bert_fraco
+PMC4835621_01,Treatment,omeprazole,3651,3661,bert_fraco
+PMC9529523_01,Condition,SLE,208,211,bert_fraco
+PMC9529523_01,Exam,transthoracic echocardiogram,375,403,bert_fraco
+PMC9529523_01,Exam,physical examination,1465,1485,bert_fraco
+PMC9529523_01,Treatment,hydroxychloroquine,1676,1694,bert_fraco
+PMC9529523_01,Symptom,weight loss,2012,2023,bert_fraco
+PMC9529523_01,Exam,physical examination,2059,2079,bert_fraco
+PMC9529523_01,Symptom,rash,2128,2132,bert_fraco
+PMC9529523_01,Treatment,hydroxychloroquine,2378,2396,bert_fraco
+PMC9529523_01,Condition,SLE,2424,2427,bert_fraco
+PMC9529523_01,Treatment,hydroxychloroquine,2446,2464,bert_fraco
+PMC9529523_01,Treatment,hydroxychloroquine,2592,2610,bert_fraco
+PMC9529523_01,Condition,kidney injury,2680,2693,bert_fraco
+PMC9529523_01,Exam,biopsy,2755,2761,bert_fraco
+PMC9529523_01,Condition,hypertension,2830,2842,bert_fraco
+PMC9529523_01,Exam,computed tomography,3180,3199,bert_fraco
+PMC9529523_01,Condition,chronic kidney injury,3341,3362,bert_fraco
+PMC9529523_01,Condition,hypertension,3684,3696,bert_fraco
+PMC9529523_01,Exam,transthoracic echocardiography,3772,3802,bert_fraco
+PMC9529523_01,Exam,magnetic resonance imaging,3856,3882,bert_fraco
+PMC9529523_01,Symptom,shortness of breath,4038,4057,bert_fraco
+PMC9529523_01,Symptom,dyspnea,4062,4069,bert_fraco
+PMC9529523_01,Exam,Electrocardiogram,4327,4344,bert_fraco
+PMC9529523_01,Exam,transthoracic echocardiogram,4418,4446,bert_fraco
+PMC9529523_01,Exam,biopsy,4733,4739,bert_fraco
+PMC9529523_01,Exam,biopsy,4814,4820,bert_fraco
+PMC9529523_01,Treatment,hydroxychloroquine,4988,5006,bert_fraco
+PMC9529523_01,Treatment,hydroxychloroquine,5064,5082,bert_fraco
+PMC9529523_01,Exam,biopsy,5118,5124,bert_fraco
+PMC9529523_01,Treatment,Hydroxychloroquine,5126,5144,bert_fraco
+PMC9529523_01,Treatment,prednisone,5223,5233,bert_fraco
+PMC3950436_01,Symptom,shortness of breath,340,359,bert_fraco
+PMC3950436_01,Symptom,dysphagia,383,392,bert_fraco
+PMC3950436_01,Treatment,chemotherapy,757,769,bert_fraco
+PMC3950436_01,Exam,electrocardiogram,2151,2168,bert_fraco
+PMC3950436_01,Exam,ultrasound,2316,2326,bert_fraco
+PMC4630775_01,Treatment,cesarean delivery,72,89,bert_fraco
+PMC2700431_01,Condition,pneumothorax,437,449,bert_fraco
+PMC2700431_01,Condition,aspiration pneumonia,1615,1635,bert_fraco
+PMC3557982_01,Condition,pneumonia,2260,2269,bert_fraco
+PMC3557982_01,Condition,Pneumonia,2441,2450,bert_fraco
+PMC4310058_01,Exam,computed tomography,812,831,bert_fraco
+PMC4310058_01,Exam,magnetic resonance,960,978,bert_fraco
+PMC4310058_01,Exam,pathology,2529,2538,bert_fraco
+PMC10521634_01,Symptom,diarrhea,475,483,bert_fraco
+PMC10521634_01,Symptom,fever,506,511,bert_fraco
+PMC10521634_01,Symptom,abdominal pain,517,531,bert_fraco
+PMC10521634_01,Exam,colonoscopy,566,577,bert_fraco
+PMC10521634_01,Exam,colonoscopy,1408,1419,bert_fraco
+PMC10521634_01,Exam,CT scan,1685,1692,bert_fraco
+PMC10521634_01,Treatment,splenectomy,1849,1860,bert_fraco
+PMC10521634_01,Treatment,splenectomy,2338,2349,bert_fraco
+PMC10521634_01,Exam,CT scan,2805,2812,bert_fraco
+PMC10521634_01,Exam,endoscopy,2911,2920,bert_fraco
+PMC11368112_01,Symptom,chest tightness,43,58,bert_fraco
+PMC11368112_01,Symptom,fever,63,68,bert_fraco
+PMC11368112_01,Condition,hypertension,232,244,bert_fraco
+PMC11368112_01,Symptom,dyspnea,287,294,bert_fraco
+PMC11368112_01,Symptom,fever,323,328,bert_fraco
+PMC11368112_01,Symptom,chills,333,339,bert_fraco
+PMC11368112_01,Exam,physical examination,345,365,bert_fraco
+PMC11368112_01,Exam,ultrasound,597,607,bert_fraco
+PMC11368112_01,Exam,ECG,743,746,bert_fraco
+PMC11368112_01,Symptom,chills,1152,1158,bert_fraco
+PMC11368112_01,Treatment,meropenem,1223,1232,bert_fraco
+PMC11368112_01,Treatment,linezolid,1237,1246,bert_fraco
+PMC11368112_01,Symptom,fever,1252,1257,bert_fraco
+PMC11368112_01,Symptom,fever,1422,1427,bert_fraco
+PMC11368112_01,Exam,echocardiogram,1574,1588,bert_fraco
+PMC11368112_01,Exam,Physical examination,2232,2252,bert_fraco
+PMC11368112_01,Symptom,rashes,2394,2400,bert_fraco
+PMC11368112_01,Exam,biopsy,2548,2554,bert_fraco
+PMC11368112_01,Exam,pathology,2734,2743,bert_fraco
+PMC11368112_01,Exam,ultrasonography,2780,2795,bert_fraco
+PMC11368112_01,Treatment,methylprednisolone,2942,2960,bert_fraco
+PMC11722600_01,Treatment,cesarean section,39,55,bert_fraco
+PMC11722600_01,Symptom,abdominal pain,110,124,bert_fraco
+PMC11722600_01,Exam,Physical examination,333,353,bert_fraco
+PMC11722600_01,Symptom,abdominal pain,363,377,bert_fraco
+PMC11722600_01,Exam,ultrasound,817,827,bert_fraco
+PMC11722600_01,Exam,CT,892,894,bert_fraco
+PMC11722600_02,Treatment,cesarean sections,109,126,bert_fraco
+PMC11722600_02,Symptom,abdominal pain,234,248,bert_fraco
+PMC11722600_02,Symptom,abdominal pain,416,430,bert_fraco
+PMC11722600_02,Exam,Physical examination,432,452,bert_fraco
+PMC11722600_02,Symptom,abdominal pain,460,474,bert_fraco
+PMC11722600_02,Exam,Laboratory tests,645,661,bert_fraco
+PMC11722600_02,Condition,leukocytosis,672,684,bert_fraco
+PMC11722600_02,Exam,CT,855,857,bert_fraco
+PMC11722600_02,Symptom,fever,1186,1191,bert_fraco
+PMC11722600_02,Symptom,abdominal pain,1203,1217,bert_fraco
+PMC11722600_02,Exam,laparoscopy,1289,1300,bert_fraco
+PMC11722600_02,Exam,CT,1822,1824,bert_fraco
+PMC11722600_02,Exam,CT,1985,1987,bert_fraco
+PMC11722600_02,Exam,Histopathological examination,2657,2686,bert_fraco

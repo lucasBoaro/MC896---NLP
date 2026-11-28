@@ -2,6 +2,8 @@
 # A etapa 3 reaproveita o código da etapa 2 (project2/src), que usa numpy, scipy e scikit-learn.
 google-genai          # cliente da API do Gemini (notebooks com LLM)
 sentence-transformers # embeddings de frase (MiniLM e PubMedBERT)
+transformers          # BiomedBERT para entidades
+torch
 pandas
 scikit-learn
 matplotlib

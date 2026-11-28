@@ -1,0 +1,756 @@
+﻿case_id,type,mention_text,start,end,fonte
+PMC4835621_01,Symptom,rash,112,116,bert_maccrobat
+PMC4835621_01,Symptom,headaches,191,200,bert_maccrobat
+PMC4835621_01,Symptom,fatigue,231,238,bert_maccrobat
+PMC4835621_01,Symptom,malaise,243,250,bert_maccrobat
+PMC4835621_01,Symptom,fever,300,305,bert_maccrobat
+PMC4835621_01,Symptom,loss of weight,470,484,bert_maccrobat
+PMC4835621_01,Symptom,night sweats,486,498,bert_maccrobat
+PMC4835621_01,Symptom,hematuria,500,509,bert_maccrobat
+PMC4835621_01,Symptom,diarrhea,511,519,bert_maccrobat
+PMC4835621_01,Symptom,nausea,521,527,bert_maccrobat
+PMC4835621_01,Symptom,vomiting,532,540,bert_maccrobat
+PMC4835621_01,Symptom,tarry stool,570,581,bert_maccrobat
+PMC4835621_01,Symptom,epistaxis,593,602,bert_maccrobat
+PMC4835621_01,Condition,hypertension,659,671,bert_maccrobat
+PMC4835621_01,Condition,osteoporosis,676,688,bert_maccrobat
+PMC4835621_01,Treatment,calcium channel blocker,731,754,bert_maccrobat
+PMC4835621_01,Treatment,hydrochlorothiazide,759,778,bert_maccrobat
+PMC4835621_01,Treatment,vitamin D,783,792,bert_maccrobat
+PMC4835621_01,Treatment,calcium supplementation,798,821,bert_maccrobat
+PMC4835621_01,Exam,Physical Examination,894,914,bert_maccrobat
+PMC4835621_01,Exam,Laboratory Workup,919,936,bert_maccrobat
+PMC4835621_01,Exam,vital signs,952,963,bert_maccrobat
+PMC4835621_01,Symptom,fever,985,990,bert_maccrobat
+PMC4835621_01,Symptom,in,1012,1014,bert_maccrobat
+PMC4835621_01,Symptom,distress,1015,1023,bert_maccrobat
+PMC4835621_01,Symptom,jaundice,1041,1049,bert_maccrobat
+PMC4835621_01,Exam,physical examination,1056,1076,bert_maccrobat
+PMC4835621_01,Symptom,petechiae,1087,1096,bert_maccrobat
+PMC4835621_01,Exam,physical examination,1165,1185,bert_maccrobat
+PMC4835621_01,Symptom,hepato-,1251,1258,bert_maccrobat
+PMC4835621_01,Symptom,splenomegaly,1262,1274,bert_maccrobat
+PMC4835621_01,Symptom,melena,1292,1298,bert_maccrobat
+PMC4835621_01,Symptom,hematochezia,1302,1314,bert_maccrobat
+PMC4835621_01,Exam,rectal exam,1328,1339,bert_maccrobat
+PMC4835621_01,Exam,neurological evaluation,1349,1372,bert_maccrobat
+PMC4835621_01,Symptom,nerve,1486,1491,bert_maccrobat
+PMC4835621_01,Symptom,palsy,1492,1497,bert_maccrobat
+PMC4835621_01,Exam,CT,1534,1536,bert_maccrobat
+PMC4835621_01,Symptom,bleeding,1567,1575,bert_maccrobat
+PMC4835621_01,Exam,Laboratory diagnostic tests,1577,1604,bert_maccrobat
+PMC4835621_01,Exam,white blood cell count,1616,1638,bert_maccrobat
+PMC4835621_01,Exam,hemoglobin,1684,1694,bert_maccrobat
+PMC4835621_01,Exam,mean corpuscular volume,1715,1738,bert_maccrobat
+PMC4835621_01,Exam,MVC,1740,1743,bert_maccrobat
+PMC4835621_01,Exam,reticulocyte count,1767,1785,bert_maccrobat
+PMC4835621_01,Exam,Thrombocytes,1795,1807,bert_maccrobat
+PMC4835621_01,Symptom,Schistocytes,1840,1852,bert_maccrobat
+PMC4835621_01,Symptom,spherocytes,1857,1868,bert_maccrobat
+PMC4835621_01,Exam,smear,1909,1914,bert_maccrobat
+PMC4835621_01,Exam,Coagulation functions,1916,1937,bert_maccrobat
+PMC4835621_01,Exam,fibrinogen,1942,1952,bert_maccrobat
+PMC4835621_01,Exam,Blood chemistry,1984,1999,bert_maccrobat
+PMC4835621_01,Exam,creatinine,2016,2026,bert_maccrobat
+PMC4835621_01,Exam,liver function tests,2031,2051,bert_maccrobat
+PMC4835621_01,Exam,Lactate dehydrogenase,2053,2074,bert_maccrobat
+PMC4835621_01,Exam,LDH,2076,2079,bert_maccrobat
+PMC4835621_01,Exam,Serum,2115,2120,bert_maccrobat
+PMC4835621_01,Exam,haptoglobin,2121,2132,bert_maccrobat
+PMC4835621_01,Exam,Workup for,2162,2172,bert_maccrobat
+PMC4835621_01,Exam,autoantibodies,2173,2187,bert_maccrobat
+PMC4835621_01,Exam,Coombs test,2196,2207,bert_maccrobat
+PMC4835621_01,Exam,ADAMTS13 activity test,2223,2245,bert_maccrobat
+PMC4835621_01,Exam,ADAMTS13 antibodies,2278,2297,bert_maccrobat
+PMC4835621_01,Exam,biopsy,2311,2317,bert_maccrobat
+PMC4835621_01,Symptom,hypercellular,2340,2353,bert_maccrobat
+PMC4835621_01,Symptom,changes,2410,2417,bert_maccrobat
+PMC4835621_01,Condition,TTP,2452,2455,bert_maccrobat
+PMC4835621_01,Treatment,plasmapheresis,2496,2510,bert_maccrobat
+PMC4835621_01,Treatment,Steroid,2535,2542,bert_maccrobat
+PMC4835621_01,Condition,malignancy,2599,2609,bert_maccrobat
+PMC4835621_01,Exam,computed tomography,2612,2631,bert_maccrobat
+PMC4835621_01,Exam,CT,2633,2635,bert_maccrobat
+PMC4835621_01,Symptom,thickening,2708,2718,bert_maccrobat
+PMC4835621_01,Exam,PET CT,2769,2775,bert_maccrobat
+PMC4835621_01,Symptom,thickening,2824,2834,bert_maccrobat
+PMC4835621_01,Symptom,hypermetabolic,2862,2876,bert_maccrobat
+PMC4835621_01,Condition,process,2937,2944,bert_maccrobat
+PMC4835621_01,Exam,metabolic activity,2963,2981,bert_maccrobat
+PMC4835621_01,Treatment,rituximab treatment,2997,3016,bert_maccrobat
+PMC4835621_01,Exam,platelets count,3059,3074,bert_maccrobat
+PMC4835621_01,Symptom,improvement,3103,3114,bert_maccrobat
+PMC4835621_01,Condition,deep vein thrombosis,3163,3183,bert_maccrobat
+PMC4835621_01,Treatment,low molecular weight heparin,3203,3231,bert_maccrobat
+PMC4835621_01,Treatment,LMWH,3233,3237,bert_maccrobat
+PMC4835621_01,Exam,gastroduodenoscopy,3281,3299,bert_maccrobat
+PMC4835621_01,Symptom,normal,3313,3319,bert_maccrobat
+PMC4835621_01,Symptom,erosions,3341,3349,bert_maccrobat
+PMC4835621_01,Condition,gastritis,3403,3412,bert_maccrobat
+PMC4835621_01,Exam,biopsy,3422,3428,bert_maccrobat
+PMC4835621_01,Condition,gastritis,3459,3468,bert_maccrobat
+PMC4835621_01,Exam,pylori,3493,3499,bert_maccrobat
+PMC4835621_01,Condition,dysplasia,3517,3526,bert_maccrobat
+PMC4835621_01,Exam,Colonoscopy,3528,3539,bert_maccrobat
+PMC4835621_01,Treatment,triple-therapy,3615,3629,bert_maccrobat
+PMC4835621_01,Treatment,omeprazole,3651,3661,bert_maccrobat
+PMC4835621_01,Treatment,amoxicillin,3663,3674,bert_maccrobat
+PMC4835621_01,Treatment,clarithromycin,3680,3694,bert_maccrobat
+PMC4835621_01,Treatment,antibiotics,3721,3732,bert_maccrobat
+PMC4835621_01,Symptom,TTP,3741,3744,bert_maccrobat
+PMC4835621_01,Exam,platelets count,3759,3774,bert_maccrobat
+PMC4835621_01,Exam,reticulocytes count,3822,3841,bert_maccrobat
+PMC4835621_01,Exam,LDH,3846,3849,bert_maccrobat
+PMC4835621_01,Exam,haptoglobin,4023,4034,bert_maccrobat
+PMC4835621_01,Treatment,eradication therapy,4053,4072,bert_maccrobat
+PMC4835621_01,Symptom,well,4158,4162,bert_maccrobat
+PMC4835621_01,Symptom,complaints,4176,4186,bert_maccrobat
+PMC4835621_01,Exam,Blood count,4188,4199,bert_maccrobat
+PMC4835621_01,Exam,platelets,4204,4213,bert_maccrobat
+PMC4835621_01,Symptom,symptoms,4272,4280,bert_maccrobat
+PMC9529523_01,Condition,cardiomyopathy,83,97,bert_maccrobat
+PMC9529523_01,Exam,ejection fraction,108,125,bert_maccrobat
+PMC9529523_01,Condition,SLE,208,211,bert_maccrobat
+PMC9529523_01,Symptom,pain,306,310,bert_maccrobat
+PMC9529523_01,Symptom,ulcers,312,318,bert_maccrobat
+PMC9529523_01,Symptom,drainage,324,332,bert_maccrobat
+PMC9529523_01,Exam,evaluated,350,359,bert_maccrobat
+PMC9529523_01,Exam,echocardiogram,389,403,bert_maccrobat
+PMC9529523_01,Condition,infective endocarditis,429,451,bert_maccrobat
+PMC9529523_01,Exam,angiogram,475,484,bert_maccrobat
+PMC9529523_01,Symptom,microocclusion,502,516,bert_maccrobat
+PMC9529523_01,Symptom,flow,543,547,bert_maccrobat
+PMC9529523_01,Treatment,nitroglycerin,567,580,bert_maccrobat
+PMC9529523_01,Symptom,abscess,627,634,bert_maccrobat
+PMC9529523_01,Treatment,incision,645,653,bert_maccrobat
+PMC9529523_01,Treatment,drainage,658,666,bert_maccrobat
+PMC9529523_01,Treatment,amputation,695,705,bert_maccrobat
+PMC9529523_01,Exam,Laboratory testing,707,725,bert_maccrobat
+PMC9529523_01,Exam,Antinuclear Antibody,751,771,bert_maccrobat
+PMC9529523_01,Exam,ANA,773,776,bert_maccrobat
+PMC9529523_01,Exam,immunofluorescence assay,781,805,bert_maccrobat
+PMC9529523_01,Exam,IFA,807,810,bert_maccrobat
+PMC9529523_01,Exam,Chromatin,853,862,bert_maccrobat
+PMC9529523_01,Exam,SSA,864,867,bert_maccrobat
+PMC9529523_01,Exam,Smith,869,874,bert_maccrobat
+PMC9529523_01,Exam,U1-RNP antibodies,880,897,bert_maccrobat
+PMC9529523_01,Exam,IgG,912,915,bert_maccrobat
+PMC9529523_01,Exam,work up,951,958,bert_maccrobat
+PMC9529523_01,Exam,C3,973,975,bert_maccrobat
+PMC9529523_01,Exam,C4 complements,980,994,bert_maccrobat
+PMC9529523_01,Exam,anti-dsDNA,1009,1019,bert_maccrobat
+PMC9529523_01,Exam,anti-RNA polymerase III,1024,1047,bert_maccrobat
+PMC9529523_01,Exam,vasculitis workup,1053,1070,bert_maccrobat
+PMC9529523_01,Exam,antineutrophil cytoplasmic cntibodies,1088,1125,bert_maccrobat
+PMC9529523_01,Exam,ANCA,1127,1131,bert_maccrobat
+PMC9529523_01,Exam,antiproteinase-3,1134,1150,bert_maccrobat
+PMC9529523_01,Exam,PR3,1152,1155,bert_maccrobat
+PMC9529523_01,Exam,antimyeloperoxidase antibodies,1158,1188,bert_maccrobat
+PMC9529523_01,Exam,MPO,1190,1193,bert_maccrobat
+PMC9529523_01,Exam,cryoglobulins,1200,1213,bert_maccrobat
+PMC9529523_01,Exam,Antiphospholipid antibodies,1215,1242,bert_maccrobat
+PMC9529523_01,Exam,lupus anticoagulant,1253,1272,bert_maccrobat
+PMC9529523_01,Exam,anti-beta-2-glycoprotein,1274,1298,bert_maccrobat
+PMC9529523_01,Exam,anticardiolipin,1304,1319,bert_maccrobat
+PMC9529523_01,Exam,inflammatory markers,1334,1354,bert_maccrobat
+PMC9529523_01,Exam,erythrocyte sedimentation rate,1370,1400,bert_maccrobat
+PMC9529523_01,Exam,ESR,1402,1405,bert_maccrobat
+PMC9529523_01,Exam,C-reactive protein,1422,1440,bert_maccrobat
+PMC9529523_01,Exam,CRP,1442,1445,bert_maccrobat
+PMC9529523_01,Exam,physical examination,1465,1485,bert_maccrobat
+PMC9529523_01,Symptom,skin thickening,1498,1513,bert_maccrobat
+PMC9529523_01,Condition,scleroderma,1535,1546,bert_maccrobat
+PMC9529523_01,Condition,vasculitis,1595,1605,bert_maccrobat
+PMC9529523_01,Condition,systemic lupus erythematosus,1619,1647,bert_maccrobat
+PMC9529523_01,Treatment,hydroxychloroquine,1676,1694,bert_maccrobat
+PMC9529523_01,Treatment,mycophenolate mofetil,1754,1775,bert_maccrobat
+PMC9529523_01,Symptom,weight loss,2012,2023,bert_maccrobat
+PMC9529523_01,Exam,physical examination,2059,2079,bert_maccrobat
+PMC9529523_01,Symptom,alopecia,2099,2107,bert_maccrobat
+PMC9529523_01,Symptom,rash,2128,2132,bert_maccrobat
+PMC9529523_01,Exam,labs,2177,2181,bert_maccrobat
+PMC9529523_01,Exam,serum creatinine,2215,2231,bert_maccrobat
+PMC9529523_01,Exam,serologies,2285,2295,bert_maccrobat
+PMC9529523_01,Exam,C3,2307,2309,bert_maccrobat
+PMC9529523_01,Exam,ESR,2322,2325,bert_maccrobat
+PMC9529523_01,Exam,urine protein/creatinine,2337,2361,bert_maccrobat
+PMC9529523_01,Exam,hydroxychloroquine,2378,2396,bert_maccrobat
+PMC9529523_01,Condition,SLE,2424,2427,bert_maccrobat
+PMC9529523_01,Exam,ophthalmological exam,2498,2519,bert_maccrobat
+PMC9529523_01,Treatment,hydroxychloroquine,2592,2610,bert_maccrobat
+PMC9529523_01,Condition,kidney injury,2680,2693,bert_maccrobat
+PMC9529523_01,Exam,serologic profile,2712,2729,bert_maccrobat
+PMC9529523_01,Exam,biopsy,2755,2761,bert_maccrobat
+PMC9529523_01,Symptom,vascular changes,2787,2803,bert_maccrobat
+PMC9529523_01,Condition,malignant hypertension,2820,2842,bert_maccrobat
+PMC9529523_01,Condition,chronic,2847,2854,bert_maccrobat
+PMC9529523_01,Condition,thrombotic microangiopathy,2855,2881,bert_maccrobat
+PMC9529523_01,Condition,TMA,2883,2886,bert_maccrobat
+PMC9529523_01,Exam,testing,2897,2904,bert_maccrobat
+PMC9529523_01,Exam,pulmonary function testing,2916,2942,bert_maccrobat
+PMC9529523_01,Exam,forced vital capacity,2955,2976,bert_maccrobat
+PMC9529523_01,Exam,FVC,2978,2981,bert_maccrobat
+PMC9529523_01,Exam,forced expiratory volume 1,2991,3017,bert_maccrobat
+PMC9529523_01,Exam,FEV1,3019,3023,bert_maccrobat
+PMC9529523_01,Exam,FEV1/FVC,3037,3045,bert_maccrobat
+PMC9529523_01,Exam,diffusing capacity for carbon monoxide,3072,3110,bert_maccrobat
+PMC9529523_01,Exam,DLCO,3112,3116,bert_maccrobat
+PMC9529523_01,Exam,High-resolution computed tomography,3164,3199,bert_maccrobat
+PMC9529523_01,Exam,HRCT,3201,3205,bert_maccrobat
+PMC9529523_01,Condition,interstitial lung disease,3250,3275,bert_maccrobat
+PMC9529523_01,Condition,ILD,3277,3280,bert_maccrobat
+PMC9529523_01,Condition,sepsis,3321,3327,bert_maccrobat
+PMC9529523_01,Condition,kidney injury,3349,3362,bert_maccrobat
+PMC9529523_01,Condition,enteropathogenic E. coli,3376,3400,bert_maccrobat
+PMC9529523_01,Exam,workup,3426,3432,bert_maccrobat
+PMC9529523_01,Exam,ADAMTS 13 activity,3440,3458,bert_maccrobat
+PMC9529523_01,Exam,inhibitors,3464,3474,bert_maccrobat
+PMC9529523_01,Exam,NT-ProBNP,3485,3494,bert_maccrobat
+PMC9529523_01,Treatment,Mycophenolate mofetil,3506,3527,bert_maccrobat
+PMC9529523_01,Treatment,MMF,3529,3532,bert_maccrobat
+PMC9529523_01,Condition,lupus,3562,3567,bert_maccrobat
+PMC9529523_01,Condition,failure,3573,3580,bert_maccrobat
+PMC9529523_01,Symptom,to thrive,3581,3590,bert_maccrobat
+PMC9529523_01,Condition,TMA,3603,3606,bert_maccrobat
+PMC9529523_01,Treatment,ADAMSTS 13 inhibitor,3624,3644,bert_maccrobat
+PMC9529523_01,Exam,workup,3654,3660,bert_maccrobat
+PMC9529523_01,Condition,pulmonary hypertension,3674,3696,bert_maccrobat
+PMC9529523_01,Exam,ventilation-perfusion,3714,3735,bert_maccrobat
+PMC9529523_01,Exam,V/Q,3737,3740,bert_maccrobat
+PMC9529523_01,Exam,scan,3742,3746,bert_maccrobat
+PMC9529523_01,Symptom,abnormalities,3757,3770,bert_maccrobat
+PMC9529523_01,Exam,echocardiography,3786,3802,bert_maccrobat
+PMC9529523_01,Symptom,hypertrophy,3831,3842,bert_maccrobat
+PMC9529523_01,Exam,magnetic resonance imaging,3856,3882,bert_maccrobat
+PMC9529523_01,Exam,MRI,3884,3887,bert_maccrobat
+PMC9529523_01,Condition,infiltrative cardiomyopathy,3911,3938,bert_maccrobat
+PMC9529523_01,Treatment,antihypertensive regimen,3944,3968,bert_maccrobat
+PMC9529523_01,Symptom,shortness of breath,4038,4057,bert_maccrobat
+PMC9529523_01,Symptom,dyspnea,4062,4069,bert_maccrobat
+PMC9529523_01,Exam,HRCT,4094,4098,bert_maccrobat
+PMC9529523_01,Symptom,interstitial changes,4122,4142,bert_maccrobat
+PMC9529523_01,Symptom,pericardial,4166,4177,bert_maccrobat
+PMC9529523_01,Condition,effusion,4178,4186,bert_maccrobat
+PMC9529523_01,Treatment,mycophenolate mofetil,4268,4289,bert_maccrobat
+PMC9529523_01,Exam,Electrocardiogram,4327,4344,bert_maccrobat
+PMC9529523_01,Exam,EKG,4346,4349,bert_maccrobat
+PMC9529523_01,Symptom,sinus rhythm,4365,4377,bert_maccrobat
+PMC9529523_01,Symptom,QT prolongation,4383,4398,bert_maccrobat
+PMC9529523_01,Exam,QTc,4400,4403,bert_maccrobat
+PMC9529523_01,Exam,echocardiogram,4432,4446,bert_maccrobat
+PMC9529523_01,Exam,Left ventricular ejection fraction,4464,4498,bert_maccrobat
+PMC9529523_01,Exam,LVEF,4500,4504,bert_maccrobat
+PMC9529523_01,Treatment,pericardiocentesis,4514,4532,bert_maccrobat
+PMC9529523_01,Symptom,fluid,4568,4573,bert_maccrobat
+PMC9529523_01,Exam,cultures,4575,4583,bert_maccrobat
+PMC9529523_01,Exam,cytology,4589,4597,bert_maccrobat
+PMC9529523_01,Condition,malignancy,4642,4652,bert_maccrobat
+PMC9529523_01,Exam,C3,4654,4656,bert_maccrobat
+PMC9529523_01,Exam,C4,4668,4670,bert_maccrobat
+PMC9529523_01,Exam,catheterization,4697,4712,bert_maccrobat
+PMC9529523_01,Exam,biopsy,4733,4739,bert_maccrobat
+PMC9529523_01,Condition,pulmonary hypertension,4765,4787,bert_maccrobat
+PMC9529523_01,Exam,biopsy,4814,4820,bert_maccrobat
+PMC9529523_01,Condition,myocarditis,4843,4854,bert_maccrobat
+PMC9529523_01,Symptom,bodies,4895,4901,bert_maccrobat
+PMC9529523_01,Symptom,myelin figures,4907,4921,bert_maccrobat
+PMC9529523_01,Symptom,enlarged,4926,4934,bert_maccrobat
+PMC9529523_01,Condition,hydroxychloroquine,4988,5006,bert_maccrobat
+PMC9529523_01,Condition,cardiomyopathy,5015,5029,bert_maccrobat
+PMC9529523_01,Exam,electron microscopy,5033,5052,bert_maccrobat
+PMC9529523_01,Treatment,hydroxychloroquine,5064,5082,bert_maccrobat
+PMC9529523_01,Exam,biopsy,5118,5124,bert_maccrobat
+PMC9529523_01,Treatment,Hydroxychloroquine,5126,5144,bert_maccrobat
+PMC9529523_01,Treatment,MMF,5206,5209,bert_maccrobat
+PMC9529523_01,Treatment,prednisone,5223,5233,bert_maccrobat
+PMC9529523_01,Symptom,symptoms,5258,5266,bert_maccrobat
+PMC3950436_01,Symptom,tumor,71,76,bert_maccrobat
+PMC3950436_01,Treatment,tracheostomy,104,116,bert_maccrobat
+PMC3950436_01,Symptom,compromization,131,145,bert_maccrobat
+PMC3950436_01,Symptom,displacement of the,197,216,bert_maccrobat
+PMC3950436_01,Symptom,obstruction,229,240,bert_maccrobat
+PMC3950436_01,Symptom,extension,277,286,bert_maccrobat
+PMC3950436_01,Symptom,sleep apnea,327,338,bert_maccrobat
+PMC3950436_01,Symptom,shortness of breath,340,359,bert_maccrobat
+PMC3950436_01,Symptom,visual impairment,361,378,bert_maccrobat
+PMC3950436_01,Symptom,dysphagia,383,392,bert_maccrobat
+PMC3950436_01,Treatment,gastrostomy,403,414,bert_maccrobat
+PMC3950436_01,Treatment,enteral feeding,432,447,bert_maccrobat
+PMC3950436_01,Treatment,surgical intervention,497,518,bert_maccrobat
+PMC3950436_01,Treatment,chemo,543,548,bert_maccrobat
+PMC3950436_01,Treatment,radiotherapy,553,565,bert_maccrobat
+PMC3950436_01,Treatment,cannula,638,645,bert_maccrobat
+PMC3950436_01,Symptom,pain,677,681,bert_maccrobat
+PMC3950436_01,Exam,examination,689,700,bert_maccrobat
+PMC3950436_01,Symptom,exhausted,728,737,bert_maccrobat
+PMC3950436_01,Symptom,sclerosed,742,751,bert_maccrobat
+PMC3950436_01,Treatment,EMLA cream,812,822,bert_maccrobat
+PMC3950436_01,Symptom,dysphonia,1018,1027,bert_maccrobat
+PMC3950436_01,Treatment,cannulation,1115,1126,bert_maccrobat
+PMC3950436_01,Symptom,pain perception,1157,1172,bert_maccrobat
+PMC3950436_01,Treatment,sedation,1317,1325,bert_maccrobat
+PMC3950436_01,Exam,blood pressure,1389,1403,bert_maccrobat
+PMC3950436_01,Exam,BP,1405,1407,bert_maccrobat
+PMC3950436_01,Exam,heart rate,1422,1432,bert_maccrobat
+PMC3950436_01,Exam,HR,1434,1436,bert_maccrobat
+PMC3950436_01,Exam,oxygen hemoglobin saturation,1446,1474,bert_maccrobat
+PMC3950436_01,Exam,respiratory rate,1483,1499,bert_maccrobat
+PMC3950436_01,Exam,RR,1501,1503,bert_maccrobat
+PMC3950436_01,Treatment,Ketamine,1513,1521,bert_maccrobat
+PMC3950436_01,Treatment,dexmedetomidine,1712,1727,bert_maccrobat
+PMC3950436_01,Treatment,EMLA,1808,1812,bert_maccrobat
+PMC3950436_01,Treatment,cream,1817,1822,bert_maccrobat
+PMC3950436_01,Treatment,dressing,1969,1977,bert_maccrobat
+PMC3950436_01,Treatment,sedated,2039,2046,bert_maccrobat
+PMC3950436_01,Symptom,awake,2051,2056,bert_maccrobat
+PMC3950436_01,Exam,monitoring,2107,2117,bert_maccrobat
+PMC3950436_01,Exam,BP,2147,2149,bert_maccrobat
+PMC3950436_01,Exam,electrocardiogram,2151,2168,bert_maccrobat
+PMC3950436_01,Exam,pulse oximetry,2170,2184,bert_maccrobat
+PMC3950436_01,Exam,BP,2187,2189,bert_maccrobat
+PMC3950436_01,Exam,HR,2207,2209,bert_maccrobat
+PMC3950436_01,Exam,RR,2219,2221,bert_maccrobat
+PMC3950436_01,Exam,O2 Sat,2234,2240,bert_maccrobat
+PMC3950436_01,Treatment,cannula,2256,2263,bert_maccrobat
+PMC3950436_01,Exam,ultrasound,2316,2326,bert_maccrobat
+PMC3950436_01,Treatment,lidocaine,2351,2360,bert_maccrobat
+PMC3950436_01,Treatment,adrenaline,2366,2376,bert_maccrobat
+PMC3950436_01,Treatment,tracheostomy tube,2508,2525,bert_maccrobat
+PMC3950436_01,Exam,vital signs,2578,2589,bert_maccrobat
+PMC3950436_01,Treatment,tube,2672,2676,bert_maccrobat
+PMC3950436_01,Symptom,speak,2736,2741,bert_maccrobat
+PMC3950436_01,Symptom,satisfied,2801,2810,bert_maccrobat
+PMC4630775_01,Treatment,delivery,81,89,bert_maccrobat
+PMC4630775_01,Symptom,of,112,114,bert_maccrobat
+PMC4630775_01,Condition,membranes,115,124,bert_maccrobat
+PMC4630775_01,Symptom,desquamation,153,165,bert_maccrobat
+PMC4630775_01,Symptom,appearance,193,203,bert_maccrobat
+PMC4630775_01,Symptom,ischemia,280,288,bert_maccrobat
+PMC4630775_01,Condition,compartment syndrome,335,355,bert_maccrobat
+PMC4630775_01,Condition,compartment syndrome,417,437,bert_maccrobat
+PMC4630775_01,Condition,compartment syndrome,483,503,bert_maccrobat
+PMC4630775_01,Condition,compartment syndrome,562,582,bert_maccrobat
+PMC2700431_01,Treatment,intubated,220,229,bert_maccrobat
+PMC2700431_01,Treatment,airway protection,234,251,bert_maccrobat
+PMC2700431_01,Symptom,fracture,283,291,bert_maccrobat
+PMC2700431_01,Symptom,transaction,327,338,bert_maccrobat
+PMC2700431_01,Symptom,fracture,382,390,bert_maccrobat
+PMC2700431_01,Symptom,pneumothorax,437,449,bert_maccrobat
+PMC2700431_01,Treatment,chest tubes,461,472,bert_maccrobat
+PMC2700431_01,Symptom,rupture,484,491,bert_maccrobat
+PMC2700431_01,Treatment,spleenectomy,549,561,bert_maccrobat
+PMC2700431_01,Treatment,hepatic repair,566,580,bert_maccrobat
+PMC2700431_01,Treatment,tracheostomy,699,711,bert_maccrobat
+PMC2700431_01,Treatment,ventilator,783,793,bert_maccrobat
+PMC2700431_01,Treatment,antibiotics,813,824,bert_maccrobat
+PMC2700431_01,Treatment,supportive care,830,845,bert_maccrobat
+PMC2700431_01,Treatment,feeding,864,871,bert_maccrobat
+PMC2700431_01,Treatment,nasogastric tube,887,903,bert_maccrobat
+PMC2700431_01,Treatment,extubation,926,936,bert_maccrobat
+PMC2700431_01,Symptom,bubbling,993,1001,bert_maccrobat
+PMC2700431_01,Symptom,air leak,1006,1014,bert_maccrobat
+PMC2700431_01,Symptom,desaturating,1054,1066,bert_maccrobat
+PMC2700431_01,Symptom,febrile,1075,1082,bert_maccrobat
+PMC2700431_01,Exam,white blood cell level,1089,1111,bert_maccrobat
+PMC2700431_01,Treatment,suctioning,1127,1137,bert_maccrobat
+PMC2700431_01,Symptom,food material,1165,1178,bert_maccrobat
+PMC2700431_01,Exam,radiograph,1198,1208,bert_maccrobat
+PMC2700431_01,Symptom,opacities,1216,1225,bert_maccrobat
+PMC2700431_01,Symptom,shadow,1285,1291,bert_maccrobat
+PMC2700431_01,Exam,Bronchoscopy,1304,1316,bert_maccrobat
+PMC2700431_01,Symptom,fistula,1330,1337,bert_maccrobat
+PMC2700431_01,Symptom,secretions,1370,1380,bert_maccrobat
+PMC2700431_01,Symptom,air,1385,1388,bert_maccrobat
+PMC2700431_01,Exam,Intracuff pressure,1390,1408,bert_maccrobat
+PMC2700431_01,Treatment,Water dye,1452,1461,bert_maccrobat
+PMC2700431_01,Condition,tracheoesophageal fistula,1549,1574,bert_maccrobat
+PMC2700431_01,Treatment,antibiotic,1588,1598,bert_maccrobat
+PMC2700431_01,Condition,aspiration pneumonia,1615,1635,bert_maccrobat
+PMC2700431_01,Symptom,improved,1653,1661,bert_maccrobat
+PMC2700431_01,Symptom,infection,1681,1690,bert_maccrobat
+PMC2700431_01,Symptom,expired,1701,1708,bert_maccrobat
+PMC3557982_01,Exam,PCR,12,15,bert_maccrobat
+PMC3557982_01,Condition,influenza,84,93,bert_maccrobat
+PMC3557982_01,Exam,urinary antigen detection,126,151,bert_maccrobat
+PMC3557982_01,Exam,hantavirus IgM,190,204,bert_maccrobat
+PMC3557982_01,Exam,cultures,229,237,bert_maccrobat
+PMC3557982_01,Exam,Gram staining,239,252,bert_maccrobat
+PMC3557982_01,Symptom,leukocytes,314,324,bert_maccrobat
+PMC3557982_01,Symptom,bacteria,340,348,bert_maccrobat
+PMC3557982_01,Exam,viral cultures,362,376,bert_maccrobat
+PMC3557982_01,Symptom,cytopathic effect,388,405,bert_maccrobat
+PMC3557982_01,Condition,adenovirus,438,448,bert_maccrobat
+PMC3557982_01,Exam,indirect immunofluorescence,466,493,bert_maccrobat
+PMC3557982_01,Exam,Panel,525,530,bert_maccrobat
+PMC3557982_01,Exam,Viral Screening,533,548,bert_maccrobat
+PMC3557982_01,Exam,Identification IFA,553,571,bert_maccrobat
+PMC3557982_01,Exam,serotype,771,779,bert_maccrobat
+PMC3557982_01,Exam,gene sequencing,797,812,bert_maccrobat
+PMC3557982_01,Condition,HAdV,865,869,bert_maccrobat
+PMC3557982_01,Condition,14,870,872,bert_maccrobat
+PMC3557982_01,Exam,Postmortem examination,874,896,bert_maccrobat
+PMC3557982_01,Symptom,consolidation,958,971,bert_maccrobat
+PMC3557982_01,Symptom,hemorrhagic foci,983,999,bert_maccrobat
+PMC3557982_01,Exam,Examination,1082,1093,bert_maccrobat
+PMC3557982_01,Exam,microscopy,1097,1107,bert_maccrobat
+PMC3557982_01,Symptom,alveolar damage,1123,1138,bert_maccrobat
+PMC3557982_01,Symptom,fibrinohemorrhagic changes,1140,1166,bert_maccrobat
+PMC3557982_01,Symptom,necrosis,1177,1185,bert_maccrobat
+PMC3557982_01,Symptom,cellular debris,1191,1206,bert_maccrobat
+PMC3557982_01,Exam,Immunohistochemistry,1219,1239,bert_maccrobat
+PMC3557982_01,Exam,Anti-Adenovirus Antibody,1241,1265,bert_maccrobat
+PMC3557982_01,Exam,adenovirus,1305,1315,bert_maccrobat
+PMC3557982_01,Exam,viral cultures,1493,1507,bert_maccrobat
+PMC3557982_01,Exam,hexon,1857,1862,bert_maccrobat
+PMC3557982_01,Exam,sequencing,1868,1878,bert_maccrobat
+PMC3557982_01,Condition,otitis media,2160,2172,bert_maccrobat
+PMC3557982_01,Condition,pneumonia,2260,2269,bert_maccrobat
+PMC3557982_01,Condition,Pneumonia,2441,2450,bert_maccrobat
+PMC3557982_01,Exam,nucleotide sequencing,2812,2833,bert_maccrobat
+PMC3557982_01,Exam,nucleic acid sequences,3051,3073,bert_maccrobat
+PMC3557982_01,Exam,Phylogenetic analysis,3335,3356,bert_maccrobat
+PMC3557982_01,Exam,Restriction enzyme analysis,3479,3506,bert_maccrobat
+PMC3557982_01,Exam,phylogenetic analysis,3565,3586,bert_maccrobat
+PMC4310058_01,Symptom,indentation,50,61,bert_maccrobat
+PMC4310058_01,Symptom,indentation,123,134,bert_maccrobat
+PMC4310058_01,Symptom,concussion,273,283,bert_maccrobat
+PMC4310058_01,Symptom,headaches,397,406,bert_maccrobat
+PMC4310058_01,Symptom,tenderness,425,435,bert_maccrobat
+PMC4310058_01,Symptom,neurological symptoms,445,466,bert_maccrobat
+PMC4310058_01,Exam,examination,471,482,bert_maccrobat
+PMC4310058_01,Symptom,defect,525,531,bert_maccrobat
+PMC4310058_01,Symptom,indentation,536,547,bert_maccrobat
+PMC4310058_01,Exam,neurologically,624,638,bert_maccrobat
+PMC4310058_01,Symptom,intact,639,645,bert_maccrobat
+PMC4310058_01,Exam,imaging,670,677,bert_maccrobat
+PMC4310058_01,Symptom,defect,744,750,bert_maccrobat
+PMC4310058_01,Exam,computed tomography,812,831,bert_maccrobat
+PMC4310058_01,Exam,CT,833,835,bert_maccrobat
+PMC4310058_01,Symptom,erosion,862,869,bert_maccrobat
+PMC4310058_01,Symptom,defect,906,912,bert_maccrobat
+PMC4310058_01,Exam,magnetic resonance imaging,960,986,bert_maccrobat
+PMC4310058_01,Exam,MRI,988,991,bert_maccrobat
+PMC4310058_01,Symptom,lesion,1044,1050,bert_maccrobat
+PMC4310058_01,Treatment,Excision,1079,1087,bert_maccrobat
+PMC4310058_01,Symptom,defect,1101,1107,bert_maccrobat
+PMC4310058_01,Treatment,cranioplasty,1127,1139,bert_maccrobat
+PMC4310058_01,Treatment,titanium plate,1145,1159,bert_maccrobat
+PMC4310058_01,Symptom,abnormal,1208,1216,bert_maccrobat
+PMC4310058_01,Treatment,removed,1268,1275,bert_maccrobat
+PMC4310058_01,Symptom,thickened,1414,1423,bert_maccrobat
+PMC4310058_01,Symptom,involved,1607,1615,bert_maccrobat
+PMC4310058_01,Treatment,stripped,1624,1632,bert_maccrobat
+PMC4310058_01,Treatment,removed,1691,1698,bert_maccrobat
+PMC4310058_01,Treatment,titanium plate,1710,1724,bert_maccrobat
+PMC4310058_01,Symptom,complications,1873,1886,bert_maccrobat
+PMC4310058_01,Symptom,indentation,1907,1918,bert_maccrobat
+PMC4310058_01,Exam,gross examination,1991,2008,bert_maccrobat
+PMC4310058_01,Symptom,lesion,2026,2032,bert_maccrobat
+PMC4310058_01,Symptom,inflammation,2333,2345,bert_maccrobat
+PMC4310058_01,Condition,lesion,2402,2408,bert_maccrobat
+PMC4310058_01,Condition,DF,2432,2434,bert_maccrobat
+PMC4310058_01,Condition,FD,2513,2515,bert_maccrobat
+PMC4310058_01,Exam,pathology,2529,2538,bert_maccrobat
+PMC10521634_01,Condition,UC,45,47,bert_maccrobat
+PMC10521634_01,Symptom,increased,112,121,bert_maccrobat
+PMC10521634_01,Symptom,bowel movements,122,137,bert_maccrobat
+PMC10521634_01,Symptom,dizziness,160,169,bert_maccrobat
+PMC10521634_01,Symptom,bleeding,182,190,bert_maccrobat
+PMC10521634_01,Condition,UC,239,241,bert_maccrobat
+PMC10521634_01,Treatment,corticosteroids,274,289,bert_maccrobat
+PMC10521634_01,Treatment,mesalamine,307,317,bert_maccrobat
+PMC10521634_01,Treatment,5-ASA,319,324,bert_maccrobat
+PMC10521634_01,Symptom,diarrhea,475,483,bert_maccrobat
+PMC10521634_01,Symptom,fever,506,511,bert_maccrobat
+PMC10521634_01,Symptom,pain,527,531,bert_maccrobat
+PMC10521634_01,Symptom,peritonitis,549,560,bert_maccrobat
+PMC10521634_01,Exam,colonoscopy,566,577,bert_maccrobat
+PMC10521634_01,Condition,colitis,595,602,bert_maccrobat
+PMC10521634_01,Exam,Mayo endoscopic score,635,656,bert_maccrobat
+PMC10521634_01,Exam,Laboratory findings,658,677,bert_maccrobat
+PMC10521634_01,Exam,hemoglobin,687,697,bert_maccrobat
+PMC10521634_01,Exam,Hb,699,701,bert_maccrobat
+PMC10521634_01,Exam,platelet count,724,738,bert_maccrobat
+PMC10521634_01,Exam,CRP,757,760,bert_maccrobat
+PMC10521634_01,Exam,ferritin,789,797,bert_maccrobat
+PMC10521634_01,Exam,albumin,802,809,bert_maccrobat
+PMC10521634_01,Exam,work-up,831,838,bert_maccrobat
+PMC10521634_01,Condition,infections,869,879,bert_maccrobat
+PMC10521634_01,Treatment,VDZ,884,887,bert_maccrobat
+PMC10521634_01,Treatment,Venous thrombosis prophylaxis,913,942,bert_maccrobat
+PMC10521634_01,Treatment,low molecular weight heparin,965,993,bert_maccrobat
+PMC10521634_01,Treatment,LMWH,995,999,bert_maccrobat
+PMC10521634_01,Exam,FC,1031,1033,bert_maccrobat
+PMC10521634_01,Symptom,clinical response,1082,1099,bert_maccrobat
+PMC10521634_01,Symptom,bloody discharge,1126,1142,bert_maccrobat
+PMC10521634_01,Treatment,VDZ,1163,1166,bert_maccrobat
+PMC10521634_01,Exam,follow,1188,1194,bert_maccrobat
+PMC10521634_01,Symptom,thrombocytosis,1210,1224,bert_maccrobat
+PMC10521634_01,Exam,Hb,1237,1239,bert_maccrobat
+PMC10521634_01,Exam,ferritin,1241,1249,bert_maccrobat
+PMC10521634_01,Exam,CRP,1251,1254,bert_maccrobat
+PMC10521634_01,Exam,FC,1256,1258,bert_maccrobat
+PMC10521634_01,Exam,albumin,1264,1271,bert_maccrobat
+PMC10521634_01,Symptom,remission,1316,1325,bert_maccrobat
+PMC10521634_01,Symptom,bleeding,1396,1404,bert_maccrobat
+PMC10521634_01,Exam,colonoscopy,1408,1419,bert_maccrobat
+PMC10521634_01,Symptom,erythema,1441,1449,bert_maccrobat
+PMC10521634_01,Symptom,blood,1478,1483,bert_maccrobat
+PMC10521634_01,Exam,state,1544,1549,bert_maccrobat
+PMC10521634_01,Symptom,hemodynamically unstable,1602,1626,bert_maccrobat
+PMC10521634_01,Exam,monitoring,1667,1677,bert_maccrobat
+PMC10521634_01,Exam,CT scan,1685,1692,bert_maccrobat
+PMC10521634_01,Symptom,bleeding,1738,1746,bert_maccrobat
+PMC10521634_01,Treatment,colectomy,1835,1844,bert_maccrobat
+PMC10521634_01,Treatment,splenectomy,1849,1860,bert_maccrobat
+PMC10521634_01,Treatment,preservation,1866,1878,bert_maccrobat
+PMC10521634_01,Treatment,ileostomy,1906,1915,bert_maccrobat
+PMC10521634_01,Treatment,surgically removed,1967,1985,bert_maccrobat
+PMC10521634_01,Exam,histopathology,2002,2016,bert_maccrobat
+PMC10521634_01,Condition,malignancy,2063,2073,bert_maccrobat
+PMC10521634_01,Condition,dysplasia,2077,2086,bert_maccrobat
+PMC10521634_01,Condition,disease,2131,2138,bert_maccrobat
+PMC10521634_01,Symptom,erosions,2152,2160,bert_maccrobat
+PMC10521634_01,Symptom,ulcers,2172,2178,bert_maccrobat
+PMC10521634_01,Symptom,inflammation,2201,2213,bert_maccrobat
+PMC10521634_01,Treatment,postoperative treatment,2262,2285,bert_maccrobat
+PMC10521634_01,Treatment,5-ASA,2305,2310,bert_maccrobat
+PMC10521634_01,Treatment,LMWH,2315,2319,bert_maccrobat
+PMC10521634_01,Symptom,thrombocytosis,2350,2364,bert_maccrobat
+PMC10521634_01,Treatment,infliximab biosimilar,2397,2418,bert_maccrobat
+PMC10521634_01,Treatment,IFX-B,2420,2425,bert_maccrobat
+PMC10521634_01,Treatment,IFX- B,2459,2465,bert_maccrobat
+PMC10521634_01,Symptom,bleeding,2496,2504,bert_maccrobat
+PMC10521634_01,Symptom,hemodynamic repercussions,2522,2547,bert_maccrobat
+PMC10521634_01,Exam,clinical outcome,2553,2569,bert_maccrobat
+PMC10521634_01,Treatment,IFX-B,2630,2635,bert_maccrobat
+PMC10521634_01,Symptom,remission,2668,2677,bert_maccrobat
+PMC10521634_01,Treatment,IFX-B,2697,2702,bert_maccrobat
+PMC10521634_01,Condition,septic complication,2738,2757,bert_maccrobat
+PMC10521634_01,Condition,abscess,2772,2779,bert_maccrobat
+PMC10521634_01,Exam,CT scan,2805,2812,bert_maccrobat
+PMC10521634_01,Treatment,surgery,2830,2837,bert_maccrobat
+PMC10521634_01,Treatment,drainage,2842,2850,bert_maccrobat
+PMC10521634_01,Condition,abscess,2868,2875,bert_maccrobat
+PMC10521634_01,Exam,endoscopy,2911,2920,bert_maccrobat
+PMC10521634_01,Symptom,lesions,2942,2949,bert_maccrobat
+PMC10521634_01,Condition,disease,2969,2976,bert_maccrobat
+PMC10521634_01,Condition,cryptitis,2982,2991,bert_maccrobat
+PMC10521634_01,Condition,crypt abscesses,2996,3011,bert_maccrobat
+PMC10521634_01,Treatment,IFX-B,3084,3089,bert_maccrobat
+PMC10521634_01,Treatment,azathioprine,3109,3121,bert_maccrobat
+PMC10521634_01,Treatment,AZA,3123,3126,bert_maccrobat
+PMC10521634_01,Symptom,remission,3188,3197,bert_maccrobat
+PMC10521634_01,Treatment,INF-B,3230,3235,bert_maccrobat
+PMC10521634_01,Treatment,AZA,3236,3239,bert_maccrobat
+PMC10521634_01,Symptom,remission,3253,3262,bert_maccrobat
+PMC10521634_01,Treatment,restorative procedure,3316,3337,bert_maccrobat
+PMC10521634_01,Treatment,anastomosis,3342,3353,bert_maccrobat
+PMC11368112_01,Symptom,chest,43,48,bert_maccrobat
+PMC11368112_01,Symptom,tightness,49,58,bert_maccrobat
+PMC11368112_01,Symptom,fever,63,68,bert_maccrobat
+PMC11368112_01,Symptom,dyspnea,287,294,bert_maccrobat
+PMC11368112_01,Symptom,fever,323,328,bert_maccrobat
+PMC11368112_01,Symptom,chills,333,339,bert_maccrobat
+PMC11368112_01,Exam,physical examination,345,365,bert_maccrobat
+PMC11368112_01,Exam,temperature,377,388,bert_maccrobat
+PMC11368112_01,Symptom,rapid respiration,405,422,bert_maccrobat
+PMC11368112_01,Symptom,abnormalities,444,457,bert_maccrobat
+PMC11368112_01,Exam,laboratory results,463,481,bert_maccrobat
+PMC11368112_01,Exam,WBC,499,502,bert_maccrobat
+PMC11368112_01,Exam,neutrophils,519,530,bert_maccrobat
+PMC11368112_01,Exam,CRP,537,540,bert_maccrobat
+PMC11368112_01,Exam,ESR,551,554,bert_maccrobat
+PMC11368112_01,Exam,D-dimer,569,576,bert_maccrobat
+PMC11368112_01,Exam,ultrasound,597,607,bert_maccrobat
+PMC11368112_01,Symptom,thrombosis,617,627,bert_maccrobat
+PMC11368112_01,Exam,ECG,743,746,bert_maccrobat
+PMC11368112_01,Symptom,sinus tachycardia,757,774,bert_maccrobat
+PMC11368112_01,Exam,CTA,786,789,bert_maccrobat
+PMC11368112_01,Symptom,embolism,800,808,bert_maccrobat
+PMC11368112_01,Symptom,embolus,856,863,bert_maccrobat
+PMC11368112_01,Symptom,exudative changes,912,929,bert_maccrobat
+PMC11368112_01,Condition,pulmonary embolism,1060,1078,bert_maccrobat
+PMC11368112_01,Condition,PE,1080,1082,bert_maccrobat
+PMC11368112_01,Exam,temperature,1107,1118,bert_maccrobat
+PMC11368112_01,Symptom,chills,1152,1158,bert_maccrobat
+PMC11368112_01,Treatment,anti-infective therapy,1195,1217,bert_maccrobat
+PMC11368112_01,Treatment,meropenem,1223,1232,bert_maccrobat
+PMC11368112_01,Treatment,linezolid,1237,1246,bert_maccrobat
+PMC11368112_01,Symptom,fever,1252,1257,bert_maccrobat
+PMC11368112_01,Exam,cultures,1349,1357,bert_maccrobat
+PMC11368112_01,Symptom,fever,1422,1427,bert_maccrobat
+PMC11368112_01,Treatment,anti-infective,1498,1512,bert_maccrobat
+PMC11368112_01,Treatment,antipyretic,1517,1528,bert_maccrobat
+PMC11368112_01,Exam,echocardiogram,1574,1588,bert_maccrobat
+PMC11368112_01,Symptom,hyperechoic,1605,1616,bert_maccrobat
+PMC11368112_01,Symptom,widened,1637,1644,bert_maccrobat
+PMC11368112_01,Treatment,surgery,1703,1710,bert_maccrobat
+PMC11368112_01,Symptom,mass,1737,1741,bert_maccrobat
+PMC11368112_01,Exam,Intraoperative findings,1743,1766,bert_maccrobat
+PMC11368112_01,Symptom,mass,1794,1798,bert_maccrobat
+PMC11368112_01,Symptom,fluid,1824,1829,bert_maccrobat
+PMC11368112_01,Exam,cryopathologic analysis,1888,1911,bert_maccrobat
+PMC11368112_01,Symptom,inflammatory exudation,1922,1944,bert_maccrobat
+PMC11368112_01,Symptom,necrotic,1950,1958,bert_maccrobat
+PMC11368112_01,Symptom,infiltration,1970,1982,bert_maccrobat
+PMC11368112_01,Symptom,inflammatory cells,1986,2004,bert_maccrobat
+PMC11368112_01,Condition,tuberculosis,2148,2160,bert_maccrobat
+PMC11368112_01,Condition,fungal infection,2165,2181,bert_maccrobat
+PMC11368112_01,Exam,Physical examination,2232,2252,bert_maccrobat
+PMC11368112_01,Symptom,ulcers,2271,2277,bert_maccrobat
+PMC11368112_01,Symptom,rashes,2394,2400,bert_maccrobat
+PMC11368112_01,Exam,Examination,2402,2413,bert_maccrobat
+PMC11368112_01,Symptom,ulcers,2451,2457,bert_maccrobat
+PMC11368112_01,Exam,biopsy,2548,2554,bert_maccrobat
+PMC11368112_01,Symptom,ulceration,2581,2591,bert_maccrobat
+PMC11368112_01,Symptom,lipofuscinosis,2597,2611,bert_maccrobat
+PMC11368112_01,Condition,BD,2625,2627,bert_maccrobat
+PMC11368112_01,Exam,Criteria,2824,2832,bert_maccrobat
+PMC11368112_01,Condition,Behcet's Disease,2837,2853,bert_maccrobat
+PMC11368112_01,Treatment,treatment,2902,2911,bert_maccrobat
+PMC11368112_01,Treatment,methylprednisolone,2942,2960,bert_maccrobat
+PMC11368112_01,Treatment,cyclosporine,3075,3087,bert_maccrobat
+PMC11368112_01,Treatment,warfarin,3111,3119,bert_maccrobat
+PMC11368112_01,Exam,international normalized ratio,3141,3171,bert_maccrobat
+PMC11368112_01,Exam,temperature,3198,3209,bert_maccrobat
+PMC11368112_01,Exam,ESR,3260,3263,bert_maccrobat
+PMC11368112_01,Exam,CRP,3268,3271,bert_maccrobat
+PMC11368112_01,Symptom,adverse reactions,3372,3389,bert_maccrobat
+PMC11368112_01,Exam,CTA,3434,3437,bert_maccrobat
+PMC11368112_01,Symptom,emboli,3469,3475,bert_maccrobat
+PMC11368112_01,Symptom,emboli,3543,3549,bert_maccrobat
+PMC11368112_01,Symptom,remission,3628,3637,bert_maccrobat
+PMC11368112_01,Treatment,medication,3703,3713,bert_maccrobat
+PMC11722600_01,Treatment,cesarean,39,47,bert_maccrobat
+PMC11722600_01,Symptom,pain,120,124,bert_maccrobat
+PMC11722600_01,Symptom,fever,188,193,bert_maccrobat
+PMC11722600_01,Symptom,genitourinary,197,210,bert_maccrobat
+PMC11722600_01,Symptom,symptoms,211,219,bert_maccrobat
+PMC11722600_01,Symptom,dysmenorrhea,295,307,bert_maccrobat
+PMC11722600_01,Symptom,pain,327,331,bert_maccrobat
+PMC11722600_01,Exam,Physical examination,333,353,bert_maccrobat
+PMC11722600_01,Symptom,pain,373,377,bert_maccrobat
+PMC11722600_01,Symptom,tenderness,401,411,bert_maccrobat
+PMC11722600_01,Symptom,tenderness,438,448,bert_maccrobat
+PMC11722600_01,Exam,McBurney's point,460,476,bert_maccrobat
+PMC11722600_01,Exam,obturator sign,498,512,bert_maccrobat
+PMC11722600_01,Exam,Laboratory results,527,545,bert_maccrobat
+PMC11722600_01,Exam,white blood cells,553,570,bert_maccrobat
+PMC11722600_01,Exam,C-reactive protein,620,638,bert_maccrobat
+PMC11722600_01,Exam,CRP,640,643,bert_maccrobat
+PMC11722600_01,Exam,erythrocyte sedimentation rate,670,700,bert_maccrobat
+PMC11722600_01,Exam,negative chorionic gonadotropin,728,759,bert_maccrobat
+PMC11722600_01,Exam,other,765,770,bert_maccrobat
+PMC11722600_01,Exam,ultrasound,817,827,bert_maccrobat
+PMC11722600_01,Symptom,free fluid,840,850,bert_maccrobat
+PMC11722600_01,Exam,CT,892,894,bert_maccrobat
+PMC11722600_01,Symptom,enlarged,954,962,bert_maccrobat
+PMC11722600_01,Symptom,inflammatory changes,1011,1031,bert_maccrobat
+PMC11722600_01,Symptom,enlarged,1040,1048,bert_maccrobat
+PMC11722600_01,Exam,Laparoscopic,1077,1089,bert_maccrobat
+PMC11722600_01,Treatment,exploration,1090,1101,bert_maccrobat
+PMC11722600_01,Condition,appendicitis,1142,1154,bert_maccrobat
+PMC11722600_01,Symptom,peritonitis,1163,1174,bert_maccrobat
+PMC11722600_01,Symptom,swollen,1197,1204,bert_maccrobat
+PMC11722600_01,Symptom,thickened,1223,1232,bert_maccrobat
+PMC11722600_01,Symptom,purulent material,1239,1256,bert_maccrobat
+PMC11722600_01,Symptom,fibrinous,1274,1283,bert_maccrobat
+PMC11722600_01,Symptom,exudates,1284,1292,bert_maccrobat
+PMC11722600_01,Symptom,inflammatory congestion,1331,1354,bert_maccrobat
+PMC11722600_01,Treatment,laparoscopic,1386,1398,bert_maccrobat
+PMC11722600_01,Treatment,appendectomy,1399,1411,bert_maccrobat
+PMC11722600_01,Treatment,salpingectomy,1481,1494,bert_maccrobat
+PMC11722600_01,Condition,endometriosis,1577,1590,bert_maccrobat
+PMC11722600_01,Treatment,postoperative course,1636,1656,bert_maccrobat
+PMC11722600_01,Exam,Histopathology,1688,1702,bert_maccrobat
+PMC11722600_01,Symptom,ectopic,1745,1752,bert_maccrobat
+PMC11722600_01,Condition,endometriosis,1831,1844,bert_maccrobat
+PMC11722600_01,Symptom,bleeding,1873,1881,bert_maccrobat
+PMC11722600_01,Symptom,involvement,1903,1914,bert_maccrobat
+PMC11722600_01,Condition,endometriotic tissue,1970,1990,bert_maccrobat
+PMC11722600_01,Symptom,hemorrhage,2007,2017,bert_maccrobat
+PMC11722600_01,Exam,histology,2173,2182,bert_maccrobat
+PMC11722600_01,Symptom,malignancy,2234,2244,bert_maccrobat
+PMC11722600_01,Symptom,asymptomatic,2288,2300,bert_maccrobat
+PMC11722600_02,Condition,endometriosis,39,52,bert_maccrobat
+PMC11722600_02,Treatment,hormonal,56,64,bert_maccrobat
+PMC11722600_02,Treatment,cesarean sections,109,126,bert_maccrobat
+PMC11722600_02,Treatment,laparoscopic,133,145,bert_maccrobat
+PMC11722600_02,Treatment,exploration,146,157,bert_maccrobat
+PMC11722600_02,Treatment,resection,163,172,bert_maccrobat
+PMC11722600_02,Condition,endometriotic foci,183,201,bert_maccrobat
+PMC11722600_02,Symptom,pain,244,248,bert_maccrobat
+PMC11722600_02,Symptom,intolerance,337,348,bert_maccrobat
+PMC11722600_02,Symptom,fever,353,358,bert_maccrobat
+PMC11722600_02,Symptom,urinary symptoms,362,378,bert_maccrobat
+PMC11722600_02,Symptom,dysmenorrhea,383,395,bert_maccrobat
+PMC11722600_02,Symptom,pain,426,430,bert_maccrobat
+PMC11722600_02,Exam,Physical examination,432,452,bert_maccrobat
+PMC11722600_02,Symptom,pain,470,474,bert_maccrobat
+PMC11722600_02,Symptom,tenderness,498,508,bert_maccrobat
+PMC11722600_02,Exam,McBurney's sign,522,537,bert_maccrobat
+PMC11722600_02,Symptom,tenderness,547,557,bert_maccrobat
+PMC11722600_02,Symptom,Blumberg,601,609,bert_maccrobat
+PMC11722600_02,Exam,sign,610,614,bert_maccrobat
+PMC11722600_02,Exam,obturator sign,616,630,bert_maccrobat
+PMC11722600_02,Exam,Laboratory tests,645,661,bert_maccrobat
+PMC11722600_02,Symptom,leukocytosis,672,684,bert_maccrobat
+PMC11722600_02,Exam,white blood cells,701,718,bert_maccrobat
+PMC11722600_02,Exam,CRP,741,744,bert_maccrobat
+PMC11722600_02,Condition,acute,798,803,bert_maccrobat
+PMC11722600_02,Condition,appendicitis,804,816,bert_maccrobat
+PMC11722600_02,Exam,CT,855,857,bert_maccrobat
+PMC11722600_02,Symptom,enlarged,870,878,bert_maccrobat
+PMC11722600_02,Symptom,inflammatory process,934,954,bert_maccrobat
+PMC11722600_02,Condition,appendiceal,1009,1020,bert_maccrobat
+PMC11722600_02,Condition,phlegmon,1021,1029,bert_maccrobat
+PMC11722600_02,Condition,appendicitis,1060,1072,bert_maccrobat
+PMC11722600_02,Treatment,antibiotics,1115,1126,bert_maccrobat
+PMC11722600_02,Symptom,fever,1186,1191,bert_maccrobat
+PMC11722600_02,Symptom,pain,1213,1217,bert_maccrobat
+PMC11722600_02,Symptom,tachycardia,1219,1230,bert_maccrobat
+PMC11722600_02,Exam,acute phase reactants,1243,1264,bert_maccrobat
+PMC11722600_02,Exam,laparoscopy,1289,1300,bert_maccrobat
+PMC11722600_02,Symptom,inflammatory,1316,1328,bert_maccrobat
+PMC11722600_02,Condition,process,1329,1336,bert_maccrobat
+PMC11722600_02,Symptom,abscess,1466,1473,bert_maccrobat
+PMC11722600_02,Symptom,purulent fluid,1477,1491,bert_maccrobat
+PMC11722600_02,Treatment,drained,1496,1503,bert_maccrobat
+PMC11722600_02,Treatment,surgery,1516,1523,bert_maccrobat
+PMC11722600_02,Symptom,process,1578,1585,bert_maccrobat
+PMC11722600_02,Treatment,drains,1610,1616,bert_maccrobat
+PMC11722600_02,Exam,Bacteriological study,1670,1691,bert_maccrobat
+PMC11722600_02,Symptom,collection,1699,1709,bert_maccrobat
+PMC11722600_02,Symptom,germ growth,1720,1731,bert_maccrobat
+PMC11722600_02,Symptom,improved,1745,1753,bert_maccrobat
+PMC11722600_02,Treatment,admisison,1789,1798,bert_maccrobat
+PMC11722600_02,Exam,CT,1822,1824,bert_maccrobat
+PMC11722600_02,Treatment,drainage,1858,1866,bert_maccrobat
+PMC11722600_02,Symptom,collection,1890,1900,bert_maccrobat
+PMC11722600_02,Exam,CT,1985,1987,bert_maccrobat
+PMC11722600_02,Symptom,enlarged,2019,2027,bert_maccrobat
+PMC11722600_02,Symptom,coprolite,2050,2059,bert_maccrobat
+PMC11722600_02,Condition,inflammatory,2082,2094,bert_maccrobat
+PMC11722600_02,Symptom,process,2095,2102,bert_maccrobat
+PMC11722600_02,Symptom,collections,2106,2117,bert_maccrobat
+PMC11722600_02,Symptom,asymptomatic,2144,2156,bert_maccrobat
+PMC11722600_02,Treatment,appendectomy,2183,2195,bert_maccrobat
+PMC11722600_02,Symptom,enlargement,2232,2243,bert_maccrobat
+PMC11722600_02,Symptom,inflammatory episodes,2327,2348,bert_maccrobat
+PMC11722600_02,Treatment,Laparoscopic,2350,2362,bert_maccrobat
+PMC11722600_02,Treatment,appendectomy,2363,2375,bert_maccrobat
+PMC11722600_02,Symptom,inflammatory component,2437,2459,bert_maccrobat
+PMC11722600_02,Treatment,stapler,2575,2582,bert_maccrobat
+PMC11722600_02,Symptom,complications,2642,2655,bert_maccrobat
+PMC11722600_02,Exam,Histopathological examination,2657,2686,bert_maccrobat
+PMC11722600_02,Symptom,inflammatory process,2757,2777,bert_maccrobat
+PMC11722600_02,Symptom,atypia,2838,2844,bert_maccrobat
+PMC11722600_02,Condition,endometriosis,2958,2971,bert_maccrobat
+PMC11722600_02,Symptom,bleeding,3132,3140,bert_maccrobat
+PMC11722600_02,Symptom,hemorrhage,3157,3167,bert_maccrobat
+PMC11722600_02,Symptom,endometrial activity,3184,3204,bert_maccrobat
+PMC11722600_02,Symptom,malignant,3229,3238,bert_maccrobat
+PMC11722600_02,Condition,lesions,3239,3246,bert_maccrobat
+PMC11722600_02,Symptom,asymptomatic,3314,3326,bert_maccrobat
+PMC11722600_02,Exam,gynecological,3346,3359,bert_maccrobat

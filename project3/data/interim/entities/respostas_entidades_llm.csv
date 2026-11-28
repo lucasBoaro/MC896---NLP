@@ -1,0 +1,1563 @@
+case_id,resposta
+PMC4835621_01,"[
+  {
+    ""text"": ""petechial rash"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""recurrent headaches"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""profound fatigue"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""malaise"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""hypertension"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""osteoporosis"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""calcium channel blocker"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""hydrochlorothiazide"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""vitamin D with calcium supplementation"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""petechiae"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""transient central facial nerve palsy"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""Noncontrast enhanced head CT"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""white blood cell count"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""hemoglobin"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""mean corpuscular volume"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""reticulocyte count"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""Thrombocytes levels"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""peripheral blood smear"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""Coagulation functions"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""fibrinogen"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""Blood chemistry"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""creatinine"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""liver function tests"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""Lactate dehydrogenase (LDH)"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""Serum haptoglobin"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""Workup for autoantibodies"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""Coombs test"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""ADAMTS13 activity test"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""Bone marrow biopsy"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""TTP"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""plasmapheresis"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""Steroid treatment"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""computed tomography (CT) scan"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""PET CT"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""rituximab"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""deep vein thrombosis"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""low molecular weight heparin (LMWH)"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""gastroduodenoscopy"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""gastritis"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""Gastric biopsy"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""moderate active chronic gastritis"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""Colonoscopy"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""omeprazole"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""amoxicillin"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""clarithromycin"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""antibiotics therapy"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""haptoglobin"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""eradication therapy"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""Blood count"",
+    ""type"": ""Exam""
+  }
+]"
+PMC9529523_01,"[
+  {
+    ""text"": ""postpartum cardiomyopathy"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""SLE"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""bilateral finger pain"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""ulcers"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""drainage"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""transthoracic echocardiogram"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""infective endocarditis"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""upper extremity angiogram"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""microocclusion"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""nitroglycerin"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""left index fingertip abscess"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""incision and drainage"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""amputation"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""Antinuclear Antibody (ANA) by immunofluorescence assay (IFA)"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""Chromatin, SSA, Smith, and U1-RNP antibodies"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""IgG"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""C3 and C4"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""anti-dsDNA"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""anti-RNA polymerase III"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""antineutrophil cytoplasmic cntibodies (ANCA)"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""antiproteinase-3 (PR3)"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""antimyeloperoxidase antibodies (MPO)"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""cryoglobulins"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""lupus anticoagulant"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""anti-beta-2-glycoprotein"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""anticardiolipin"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""inflammatory markers"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""erythrocyte sedimentation rate (ESR)"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""C-reactive protein (CRP)"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""skin thickening"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""scleroderma"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""digital vasculitis"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""systemic lupus erythematosus"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""hydroxychloroquine"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""mycophenolate mofetil"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""significant weight loss"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""progressive alopecia"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""hypopigmented rash"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""serum creatinine"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""C3"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""ESR"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""urine protein/creatinine"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""serum hydroxychloroquine level"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""ophthalmological exam"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""kidney biopsy"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""malignant hypertension"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""chronic thrombotic microangiopathy (TMA)"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""pulmonary function testing"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""forced vital capacity (FVC)"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""forced expiratory volume 1 (FEV1)"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""FEV1/FVC"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""diffusing capacity for carbon monoxide (DLCO)"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""High-resolution computed tomography (HRCT) scan"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""interstitial lung disease"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""sepsis"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""acute on chronic kidney injury"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""ADAMTS 13 activity"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""inhibitors"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""NT-ProBNP"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""Mycophenolate mofetil (MMF)"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""systemic lupus"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""failure to thrive"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""chronic TMA"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""ADAMSTS 13 inhibitor"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""pulmonary hypertension"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""ventilation-perfusion (V/Q) scan"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""transthoracic echocardiography"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""severe biventricular hypertrophy"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""cardiac magnetic resonance imaging (MRI)"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""infiltrative cardiomyopathy"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""shortness of breath"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""dyspnea with exertion"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""HRCT"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""pericardial effusion"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""Electrocardiogram (EKG)"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""normal sinus rhythm"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""QT prolongation"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""transthoracic echocardiogram"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""worsening Left ventricular ejection fraction (LVEF) to 10%"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""pericardiocentesis"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""C3"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""C4"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""Right heart catheterization"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""endomyocardial biopsy"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""myocarditis"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""hydroxychloroquine-induced cardiomyopathy"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""electron microscopy"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""MMF"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""prednisone"",
+    ""type"": ""Treatment""
+  }
+]"
+PMC3950436_01,"[
+  {
+    ""text"": ""craniofacial tumor"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""airway compromization"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""nasal obstruction"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""obstructive sleep apnea"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""shortness of breath"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""visual impairment"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""dysphagia"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""recurrence of the tumor"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""chemo"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""radiotherapy"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""chemotherapy"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""EMLA cream"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""dysphonia"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""Ketamine"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""normal saline"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""dexmedetomidine"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""EMLA 5 g cream 5%"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""electrocardiogram"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""pulse oximetry"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""ultrasound"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""lidocaine"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""adrenaline"",
+    ""type"": ""Treatment""
+  }
+]"
+PMC4630775_01,"[
+  {
+    ""text"": ""desquamation of the palm"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""leathery appearance of the skin to the right dorsal hand and circumferential forearm"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""frank ischemia"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""cesarean delivery"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""prolonged rupture of membranes"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""neonatal compartment syndrome"",
+    ""type"": ""Condition""
+  }
+]"
+PMC2700431_01,"[
+  {
+    ""text"": ""multiple injuries"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""drug addict"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""alcoholic"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""hepatitis B and C positive"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""intubated"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""fracture 3 and 4 cervical vertebra"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""complete transaction of spinal cord at C4 level"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""quadriplegic"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""fracture 4, 5, 6 ribs on the right side"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""bilateral pneumothorax"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""bilateral chest tubes"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""rupture spleen"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""liver"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""spleenectomy"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""hepatic repair"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""elective surgical tracheostomy"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""ventilator"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""antibiotics"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""supportive care"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""nasogastric tube"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""extubation"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""bubbling and air leak from the mouth"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""desaturating"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""febrile"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""white blood cell level"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""suctioning"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""Chest radiograph"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""Bronchoscopy"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""Intracuff pressure"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""Water dye"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""tracheoesophageal fistula"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""Appropriate antibiotic"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""aspiration pneumonia"",
+    ""type"": ""Condition""
+  }
+]"
+PMC3557982_01,"[
+  {
+    ""text"": ""PCR"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""urinary antigen detection"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""tracheal and blood cultures"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""Gram staining"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""Respiratory viral cultures"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""indirect immunofluorescence"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""partial hexon gene sequencing"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""Postmortem examination"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""Examination"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""Immunohistochemistry"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""viral cultures"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""upper respiratory tract infection"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""acute bilateral otitis media"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""severe pneumonia"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""Pneumonia"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""nucleotide sequencing"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""Phylogenetic analysis"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""Restriction enzyme analysis"",
+    ""type"": ""Exam""
+  }
+]"
+PMC4310058_01,"[
+  {
+    ""text"": ""indentation of his right parietal skull"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""concussion"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""headaches"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""local tenderness"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""neurological symptoms"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""palpable defect and indentation of the right parietal bone"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""imaging"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""computed tomography (CT) scans"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""magnetic resonance imaging (MRI)"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""Excision of the skull defect"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""right parietal cranioplasty with titanium plate"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""benign fibro-osseous lesion"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""DF"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""atypical FD"",
+    ""type"": ""Condition""
+  }
+]"
+PMC10521634_01,"[
+  {
+    ""text"": ""UC"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""increased bowel movements"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""dizziness"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""rectal bleeding"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""left-sided UC"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""corticosteroids"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""oral mesalamine"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""bloody diarrhea"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""fever"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""abdominal pain"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""colonoscopy"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""extensive colitis"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""hemoglobin (Hb) level"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""platelet count"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""CRP level"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""ferritin"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""albumin"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""VDZ"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""Venous thrombosis prophylaxis"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""low molecular weight heparin (LMWH)"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""FC levels"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""VDZ treatment"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""mild thrombocytosis"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""Hb"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""ferritin"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""CRP"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""FC"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""albumin"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""massive lower GI bleeding"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""colonoscopy"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""erythema"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""hemodynamically unstable"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""CT scan"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""active diffuse arterial bleeding"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""Urgent subtotal colectomy and splenectomy"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""malignancy"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""dysplasia"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""diffuse erosions"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""fissuring ulcers"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""focal transmural inflammation"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""topic 5-ASA"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""LMWH"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""post-splenectomy thrombocytosis"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""infliximab biosimilar (IFX-B)"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""minor rectal bleeding"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""IFX-B"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""septic complication"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""abdominal abscess"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""CT scan"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""drainage of an underlying abscess"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""endoscopy"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""cryptitis"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""crypt abscesses"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""azathioprine (AZA)"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""restorative procedure and anastomosis"",
+    ""type"": ""Treatment""
+  }
+]"
+PMC11368112_01,"[
+  {
+    ""text"": ""chest tightness"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""fever"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""lower extremity venous thrombosis"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""pulmonary nodules"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""hypertension"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""dyspnea"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""intermittent fever"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""chills"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""temperature of 38.7 C"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""rapid respiration"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""WBC"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""neutrophils"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""CRP"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""ESR"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""D-dimer"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""Venous ultrasound"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""thrombosis in the common femoral vein, bilateral external iliac veins, and left superficial femoral vein in both lower limbs"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""ECG"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""sinus tachycardia"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""Pulmonary CTA"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""embolism in both lower pulmonary artery branches, a new embolus in the right lower pulmonary artery branch, and exudative changes in the lower lobes of both lungs"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""pulmonary embolism (PE)"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""temperature spiked to 39.5 C"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""anti-infective therapy"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""meropenem"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""linezolid"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""peak of 39.8 C"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""Blood and sputum cultures"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""high fever"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""anti-infective and antipyretic treatment"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""esophageal echocardiogram"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""hyperechoic right atrium with a widened coronary sinus"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""surgery to remove an intracardiac mass"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""3 x 3 cm cystic mass containing yellow cloudy fluid in the coronary sinus of the right atrium"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""cryopathologic analysis"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""inflammatory exudation with necrotic tissue and infiltration of inflammatory cells"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""tuberculosis"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""fungal infection"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""multiple ulcers (0.2-0.8 cm in diameter) on the patient's bilateral lower extremities, groin, and scrotum"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""scattered old rashes"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""multiple ulcers on the tongue and labium"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""skin biopsy"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""epidermal ulceration with lipofuscinosis"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""BD"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""methylprednisolone"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""cyclosporine"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""warfarin"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""pulmonary artery CTA"",
+    ""type"": ""Exam""
+  }
+]"
+PMC11722600_01,"[
+  {
+    ""text"": ""abdominal pain"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""abdominal pain in RIF"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""localized tenderness in the RIF"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""McBurney's point was positive"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""white blood cells"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""C-reactive protein (CRP)"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""erythrocyte sedimentation rate"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""chorionic gonadotropin"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""Abdominal and pelvic ultrasound"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""Abdominal CT with intravenous contrast"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""phlegmonous appendicitis"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""appendix swollen, erythematous and thickened"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""purulent material in the lumen and fibrinous exudates on the serial surface"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""inflammatory congestion of the right fallopian tube"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""Laparoscopic appendectomy"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""right salpingectomy"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""endometriosis"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""Histopathology of the appendix"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""fallopian tube histology"",
+    ""type"": ""Exam""
+  }
+]"
+PMC11722600_02,"[
+  {
+    ""text"": ""endometriosis"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""hormonal treatment"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""previous surgeries"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""cesarean sections"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""laparoscopic exploration with resection of pelvic endometriotic foci"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""abdominal pain"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""oral intolerance"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""Physical examination"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""McBurney's sign"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""Rebound tenderness"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""Blumberg sign"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""Laboratory tests"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""leukocytosis"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""CRP"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""acute appendicitis"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""abdominal and pelvic CT"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""appendiceal phlegmon"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""advanced appendicitis"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""non-operative treatment with intravenous antibiotics"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""fever"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""tachycardia"",
+    ""type"": ""Symptom""
+  },
+  {
+    ""text"": ""rising acute phase reactants"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""exploratory laparoscopy"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""abscess"",
+    ""type"": ""Condition""
+  },
+  {
+    ""text"": ""surgery"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""Jackson Pratt (JP) drains"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""Bacteriological study"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""control CT"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""follow-up CT"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""laparoscopic appendectomy"",
+    ""type"": ""Treatment""
+  },
+  {
+    ""text"": ""Histopathological examination"",
+    ""type"": ""Exam""
+  },
+  {
+    ""text"": ""endometriosis"",
+    ""type"": ""Condition""
+  }
+]"
