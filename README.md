@@ -16,5 +16,6 @@ O projeto extrai grafos de conhecimento de relatos de caso clínico do conjunto 
 
 * [Entrega 1](project1/)
 * [Entrega 2](project2/)
+* [Entrega 3](project3/)
 
 Demonstração: [lucasboaro.github.io/MC896---NLP](https://lucasboaro.github.io/MC896---NLP/)

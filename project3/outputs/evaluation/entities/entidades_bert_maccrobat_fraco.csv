@@ -1,0 +1,137 @@
+﻿case_id,type,mention_text,start,end,fonte
+PMC4835621_01,Symptom,rash,112,116,bert_maccrobat_fraco
+PMC4835621_01,Symptom,headaches,191,200,bert_maccrobat_fraco
+PMC4835621_01,Symptom,fatigue,231,238,bert_maccrobat_fraco
+PMC4835621_01,Symptom,malaise,243,250,bert_maccrobat_fraco
+PMC4835621_01,Symptom,fever,300,305,bert_maccrobat_fraco
+PMC4835621_01,Symptom,diarrhea,511,519,bert_maccrobat_fraco
+PMC4835621_01,Symptom,nausea,521,527,bert_maccrobat_fraco
+PMC4835621_01,Symptom,vomiting,532,540,bert_maccrobat_fraco
+PMC4835621_01,Condition,hypertension,659,671,bert_maccrobat_fraco
+PMC4835621_01,Condition,osteoporosis,676,688,bert_maccrobat_fraco
+PMC4835621_01,Exam,Physical Examination,894,914,bert_maccrobat_fraco
+PMC4835621_01,Symptom,fever,985,990,bert_maccrobat_fraco
+PMC4835621_01,Symptom,jaundice,1041,1049,bert_maccrobat_fraco
+PMC4835621_01,Exam,physical examination,1056,1076,bert_maccrobat_fraco
+PMC4835621_01,Exam,physical examination,1165,1185,bert_maccrobat_fraco
+PMC4835621_01,Exam,CT,1534,1536,bert_maccrobat_fraco
+PMC4835621_01,Exam,biopsy,2311,2317,bert_maccrobat_fraco
+PMC4835621_01,Condition,TTP,2452,2455,bert_maccrobat_fraco
+PMC4835621_01,Treatment,plasmapheresis,2496,2510,bert_maccrobat_fraco
+PMC4835621_01,Exam,computed tomography,2612,2631,bert_maccrobat_fraco
+PMC4835621_01,Exam,CT,2773,2775,bert_maccrobat_fraco
+PMC4835621_01,Condition,gastritis,3403,3412,bert_maccrobat_fraco
+PMC4835621_01,Exam,biopsy,3422,3428,bert_maccrobat_fraco
+PMC4835621_01,Exam,Colonoscopy,3528,3539,bert_maccrobat_fraco
+PMC4835621_01,Treatment,omeprazole,3651,3661,bert_maccrobat_fraco
+PMC4835621_01,Treatment,amoxicillin,3663,3674,bert_maccrobat_fraco
+PMC4835621_01,Treatment,clarithromycin,3680,3694,bert_maccrobat_fraco
+PMC9529523_01,Exam,transthoracic echocardiogram,375,403,bert_maccrobat_fraco
+PMC9529523_01,Exam,physical examination,1465,1485,bert_maccrobat_fraco
+PMC9529523_01,Treatment,hydroxychloroquine,1676,1694,bert_maccrobat_fraco
+PMC9529523_01,Treatment,mycophenolate mofetil,1754,1775,bert_maccrobat_fraco
+PMC9529523_01,Symptom,weight loss,2012,2023,bert_maccrobat_fraco
+PMC9529523_01,Exam,physical examination,2059,2079,bert_maccrobat_fraco
+PMC9529523_01,Symptom,alopecia,2099,2107,bert_maccrobat_fraco
+PMC9529523_01,Symptom,rash,2128,2132,bert_maccrobat_fraco
+PMC9529523_01,Treatment,hydroxychloroquine,2592,2610,bert_maccrobat_fraco
+PMC9529523_01,Condition,kidney injury,2680,2693,bert_maccrobat_fraco
+PMC9529523_01,Exam,biopsy,2755,2761,bert_maccrobat_fraco
+PMC9529523_01,Condition,hypertension,2830,2842,bert_maccrobat_fraco
+PMC9529523_01,Condition,thrombotic microangiopathy,2855,2881,bert_maccrobat_fraco
+PMC9529523_01,Condition,TMA,2883,2886,bert_maccrobat_fraco
+PMC9529523_01,Exam,pulmonary function testing,2916,2942,bert_maccrobat_fraco
+PMC9529523_01,Exam,computed tomography,3180,3199,bert_maccrobat_fraco
+PMC9529523_01,Condition,lung disease,3263,3275,bert_maccrobat_fraco
+PMC9529523_01,Condition,sepsis,3321,3327,bert_maccrobat_fraco
+PMC9529523_01,Condition,kidney injury,3349,3362,bert_maccrobat_fraco
+PMC9529523_01,Treatment,Mycophenolate mofetil,3506,3527,bert_maccrobat_fraco
+PMC9529523_01,Treatment,MMF,3529,3532,bert_maccrobat_fraco
+PMC9529523_01,Condition,failure to thrive,3573,3590,bert_maccrobat_fraco
+PMC9529523_01,Condition,TMA,3603,3606,bert_maccrobat_fraco
+PMC9529523_01,Condition,pulmonary hypertension,3674,3696,bert_maccrobat_fraco
+PMC9529523_01,Exam,transthoracic echocardiography,3772,3802,bert_maccrobat_fraco
+PMC9529523_01,Condition,hypertrophy,3831,3842,bert_maccrobat_fraco
+PMC9529523_01,Exam,magnetic resonance imaging,3856,3882,bert_maccrobat_fraco
+PMC9529523_01,Exam,MRI,3884,3887,bert_maccrobat_fraco
+PMC9529523_01,Condition,cardiomyopathy,3924,3938,bert_maccrobat_fraco
+PMC9529523_01,Treatment,antihypertensive,3944,3960,bert_maccrobat_fraco
+PMC9529523_01,Symptom,shortness of breath,4038,4057,bert_maccrobat_fraco
+PMC9529523_01,Symptom,dyspnea,4062,4069,bert_maccrobat_fraco
+PMC9529523_01,Exam,HRCT,4094,4098,bert_maccrobat_fraco
+PMC9529523_01,Condition,pericardial effusion,4166,4186,bert_maccrobat_fraco
+PMC9529523_01,Treatment,mycophenolate mofetil,4268,4289,bert_maccrobat_fraco
+PMC9529523_01,Exam,Electrocardiogram,4327,4344,bert_maccrobat_fraco
+PMC9529523_01,Exam,transthoracic,4418,4431,bert_maccrobat_fraco
+PMC9529523_01,Exam,echocardiogram,4432,4446,bert_maccrobat_fraco
+PMC9529523_01,Exam,biopsy,4733,4739,bert_maccrobat_fraco
+PMC9529523_01,Condition,pulmonary hypertension,4765,4787,bert_maccrobat_fraco
+PMC9529523_01,Exam,biopsy,4814,4820,bert_maccrobat_fraco
+PMC9529523_01,Condition,myocarditis,4843,4854,bert_maccrobat_fraco
+PMC9529523_01,Condition,cardiomyopathy,5015,5029,bert_maccrobat_fraco
+PMC9529523_01,Exam,electron microscopy,5033,5052,bert_maccrobat_fraco
+PMC9529523_01,Exam,biopsy,5118,5124,bert_maccrobat_fraco
+PMC9529523_01,Treatment,Hydroxychloroquine,5126,5144,bert_maccrobat_fraco
+PMC9529523_01,Treatment,MMF,5206,5209,bert_maccrobat_fraco
+PMC9529523_01,Treatment,prednisone,5223,5233,bert_maccrobat_fraco
+PMC3950436_01,Symptom,breath,353,359,bert_maccrobat_fraco
+PMC3950436_01,Treatment,chemotherapy,757,769,bert_maccrobat_fraco
+PMC3950436_01,Treatment,Ketamine,1513,1521,bert_maccrobat_fraco
+PMC3950436_01,Treatment,dexmedetomidine,1712,1727,bert_maccrobat_fraco
+PMC3950436_01,Exam,ultrasound,2316,2326,bert_maccrobat_fraco
+PMC2700431_01,Exam,radiograph,1198,1208,bert_maccrobat_fraco
+PMC4310058_01,Exam,computed tomography,812,831,bert_maccrobat_fraco
+PMC4310058_01,Exam,magnetic resonance,960,978,bert_maccrobat_fraco
+PMC10521634_01,Symptom,dizziness,160,169,bert_maccrobat_fraco
+PMC10521634_01,Treatment,corticosteroids,274,289,bert_maccrobat_fraco
+PMC10521634_01,Symptom,diarrhea,475,483,bert_maccrobat_fraco
+PMC10521634_01,Symptom,fever,506,511,bert_maccrobat_fraco
+PMC10521634_01,Symptom,abdominal pain,517,531,bert_maccrobat_fraco
+PMC10521634_01,Exam,colonoscopy,566,577,bert_maccrobat_fraco
+PMC10521634_01,Condition,thrombocytosis,1210,1224,bert_maccrobat_fraco
+PMC10521634_01,Symptom,bleeding,1396,1404,bert_maccrobat_fraco
+PMC10521634_01,Exam,colonoscopy,1408,1419,bert_maccrobat_fraco
+PMC10521634_01,Symptom,erythema,1441,1449,bert_maccrobat_fraco
+PMC10521634_01,Exam,CT scan,1685,1692,bert_maccrobat_fraco
+PMC10521634_01,Symptom,bleeding,1738,1746,bert_maccrobat_fraco
+PMC10521634_01,Treatment,splenectomy,1849,1860,bert_maccrobat_fraco
+PMC10521634_01,Exam,histopathology,2002,2016,bert_maccrobat_fraco
+PMC10521634_01,Exam,CT scan,2805,2812,bert_maccrobat_fraco
+PMC10521634_01,Exam,endoscopy,2911,2920,bert_maccrobat_fraco
+PMC11368112_01,Symptom,chest tightness,43,58,bert_maccrobat_fraco
+PMC11368112_01,Symptom,fever,63,68,bert_maccrobat_fraco
+PMC11368112_01,Symptom,dyspnea,287,294,bert_maccrobat_fraco
+PMC11368112_01,Symptom,fever,323,328,bert_maccrobat_fraco
+PMC11368112_01,Symptom,chills,333,339,bert_maccrobat_fraco
+PMC11368112_01,Exam,physical examination,345,365,bert_maccrobat_fraco
+PMC11368112_01,Exam,ultrasound,597,607,bert_maccrobat_fraco
+PMC11368112_01,Symptom,chills,1152,1158,bert_maccrobat_fraco
+PMC11368112_01,Symptom,fever,1252,1257,bert_maccrobat_fraco
+PMC11368112_01,Symptom,fever,1422,1427,bert_maccrobat_fraco
+PMC11368112_01,Exam,echocardiogram,1574,1588,bert_maccrobat_fraco
+PMC11368112_01,Exam,Physical examination,2232,2252,bert_maccrobat_fraco
+PMC11368112_01,Exam,biopsy,2548,2554,bert_maccrobat_fraco
+PMC11368112_01,Exam,ultrasonography,2780,2795,bert_maccrobat_fraco
+PMC11368112_01,Treatment,methylprednisolone,2942,2960,bert_maccrobat_fraco
+PMC11368112_01,Treatment,cyclosporine,3075,3087,bert_maccrobat_fraco
+PMC11368112_01,Treatment,warfarin,3111,3119,bert_maccrobat_fraco
+PMC11368112_01,Exam,CTA,3434,3437,bert_maccrobat_fraco
+PMC11722600_01,Symptom,abdominal pain,110,124,bert_maccrobat_fraco
+PMC11722600_01,Exam,Physical examination,333,353,bert_maccrobat_fraco
+PMC11722600_01,Exam,ultrasound,817,827,bert_maccrobat_fraco
+PMC11722600_01,Exam,CT,892,894,bert_maccrobat_fraco
+PMC11722600_01,Exam,Histopathology,1688,1702,bert_maccrobat_fraco
+PMC11722600_02,Symptom,abdominal pain,234,248,bert_maccrobat_fraco
+PMC11722600_02,Symptom,fever,353,358,bert_maccrobat_fraco
+PMC11722600_02,Symptom,pain,426,430,bert_maccrobat_fraco
+PMC11722600_02,Exam,Physical examination,432,452,bert_maccrobat_fraco
+PMC11722600_02,Symptom,abdominal pain,460,474,bert_maccrobat_fraco
+PMC11722600_02,Exam,Laboratory tests,645,661,bert_maccrobat_fraco
+PMC11722600_02,Exam,CT,855,857,bert_maccrobat_fraco
+PMC11722600_02,Symptom,fever,1186,1191,bert_maccrobat_fraco
+PMC11722600_02,Symptom,abdominal pain,1203,1217,bert_maccrobat_fraco
+PMC11722600_02,Symptom,tachycardia,1219,1230,bert_maccrobat_fraco
+PMC11722600_02,Exam,laparoscopy,1289,1300,bert_maccrobat_fraco
+PMC11722600_02,Exam,CT,1822,1824,bert_maccrobat_fraco
+PMC11722600_02,Exam,CT,1985,1987,bert_maccrobat_fraco
+PMC11722600_02,Exam,Histopathological examination,2657,2686,bert_maccrobat_fraco

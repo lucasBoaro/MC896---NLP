@@ -1,0 +1,13 @@
+﻿Sistema,Previstas,Precisão,Revocação,F1
+"V1 (léxico, etapa 2)",95,0.989,0.381,0.55
+"V3 (léxico aprendido, etapa 2)",111,0.847,0.381,0.525
+"V3+ (léxico aprendido + 1000 casos, etapa 2)",143,0.895,0.518,0.656
+LLM zero-shot,412,0.466,0.789,0.586
+V1 + LLM,425,0.487,0.838,0.616
+V3+ + LLM,442,0.495,0.887,0.636
+BiomedBERT (rótulos fracos V1),109,0.872,0.385,0.534
+V1 + BiomedBERT fraco,109,0.872,0.385,0.534
+BiomedBERT (MACCROBAT),755,0.289,0.842,0.43
+V1 + BiomedBERT MACCROBAT,760,0.296,0.879,0.443
+BiomedBERT (MACCROBAT + fracos),136,0.787,0.429,0.555
+V1 + BiomedBERT MACCROBAT + fracos,157,0.809,0.514,0.629

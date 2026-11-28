@@ -1,0 +1,413 @@
+﻿case_id,type,mention_text,start,end,fonte
+PMC4835621_01,Symptom,petechial rash,102,116,llm
+PMC4835621_01,Symptom,recurrent headaches,181,200,llm
+PMC4835621_01,Symptom,profound fatigue,222,238,llm
+PMC4835621_01,Symptom,malaise,243,250,llm
+PMC4835621_01,Condition,hypertension,659,671,llm
+PMC4835621_01,Condition,osteoporosis,676,688,llm
+PMC4835621_01,Treatment,calcium channel blocker,731,754,llm
+PMC4835621_01,Treatment,hydrochlorothiazide,759,778,llm
+PMC4835621_01,Treatment,vitamin D with calcium supplementation,783,821,llm
+PMC4835621_01,Symptom,petechiae,1087,1096,llm
+PMC4835621_01,Symptom,transient central facial nerve palsy,1461,1497,llm
+PMC4835621_01,Exam,Noncontrast enhanced head CT,1508,1536,llm
+PMC4835621_01,Exam,white blood cell count,1616,1638,llm
+PMC4835621_01,Exam,hemoglobin,1684,1694,llm
+PMC4835621_01,Exam,mean corpuscular volume,1715,1738,llm
+PMC4835621_01,Exam,reticulocyte count,1767,1785,llm
+PMC4835621_01,Exam,Thrombocytes levels,1795,1814,llm
+PMC4835621_01,Exam,peripheral blood smear,1892,1914,llm
+PMC4835621_01,Exam,Coagulation functions,1916,1937,llm
+PMC4835621_01,Exam,fibrinogen,1942,1952,llm
+PMC4835621_01,Exam,Blood chemistry,1984,1999,llm
+PMC4835621_01,Exam,creatinine,2016,2026,llm
+PMC4835621_01,Exam,liver function tests,2031,2051,llm
+PMC4835621_01,Exam,Lactate dehydrogenase (LDH),2053,2080,llm
+PMC4835621_01,Exam,Serum haptoglobin,2115,2132,llm
+PMC4835621_01,Exam,Workup for autoantibodies,2162,2187,llm
+PMC4835621_01,Exam,Coombs test,2196,2207,llm
+PMC4835621_01,Exam,ADAMTS13 activity test,2223,2245,llm
+PMC4835621_01,Exam,Bone marrow biopsy,2299,2317,llm
+PMC4835621_01,Condition,TTP,2452,2455,llm
+PMC4835621_01,Treatment,plasmapheresis,2496,2510,llm
+PMC4835621_01,Treatment,Steroid treatment,2535,2552,llm
+PMC4835621_01,Exam,computed tomography (CT) scan,2612,2641,llm
+PMC4835621_01,Exam,PET CT,2769,2775,llm
+PMC4835621_01,Treatment,rituximab,2997,3006,llm
+PMC4835621_01,Condition,deep vein thrombosis,3163,3183,llm
+PMC4835621_01,Treatment,low molecular weight heparin (LMWH),3203,3238,llm
+PMC4835621_01,Exam,gastroduodenoscopy,3281,3299,llm
+PMC4835621_01,Condition,gastritis,3403,3412,llm
+PMC4835621_01,Exam,Gastric biopsy,3414,3428,llm
+PMC4835621_01,Condition,moderate active chronic gastritis,3435,3468,llm
+PMC4835621_01,Exam,Colonoscopy,3528,3539,llm
+PMC4835621_01,Treatment,omeprazole,3651,3661,llm
+PMC4835621_01,Treatment,amoxicillin,3663,3674,llm
+PMC4835621_01,Treatment,clarithromycin,3680,3694,llm
+PMC4835621_01,Treatment,antibiotics therapy,3721,3740,llm
+PMC4835621_01,Condition,TTP,3741,3744,llm
+PMC4835621_01,Exam,haptoglobin,4023,4034,llm
+PMC4835621_01,Treatment,eradication therapy,4053,4072,llm
+PMC4835621_01,Exam,Blood count,4188,4199,llm
+PMC9529523_01,Condition,postpartum cardiomyopathy,72,97,llm
+PMC9529523_01,Condition,SLE,208,211,llm
+PMC9529523_01,Symptom,bilateral finger pain,289,310,llm
+PMC9529523_01,Symptom,ulcers,312,318,llm
+PMC9529523_01,Symptom,drainage,324,332,llm
+PMC9529523_01,Exam,transthoracic echocardiogram,375,403,llm
+PMC9529523_01,Condition,infective endocarditis,429,451,llm
+PMC9529523_01,Exam,upper extremity angiogram,459,484,llm
+PMC9529523_01,Condition,microocclusion,502,516,llm
+PMC9529523_01,Treatment,nitroglycerin,567,580,llm
+PMC9529523_01,Condition,left index fingertip abscess,606,634,llm
+PMC9529523_01,Treatment,incision and drainage,645,666,llm
+PMC9529523_01,Treatment,amputation,695,705,llm
+PMC9529523_01,Exam,Antinuclear Antibody (ANA) by immunofluorescence assay (IFA),751,811,llm
+PMC9529523_01,Exam,"Chromatin, SSA, Smith, and U1-RNP antibodies",853,897,llm
+PMC9529523_01,Exam,IgG,912,915,llm
+PMC9529523_01,Exam,C3 and C4,973,982,llm
+PMC9529523_01,Exam,anti-dsDNA,1009,1019,llm
+PMC9529523_01,Exam,anti-RNA polymerase III,1024,1047,llm
+PMC9529523_01,Exam,antineutrophil cytoplasmic cntibodies (ANCA),1088,1132,llm
+PMC9529523_01,Exam,antiproteinase-3 (PR3),1134,1156,llm
+PMC9529523_01,Exam,antimyeloperoxidase antibodies (MPO),1158,1194,llm
+PMC9529523_01,Exam,cryoglobulins,1200,1213,llm
+PMC9529523_01,Exam,lupus anticoagulant,1253,1272,llm
+PMC9529523_01,Exam,anti-beta-2-glycoprotein,1274,1298,llm
+PMC9529523_01,Exam,anticardiolipin,1304,1319,llm
+PMC9529523_01,Exam,inflammatory markers,1334,1354,llm
+PMC9529523_01,Exam,erythrocyte sedimentation rate (ESR),1370,1406,llm
+PMC9529523_01,Exam,C-reactive protein (CRP),1422,1446,llm
+PMC9529523_01,Symptom,skin thickening,1498,1513,llm
+PMC9529523_01,Condition,scleroderma,1535,1546,llm
+PMC9529523_01,Condition,digital vasculitis,1587,1605,llm
+PMC9529523_01,Condition,systemic lupus erythematosus,1619,1647,llm
+PMC9529523_01,Treatment,hydroxychloroquine,1676,1694,llm
+PMC9529523_01,Treatment,mycophenolate mofetil,1754,1775,llm
+PMC9529523_01,Symptom,significant weight loss,2000,2023,llm
+PMC9529523_01,Symptom,progressive alopecia,2087,2107,llm
+PMC9529523_01,Symptom,hypopigmented rash,2114,2132,llm
+PMC9529523_01,Exam,serum creatinine,2215,2231,llm
+PMC9529523_01,Exam,C3,2307,2309,llm
+PMC9529523_01,Exam,ESR,2322,2325,llm
+PMC9529523_01,Exam,urine protein/creatinine,2337,2361,llm
+PMC9529523_01,Exam,serum hydroxychloroquine level,2372,2402,llm
+PMC9529523_01,Condition,SLE,2424,2427,llm
+PMC9529523_01,Treatment,hydroxychloroquine,2446,2464,llm
+PMC9529523_01,Exam,ophthalmological exam,2498,2519,llm
+PMC9529523_01,Treatment,hydroxychloroquine,2592,2610,llm
+PMC9529523_01,Exam,kidney biopsy,2748,2761,llm
+PMC9529523_01,Condition,malignant hypertension,2820,2842,llm
+PMC9529523_01,Condition,chronic thrombotic microangiopathy (TMA),2847,2887,llm
+PMC9529523_01,Exam,pulmonary function testing,2916,2942,llm
+PMC9529523_01,Exam,forced vital capacity (FVC),2955,2982,llm
+PMC9529523_01,Exam,forced expiratory volume 1 (FEV1),2991,3024,llm
+PMC9529523_01,Exam,FEV1/FVC,3037,3045,llm
+PMC9529523_01,Exam,diffusing capacity for carbon monoxide (DLCO),3072,3117,llm
+PMC9529523_01,Exam,High-resolution computed tomography (HRCT) scan,3164,3211,llm
+PMC9529523_01,Condition,interstitial lung disease,3250,3275,llm
+PMC9529523_01,Condition,sepsis,3321,3327,llm
+PMC9529523_01,Condition,acute on chronic kidney injury,3332,3362,llm
+PMC9529523_01,Exam,ADAMTS 13 activity,3440,3458,llm
+PMC9529523_01,Exam,inhibitors,3464,3474,llm
+PMC9529523_01,Exam,NT-ProBNP,3485,3494,llm
+PMC9529523_01,Treatment,Mycophenolate mofetil (MMF),3506,3533,llm
+PMC9529523_01,Condition,systemic lupus,3553,3567,llm
+PMC9529523_01,Condition,failure to thrive,3573,3590,llm
+PMC9529523_01,Condition,chronic TMA,3595,3606,llm
+PMC9529523_01,Condition,ADAMSTS 13 inhibitor,3624,3644,llm
+PMC9529523_01,Condition,pulmonary hypertension,3674,3696,llm
+PMC9529523_01,Exam,ventilation-perfusion (V/Q) scan,3714,3746,llm
+PMC9529523_01,Exam,transthoracic echocardiography,3772,3802,llm
+PMC9529523_01,Condition,severe biventricular hypertrophy,3810,3842,llm
+PMC9529523_01,Exam,cardiac magnetic resonance imaging (MRI),3848,3888,llm
+PMC9529523_01,Condition,infiltrative cardiomyopathy,3911,3938,llm
+PMC9529523_01,Symptom,shortness of breath,4038,4057,llm
+PMC9529523_01,Symptom,dyspnea with exertion,4062,4083,llm
+PMC9529523_01,Exam,HRCT,4094,4098,llm
+PMC9529523_01,Condition,pericardial effusion,4166,4186,llm
+PMC9529523_01,Treatment,mycophenolate mofetil,4268,4289,llm
+PMC9529523_01,Exam,Electrocardiogram (EKG),4327,4350,llm
+PMC9529523_01,Condition,normal sinus rhythm,4358,4377,llm
+PMC9529523_01,Condition,QT prolongation,4383,4398,llm
+PMC9529523_01,Exam,transthoracic echocardiogram,4418,4446,llm
+PMC9529523_01,Condition,worsening Left ventricular ejection fraction (LVEF) to 10%,4454,4512,llm
+PMC9529523_01,Treatment,pericardiocentesis,4514,4532,llm
+PMC9529523_01,Exam,C3,4654,4656,llm
+PMC9529523_01,Exam,C4,4668,4670,llm
+PMC9529523_01,Exam,Right heart catheterization,4685,4712,llm
+PMC9529523_01,Exam,endomyocardial biopsy,4718,4739,llm
+PMC9529523_01,Condition,pulmonary hypertension,4765,4787,llm
+PMC9529523_01,Exam,Endomyocardial biopsy,4799,4820,llm
+PMC9529523_01,Condition,myocarditis,4843,4854,llm
+PMC9529523_01,Condition,hydroxychloroquine-induced cardiomyopathy,4988,5029,llm
+PMC9529523_01,Exam,electron microscopy,5033,5052,llm
+PMC9529523_01,Exam,serum hydroxychloroquine level,5058,5088,llm
+PMC9529523_01,Treatment,Hydroxychloroquine,5126,5144,llm
+PMC9529523_01,Treatment,MMF,5206,5209,llm
+PMC9529523_01,Treatment,prednisone,5223,5233,llm
+PMC3950436_01,Condition,craniofacial tumor,58,76,llm
+PMC3950436_01,Symptom,airway compromization,124,145,llm
+PMC3950436_01,Symptom,nasal obstruction,223,240,llm
+PMC3950436_01,Condition,obstructive sleep apnea,315,338,llm
+PMC3950436_01,Symptom,shortness of breath,340,359,llm
+PMC3950436_01,Symptom,visual impairment,361,378,llm
+PMC3950436_01,Symptom,dysphagia,383,392,llm
+PMC3950436_01,Condition,recurrence of the tumor,467,490,llm
+PMC3950436_01,Treatment,chemo,543,548,llm
+PMC3950436_01,Treatment,radiotherapy,553,565,llm
+PMC3950436_01,Treatment,chemotherapy,757,769,llm
+PMC3950436_01,Treatment,EMLA cream,812,822,llm
+PMC3950436_01,Symptom,dysphonia,1018,1027,llm
+PMC3950436_01,Treatment,Ketamine,1513,1521,llm
+PMC3950436_01,Treatment,normal saline,1594,1607,llm
+PMC3950436_01,Treatment,dexmedetomidine,1712,1727,llm
+PMC3950436_01,Treatment,normal saline,1793,1806,llm
+PMC3950436_01,Treatment,EMLA 5 g cream 5%,1808,1825,llm
+PMC3950436_01,Exam,electrocardiogram,2151,2168,llm
+PMC3950436_01,Exam,pulse oximetry,2170,2184,llm
+PMC3950436_01,Exam,ultrasound,2316,2326,llm
+PMC3950436_01,Treatment,lidocaine,2351,2360,llm
+PMC3950436_01,Treatment,adrenaline,2366,2376,llm
+PMC4630775_01,Treatment,cesarean delivery,72,89,llm
+PMC4630775_01,Condition,prolonged rupture of membranes,94,124,llm
+PMC4630775_01,Symptom,desquamation of the palm,153,177,llm
+PMC4630775_01,Symptom,leathery appearance of the skin to the right dorsal hand and circumferential forearm,184,268,llm
+PMC4630775_01,Symptom,frank ischemia,274,288,llm
+PMC4630775_01,Condition,neonatal compartment syndrome,326,355,llm
+PMC4630775_01,Condition,neonatal compartment syndrome,408,437,llm
+PMC4630775_01,Condition,neonatal compartment syndrome,474,503,llm
+PMC4630775_01,Condition,neonatal compartment syndrome,553,582,llm
+PMC2700431_01,Condition,multiple injuries,133,150,llm
+PMC2700431_01,Condition,drug addict,161,172,llm
+PMC2700431_01,Condition,alcoholic,174,183,llm
+PMC2700431_01,Condition,hepatitis B and C positive,185,211,llm
+PMC2700431_01,Treatment,intubated,220,229,llm
+PMC2700431_01,Condition,fracture 3 and 4 cervical vertebra,283,317,llm
+PMC2700431_01,Condition,complete transaction of spinal cord at C4 level,318,365,llm
+PMC2700431_01,Condition,quadriplegic,367,379,llm
+PMC2700431_01,Condition,"fracture 4, 5, 6 ribs on the right side",382,421,llm
+PMC2700431_01,Condition,bilateral pneumothorax,427,449,llm
+PMC2700431_01,Treatment,bilateral chest tubes,451,472,llm
+PMC2700431_01,Condition,rupture spleen,484,498,llm
+PMC2700431_01,Condition,liver,503,508,llm
+PMC2700431_01,Treatment,spleenectomy,549,561,llm
+PMC2700431_01,Treatment,hepatic repair,566,580,llm
+PMC2700431_01,Treatment,elective surgical tracheostomy,681,711,llm
+PMC2700431_01,Treatment,ventilator,783,793,llm
+PMC2700431_01,Treatment,antibiotics,813,824,llm
+PMC2700431_01,Treatment,supportive care,830,845,llm
+PMC2700431_01,Treatment,nasogastric tube,887,903,llm
+PMC2700431_01,Treatment,extubation,926,936,llm
+PMC2700431_01,Symptom,bubbling and air leak from the mouth,993,1029,llm
+PMC2700431_01,Symptom,desaturating,1054,1066,llm
+PMC2700431_01,Symptom,febrile,1075,1082,llm
+PMC2700431_01,Exam,white blood cell level,1089,1111,llm
+PMC2700431_01,Treatment,suctioning,1127,1137,llm
+PMC2700431_01,Exam,Chest radiograph,1192,1208,llm
+PMC2700431_01,Exam,Bronchoscopy,1304,1316,llm
+PMC2700431_01,Exam,Intracuff pressure,1390,1408,llm
+PMC2700431_01,Treatment,Water dye,1452,1461,llm
+PMC2700431_01,Condition,tracheoesophageal fistula,1549,1574,llm
+PMC2700431_01,Treatment,Appropriate antibiotic,1576,1598,llm
+PMC2700431_01,Condition,aspiration pneumonia,1615,1635,llm
+PMC3557982_01,Exam,PCR,12,15,llm
+PMC3557982_01,Exam,urinary antigen detection,126,151,llm
+PMC3557982_01,Exam,tracheal and blood cultures,210,237,llm
+PMC3557982_01,Exam,Gram staining,239,252,llm
+PMC3557982_01,Exam,Respiratory viral cultures,350,376,llm
+PMC3557982_01,Exam,indirect immunofluorescence,466,493,llm
+PMC3557982_01,Exam,partial hexon gene sequencing,783,812,llm
+PMC3557982_01,Exam,Postmortem examination,874,896,llm
+PMC3557982_01,Exam,Examination,1082,1093,llm
+PMC3557982_01,Exam,Immunohistochemistry,1219,1239,llm
+PMC3557982_01,Exam,viral cultures,1493,1507,llm
+PMC3557982_01,Exam,partial hexon gene sequencing,1849,1878,llm
+PMC3557982_01,Condition,upper respiratory tract infection,2106,2139,llm
+PMC3557982_01,Condition,acute bilateral otitis media,2144,2172,llm
+PMC3557982_01,Condition,severe pneumonia,2253,2269,llm
+PMC3557982_01,Condition,Pneumonia,2441,2450,llm
+PMC3557982_01,Exam,nucleotide sequencing,2812,2833,llm
+PMC3557982_01,Exam,Phylogenetic analysis,3335,3356,llm
+PMC3557982_01,Exam,Restriction enzyme analysis,3479,3506,llm
+PMC3557982_01,Exam,phylogenetic analysis,3565,3586,llm
+PMC4310058_01,Symptom,indentation of his right parietal skull,50,89,llm
+PMC4310058_01,Condition,concussion,273,283,llm
+PMC4310058_01,Symptom,headaches,397,406,llm
+PMC4310058_01,Symptom,local tenderness,419,435,llm
+PMC4310058_01,Symptom,neurological symptoms,445,466,llm
+PMC4310058_01,Symptom,palpable defect and indentation of the right parietal bone,516,574,llm
+PMC4310058_01,Exam,imaging,670,677,llm
+PMC4310058_01,Exam,computed tomography (CT) scans,812,842,llm
+PMC4310058_01,Exam,magnetic resonance imaging (MRI),960,992,llm
+PMC4310058_01,Treatment,Excision of the skull defect,1079,1107,llm
+PMC4310058_01,Treatment,right parietal cranioplasty with titanium plate,1112,1159,llm
+PMC4310058_01,Condition,benign fibro-osseous lesion,2381,2408,llm
+PMC4310058_01,Condition,DF,2432,2434,llm
+PMC4310058_01,Condition,atypical FD,2504,2515,llm
+PMC10521634_01,Condition,UC,45,47,llm
+PMC10521634_01,Symptom,increased bowel movements,112,137,llm
+PMC10521634_01,Symptom,dizziness,160,169,llm
+PMC10521634_01,Symptom,rectal bleeding,175,190,llm
+PMC10521634_01,Condition,left-sided UC,228,241,llm
+PMC10521634_01,Treatment,corticosteroids,274,289,llm
+PMC10521634_01,Treatment,oral mesalamine,302,317,llm
+PMC10521634_01,Symptom,bloody diarrhea,468,483,llm
+PMC10521634_01,Symptom,fever,506,511,llm
+PMC10521634_01,Symptom,abdominal pain,517,531,llm
+PMC10521634_01,Exam,colonoscopy,566,577,llm
+PMC10521634_01,Condition,extensive colitis,585,602,llm
+PMC10521634_01,Exam,hemoglobin (Hb) level,687,708,llm
+PMC10521634_01,Exam,platelet count,724,738,llm
+PMC10521634_01,Exam,CRP level,757,766,llm
+PMC10521634_01,Exam,ferritin,789,797,llm
+PMC10521634_01,Exam,albumin,802,809,llm
+PMC10521634_01,Treatment,VDZ,884,887,llm
+PMC10521634_01,Treatment,Venous thrombosis prophylaxis,913,942,llm
+PMC10521634_01,Treatment,low molecular weight heparin (LMWH),965,1000,llm
+PMC10521634_01,Exam,FC levels,1031,1040,llm
+PMC10521634_01,Treatment,VDZ treatment,1163,1176,llm
+PMC10521634_01,Symptom,mild thrombocytosis,1205,1224,llm
+PMC10521634_01,Exam,Hb,1237,1239,llm
+PMC10521634_01,Exam,ferritin,1241,1249,llm
+PMC10521634_01,Exam,CRP,1251,1254,llm
+PMC10521634_01,Exam,FC,1256,1258,llm
+PMC10521634_01,Exam,albumin,1264,1271,llm
+PMC10521634_01,Symptom,massive lower GI bleeding,1379,1404,llm
+PMC10521634_01,Exam,colonoscopy,1408,1419,llm
+PMC10521634_01,Symptom,erythema,1441,1449,llm
+PMC10521634_01,Symptom,hemodynamically unstable,1602,1626,llm
+PMC10521634_01,Exam,CT scan,1685,1692,llm
+PMC10521634_01,Symptom,active diffuse arterial bleeding,1714,1746,llm
+PMC10521634_01,Treatment,Urgent subtotal colectomy and splenectomy,1819,1860,llm
+PMC10521634_01,Condition,malignancy,2063,2073,llm
+PMC10521634_01,Condition,dysplasia,2077,2086,llm
+PMC10521634_01,Symptom,diffuse erosions,2144,2160,llm
+PMC10521634_01,Symptom,fissuring ulcers,2162,2178,llm
+PMC10521634_01,Symptom,focal transmural inflammation,2184,2213,llm
+PMC10521634_01,Treatment,topic 5-ASA,2299,2310,llm
+PMC10521634_01,Treatment,LMWH,2315,2319,llm
+PMC10521634_01,Condition,post-splenectomy thrombocytosis,2333,2364,llm
+PMC10521634_01,Treatment,infliximab biosimilar (IFX-B),2397,2426,llm
+PMC10521634_01,Symptom,minor rectal bleeding,2483,2504,llm
+PMC10521634_01,Treatment,IFX-B,2630,2635,llm
+PMC10521634_01,Treatment,IFX-B,2697,2702,llm
+PMC10521634_01,Condition,septic complication,2738,2757,llm
+PMC10521634_01,Condition,abdominal abscess,2762,2779,llm
+PMC10521634_01,Exam,CT scan,2805,2812,llm
+PMC10521634_01,Treatment,drainage of an underlying abscess,2842,2875,llm
+PMC10521634_01,Exam,endoscopy,2911,2920,llm
+PMC10521634_01,Symptom,cryptitis,2982,2991,llm
+PMC10521634_01,Symptom,crypt abscesses,2996,3011,llm
+PMC10521634_01,Treatment,IFX-B,3084,3089,llm
+PMC10521634_01,Treatment,azathioprine (AZA),3109,3127,llm
+PMC10521634_01,Treatment,restorative procedure and anastomosis,3316,3353,llm
+PMC11368112_01,Symptom,chest tightness,43,58,llm
+PMC11368112_01,Symptom,fever,63,68,llm
+PMC11368112_01,Condition,lower extremity venous thrombosis,157,190,llm
+PMC11368112_01,Condition,pulmonary nodules,192,209,llm
+PMC11368112_01,Condition,hypertension,232,244,llm
+PMC11368112_01,Symptom,dyspnea,287,294,llm
+PMC11368112_01,Symptom,intermittent fever,310,328,llm
+PMC11368112_01,Symptom,chills,333,339,llm
+PMC11368112_01,Symptom,temperature of 38.7 C,377,398,llm
+PMC11368112_01,Symptom,rapid respiration,405,422,llm
+PMC11368112_01,Exam,WBC,499,502,llm
+PMC11368112_01,Exam,neutrophils,519,530,llm
+PMC11368112_01,Exam,CRP,537,540,llm
+PMC11368112_01,Exam,ESR,551,554,llm
+PMC11368112_01,Exam,D-dimer,569,576,llm
+PMC11368112_01,Exam,Venous ultrasound,590,607,llm
+PMC11368112_01,Condition,"thrombosis in the common femoral vein, bilateral external iliac veins, and left superficial femoral vein in both lower limbs",617,741,llm
+PMC11368112_01,Exam,ECG,743,746,llm
+PMC11368112_01,Symptom,sinus tachycardia,757,774,llm
+PMC11368112_01,Exam,Pulmonary CTA,776,789,llm
+PMC11368112_01,Condition,"embolism in both lower pulmonary artery branches, a new embolus in the right lower pulmonary artery branch, and exudative changes in the lower lobes of both lungs",800,962,llm
+PMC11368112_01,Condition,pulmonary embolism (PE),1060,1083,llm
+PMC11368112_01,Symptom,temperature spiked to 39.5 C,1107,1135,llm
+PMC11368112_01,Symptom,chills,1152,1158,llm
+PMC11368112_01,Treatment,anti-infective therapy,1195,1217,llm
+PMC11368112_01,Treatment,meropenem,1223,1232,llm
+PMC11368112_01,Treatment,linezolid,1237,1246,llm
+PMC11368112_01,Symptom,fever,1252,1257,llm
+PMC11368112_01,Symptom,peak of 39.8 C,1280,1294,llm
+PMC11368112_01,Exam,Blood and sputum cultures,1332,1357,llm
+PMC11368112_01,Symptom,high fever,1417,1427,llm
+PMC11368112_01,Treatment,anti-infective and antipyretic treatment,1498,1538,llm
+PMC11368112_01,Exam,esophageal echocardiogram,1563,1588,llm
+PMC11368112_01,Condition,hyperechoic right atrium with a widened coronary sinus,1605,1659,llm
+PMC11368112_01,Treatment,surgery to remove an intracardiac mass,1703,1741,llm
+PMC11368112_01,Condition,3 x 3 cm cystic mass containing yellow cloudy fluid in the coronary sinus of the right atrium,1778,1871,llm
+PMC11368112_01,Exam,cryopathologic analysis,1888,1911,llm
+PMC11368112_01,Condition,inflammatory exudation with necrotic tissue and infiltration of inflammatory cells,1922,2004,llm
+PMC11368112_01,Condition,tuberculosis,2148,2160,llm
+PMC11368112_01,Condition,fungal infection,2165,2181,llm
+PMC11368112_01,Symptom,"multiple ulcers (0.2-0.8 cm in diameter) on the patient's bilateral lower extremities, groin, and scrotum",2262,2367,llm
+PMC11368112_01,Symptom,scattered old rashes,2380,2400,llm
+PMC11368112_01,Symptom,multiple ulcers on the tongue and labium,2442,2482,llm
+PMC11368112_01,Exam,skin biopsy,2543,2554,llm
+PMC11368112_01,Condition,epidermal ulceration with lipofuscinosis,2571,2611,llm
+PMC11368112_01,Condition,BD,2625,2627,llm
+PMC11368112_01,Treatment,methylprednisolone,2942,2960,llm
+PMC11368112_01,Treatment,cyclosporine,3075,3087,llm
+PMC11368112_01,Treatment,warfarin,3111,3119,llm
+PMC11368112_01,Exam,ESR,3260,3263,llm
+PMC11368112_01,Exam,CRP,3268,3271,llm
+PMC11368112_01,Exam,pulmonary artery CTA,3417,3437,llm
+PMC11722600_01,Symptom,abdominal pain,110,124,llm
+PMC11722600_01,Symptom,abdominal pain in RIF,363,384,llm
+PMC11722600_01,Symptom,localized tenderness in the RIF,391,422,llm
+PMC11722600_01,Symptom,McBurney's point was positive,460,489,llm
+PMC11722600_01,Exam,white blood cells,553,570,llm
+PMC11722600_01,Exam,C-reactive protein (CRP),620,644,llm
+PMC11722600_01,Exam,erythrocyte sedimentation rate,670,700,llm
+PMC11722600_01,Exam,chorionic gonadotropin,737,759,llm
+PMC11722600_01,Exam,Abdominal and pelvic ultrasound,796,827,llm
+PMC11722600_01,Exam,Abdominal CT with intravenous contrast,882,920,llm
+PMC11722600_01,Condition,phlegmonous appendicitis,1130,1154,llm
+PMC11722600_01,Symptom,"appendix swollen, erythematous and thickened",1188,1232,llm
+PMC11722600_01,Symptom,purulent material in the lumen and fibrinous exudates on the serial surface,1239,1314,llm
+PMC11722600_01,Condition,inflammatory congestion of the right fallopian tube,1331,1382,llm
+PMC11722600_01,Treatment,laparoscopic appendectomy,1386,1411,llm
+PMC11722600_01,Treatment,right salpingectomy,1475,1494,llm
+PMC11722600_01,Condition,endometriosis,1577,1590,llm
+PMC11722600_01,Exam,Histopathology of the appendix,1688,1718,llm
+PMC11722600_01,Condition,endometriosis,1831,1844,llm
+PMC11722600_01,Exam,fallopian tube histology,2158,2182,llm
+PMC11722600_02,Condition,endometriosis,39,52,llm
+PMC11722600_02,Treatment,hormonal treatment,56,74,llm
+PMC11722600_02,Treatment,previous surgeries,76,94,llm
+PMC11722600_02,Treatment,cesarean sections,109,126,llm
+PMC11722600_02,Treatment,laparoscopic exploration with resection of pelvic endometriotic foci,133,201,llm
+PMC11722600_02,Symptom,abdominal pain,234,248,llm
+PMC11722600_02,Symptom,oral intolerance,332,348,llm
+PMC11722600_02,Symptom,fever,353,358,llm
+PMC11722600_02,Symptom,abdominal pain,416,430,llm
+PMC11722600_02,Exam,Physical examination,432,452,llm
+PMC11722600_02,Symptom,abdominal pain,460,474,llm
+PMC11722600_02,Symptom,McBurney's sign,522,537,llm
+PMC11722600_02,Symptom,Rebound tenderness,539,557,llm
+PMC11722600_02,Symptom,Blumberg sign,601,614,llm
+PMC11722600_02,Exam,Laboratory tests,645,661,llm
+PMC11722600_02,Symptom,leukocytosis,672,684,llm
+PMC11722600_02,Exam,CRP,741,744,llm
+PMC11722600_02,Condition,acute appendicitis,798,816,llm
+PMC11722600_02,Exam,abdominal and pelvic CT,834,857,llm
+PMC11722600_02,Condition,appendiceal phlegmon,1009,1029,llm
+PMC11722600_02,Condition,advanced appendicitis,1051,1072,llm
+PMC11722600_02,Treatment,non-operative treatment with intravenous antibiotics,1074,1126,llm
+PMC11722600_02,Symptom,fever,1186,1191,llm
+PMC11722600_02,Symptom,abdominal pain,1203,1217,llm
+PMC11722600_02,Symptom,tachycardia,1219,1230,llm
+PMC11722600_02,Exam,rising acute phase reactants,1236,1264,llm
+PMC11722600_02,Treatment,exploratory laparoscopy,1277,1300,llm
+PMC11722600_02,Condition,abscess,1466,1473,llm
+PMC11722600_02,Treatment,surgery,1516,1523,llm
+PMC11722600_02,Treatment,Jackson Pratt (JP) drains,1591,1616,llm
+PMC11722600_02,Exam,Bacteriological study,1670,1691,llm
+PMC11722600_02,Exam,control CT,1814,1824,llm
+PMC11722600_02,Exam,follow-up CT,1975,1987,llm
+PMC11722600_02,Treatment,laparoscopic appendectomy,2170,2195,llm
+PMC11722600_02,Treatment,Laparoscopic appendectomy,2350,2375,llm
+PMC11722600_02,Exam,Histopathological examination,2657,2686,llm
+PMC11722600_02,Condition,endometriosis,2958,2971,llm

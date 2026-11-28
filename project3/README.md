@@ -1,0 +1,203 @@
+# Projeto `Extração de Grafos de Conhecimento de Relatos de Caso Clínico com Modelos de Linguagem`
+# Project `Knowledge Graph Extraction from Clinical Case Reports with Language Models`
+
+## Slides
+
+> A completar: link para `assets/slides/apresentacao-projeto3.pdf`.
+
+## Demonstração Executável
+
+Notebooks do Google Colab (instruções em [`src/README.md`](src/README.md)):
+
+- [Fases temporais com LLM](pipelines/notebooks/fases_llm_gemini.ipynb)
+- [Fases temporais com embeddings](pipelines/notebooks/fases_embeddings.ipynb)
+- [Relações com LLM](pipelines/notebooks/relacoes_llm_gemini.ipynb)
+- [Entidades com LLM e BiomedBERT (inclui o MACCROBAT)](pipelines/notebooks/entidades_llm_bert.ipynb)
+
+> A completar: link da aplicação.
+
+## Metodologia
+
+A etapa 3 parte do extrator dos Projetos 1 (regras) e 2 (n-gramas, PMI e aprendizado de máquina clássico) e pergunta, frente por frente, o que um modelo de linguagem acrescenta. Para que a comparação seja direta, cada frente usa **a mesma referência de avaliação da etapa 2** e só acrescenta linhas novas à tabela que já existia.
+
+| Frente | Referência (da etapa 2) | Métodos novos |
+|---|---|---|
+| Entidades | 247 entidades da V2 nos 11 casos de avaliação | LLM zero-shot, BiomedBERT com rótulos fracos e BiomedBERT treinado no MACCROBAT, sozinhos e unidos ao léxico |
+| Relações | 97 pares exame–condição e tratamento–condição rotulados à mão | LLM zero-shot e combinações com regras e Naive Bayes |
+| Linha do tempo | 108 eventos com fase anotada nos 11 casos de avaliação | embeddings de frase e LLM zero-shot |
+
+O modelo de linguagem usado é o **Gemini (`gemini-3.5-flash-lite`)**, pela API gratuita do Google AI Studio, com temperatura 0. Ele foi escolhido por ser gratuito e por ser de outra empresa que não a do assistente que fez a anotação preliminar das fases, o que evita avaliar um modelo contra uma referência produzida por um modelo parecido. Todas as respostas foram guardadas em CSV (`data/interim/`), o que torna os resultados reproduzíveis sem novas chamadas.
+
+### Linha do tempo: fase de cada evento
+
+Na etapa 2, cada evento do grafo (sintoma, exame, condição ou tratamento) recebe uma de quatro fases do relato: `ANTECEDENTE`, `APRESENTACAO`, `CURSO` ou `SEGUIMENTO`. Regras seguras rotulam parte dos eventos e uma regressão logística sobre n-gramas do contexto preenche o resto. Na etapa 3 testamos duas substituições para essa regressão:
+
+1. **Embeddings de frase.** A frase do evento, com as expressões usadas pelas regras apagadas e a entidade entre colchetes, é codificada por dois modelos: `all-MiniLM-L6-v2` (geral) e `S-PubMedBert-MS-MARCO` (biomédico). Uma regressão logística é treinada com os mesmos 331 eventos rotulados por regra dos casos de desenvolvimento, com e sem as demais características da etapa 2 (tipo e termo da entidade, posição no relato, fase dos vizinhos). A regularização é escolhida por validação cruzada agrupada por caso, nunca olhando a referência.
+2. **LLM zero-shot.** O Gemini recebe a definição das quatro fases, **o relato inteiro**, a frase com a entidade marcada e responde uma palavra.
+
+~~~python
+f"Full case report:\n\"\"\"\n{texto[linha.case_id]}\n\"\"\"\n\n"
+f"Sentence (the event is in brackets):\n{linha.frase}\n\n"
+f"Event: {linha.termo} ({linha.tipo})\nPhase:"
+~~~
+
+### Relações entre entidades
+
+Os 97 pares da etapa 2 (54 exame–condição para `INDICATES` e 43 tratamento–condição para `TREATS`, 71 relações verdadeiras) são apresentados ao Gemini com o relato inteiro, a frase com as entidades marcadas e uma pergunta de sim ou não. O LLM não recebe nenhum exemplo dos pares (zero-shot), então todos servem de teste. Além do LLM sozinho, avaliamos três combinações definidas antes de ver o resultado: regras OU LLM; LLM E Naive Bayes; regras OU (LLM E Naive Bayes).
+
+### Entidades
+
+A referência são as 247 entidades da V2 nos 11 casos de avaliação, com a métrica da etapa 2: uma entidade prevista conta como acerto se o trecho sobrepõe uma entidade da V2 do mesmo tipo, e a revocação conta as entidades da V2 sobrepostas por alguma prevista. Os 11 casos nunca entram em treino. Comparamos três extratores novos com os léxicos da etapa 2:
+
+1. **LLM zero-shot.** O Gemini recebe o relato inteiro, a definição dos quatro tipos (Symptom, Exam, Condition, Treatment), oito termos de cada tipo tirados do léxico V1 (escrito a partir dos casos de desenvolvimento) e devolve uma lista JSON de trechos com o tipo. O prompt pede para copiar o trecho do texto e para ignorar achados negados, história familiar e tratamentos só cogitados. Cada trecho devolvido é procurado em todas as suas ocorrências no relato, ficando as mais longas sem sobreposição.
+2. **BiomedBERT com rótulos fracos.** O `microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext` é ajustado para classificação de tokens (BIO, 9 rótulos). Os rótulos de treino vêm do próprio extrator da etapa 2 (`project2/src/build_graph.py` com léxico e gatilhos da V1), rodado nos 45 casos de desenvolvimento e nos 1000 casos extras da V3+: 5923 menções em 935 casos. Como o extrator já descarta menções negadas, "no fever" vira exemplo negativo, como na V2.
+3. **BiomedBERT treinado no MACCROBAT** (segunda fonte de dados, ver abaixo): 200 relatos com anotação de especialistas, convertidos para os quatro tipos do grafo. Treinamos com o MACCROBAT sozinho e com o MACCROBAT junto com os rótulos fracos.
+
+O treino usa janelas de 256 tokens com sobreposição de 64, AdamW com taxa 3e-5, lote 16 e 3 épocas (4 no MACCROBAT sozinho), sem nenhum ajuste olhando a referência. Cada extrator também foi avaliado unido a um léxico: mantém-se tudo o que o léxico encontra e acrescenta-se do modelo só o que não sobrepõe o léxico.
+
+**Um cuidado na avaliação:** os `nodes.csv` de avaliação da V1 e da V2 foram gerados num checkout com quebras de linha `\r\n`, então seus offsets ficam deslocados em relação aos da V3 e da V3+ (`\n`). O notebook converte os offsets antes de comparar; com isso V1 e V3 reproduzem exatamente os números do README da etapa 2.
+
+### Confronto com Trabalho Anterior
+
+**Linha do tempo (108 eventos anotados):**
+
+| Estratégia | Cobertura | Acertos | Acurácia | F1 macro |
+|---|---:|---:|---:|---:|
+| Regras (etapa 2) | 41/108 (38%) | 33 | 0,805 | 0,777 |
+| Regras + LR n-gramas (etapa 2) | 80/108 (74%) | 62 | 0,775 | 0,763 |
+| Regras + LR MiniLM | 82/108 (76%) | 52 | 0,634 | 0,595 |
+| Regras + LR PubMedBERT | 54/108 (50%) | 38 | 0,704 | 0,728 |
+| Regras + LR MiniLM + entidade/posição/vizinhos | 101/108 (94%) | 67 | 0,663 | 0,651 |
+| Regras + LR PubMedBERT + entidade/posição/vizinhos | 103/108 (95%) | 67 | 0,650 | 0,639 |
+| Regras + LLM | 108/108 (100%) | 77 | 0,713 | 0,696 |
+| **LLM sozinho** | **108/108 (100%)** | **80** | 0,741 | 0,729 |
+
+**Relações (97 pares rotulados):**
+
+| Relação | Método | Precisão | Revocação | F1 | Acurácia |
+|---|---|---:|---:|---:|---:|
+| INDICATES | Regras (etapa 1) | 1,000 | 0,571 | 0,727 | 0,667 |
+| INDICATES | Regras + gatilhos PMI (etapa 2) | 0,935 | 0,690 | 0,795 | 0,722 |
+| INDICATES | Naive Bayes (etapa 2) | 0,769 | 0,952 | 0,851 | 0,741 |
+| INDICATES | **LLM** | 0,905 | 0,905 | **0,905** | **0,852** |
+| INDICATES | Regras OU (LLM E Naive Bayes) | 0,902 | 0,881 | 0,892 | 0,833 |
+| TREATS | Regras (etapa 1) | 0,944 | 0,586 | 0,723 | 0,698 |
+| TREATS | Naive Bayes (etapa 2) | 0,806 | 0,862 | 0,833 | 0,767 |
+| TREATS | LLM | 0,862 | 0,862 | 0,862 | 0,814 |
+| TREATS | **Regras OU LLM** | 0,867 | 0,897 | **0,881** | **0,837** |
+
+**Entidades (247 entidades da V2, sobreposição e mesmo tipo):**
+
+| Sistema | Previstas | Precisão | Revocação | F1 |
+|---|---:|---:|---:|---:|
+| V1, léxico manual (etapa 1) | 95 | 0,989 | 0,381 | 0,550 |
+| V3, léxico aprendido (etapa 2) | 111 | 0,847 | 0,381 | 0,525 |
+| **V3+, léxico aprendido + 1000 casos (etapa 2)** | 143 | 0,895 | 0,518 | **0,656** |
+| LLM zero-shot | 412 | 0,466 | 0,789 | 0,586 |
+| V1 + LLM | 425 | 0,487 | 0,838 | 0,616 |
+| V3+ + LLM | 442 | 0,495 | **0,887** | 0,636 |
+| BiomedBERT, rótulos fracos V1 | 109 | 0,872 | 0,385 | 0,534 |
+| BiomedBERT, MACCROBAT | 755 | 0,289 | 0,842 | 0,430 |
+| V1 + BiomedBERT MACCROBAT | 760 | 0,296 | 0,879 | 0,443 |
+| BiomedBERT, MACCROBAT + rótulos fracos | 136 | 0,787 | 0,429 | 0,555 |
+| V1 + BiomedBERT MACCROBAT + rótulos fracos | 157 | 0,809 | 0,514 | 0,629 |
+
+Revocação por tipo (fração das entidades da V2 de cada tipo encontrada):
+
+| Tipo | Na V2 | V1 | V3+ | LLM | BERT fraco | BERT MACCROBAT | BERT MACCROBAT + fracos |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Symptom | 36 | 0,58 | 0,58 | 1,00 | 0,58 | 1,00 | 0,67 |
+| Exam | 75 | 0,61 | 0,69 | 0,75 | 0,63 | 0,97 | 0,68 |
+| Condition | 69 | 0,17 | 0,39 | 0,73 | 0,17 | 0,58 | 0,17 |
+| Treatment | 67 | 0,22 | 0,42 | 0,79 | 0,22 | 0,88 | 0,28 |
+
+Tabelas completas: [`outputs/evaluation/fases/`](outputs/evaluation/fases/), [`outputs/evaluation/relations/`](outputs/evaluation/relations/) e [`outputs/evaluation/entities/`](outputs/evaluation/entities/).
+
+## Trabalhos Estudados
+
+> A completar.
+
+## Fonte de Dados Adicionais
+
+| Base | Endereço | Uso |
+|---|---|---|
+| MACCROBAT2020 (Caufield et al., 2019) | [figshare](https://doi.org/10.6084/m9.figshare.9764942.v2); versão em JSON usada: [`singh-aditya/MACCROBAT_biomedical_ner`](https://huggingface.co/datasets/singh-aditya/MACCROBAT_biomedical_ner) | treino supervisionado do BiomedBERT para entidades |
+| MultiCaRe, 1000 casos extras (já usados na V3+) | `project2/data/external/cases_extra.csv` | texto para os rótulos fracos do BiomedBERT |
+
+O **MACCROBAT** reúne 200 relatos de caso do PubMed Central anotados à mão com 41 tipos de entidade (24 795 trechos; 24 793 conferem com o texto na versão em JSON). Os tipos foram convertidos para os do grafo assim:
+
+| MACCROBAT | Grafo | Trechos |
+|---|---|---:|
+| `Diagnostic_procedure` | Exam | 4574 |
+| `Sign_symptom` | Symptom | 3347 |
+| `Medication`, `Therapeutic_procedure` | Treatment | 2098 |
+| `Disease_disorder` | Condition | 1309 |
+
+Os demais tipos (estrutura anatômica, descrição detalhada, valor de exame, data, gravidade, dose...) viram "fora de entidade". `Lab_value` ficou de fora de propósito: no MACCROBAT ele marca o valor ("elevated", "12 mg/dL"), e a V2 anota o nome do exame. Trechos aninhados são resolvidos mantendo o mais longo. Conferimos que nenhum dos 11 casos de avaliação aparece no MACCROBAT.
+
+A diferença de esquema é grande: o MACCROBAT anota tudo o que é clínico em cada frase, inclusive achados negados, normais e valores, enquanto o grafo da etapa 2 só guarda os fatos afirmados sobre o paciente. Essa diferença explica a revocação alta e a precisão baixa do modelo treinado só no MACCROBAT (ver Resultados).
+
+## Modelo Lógico
+
+> A completar. A fase continua sendo um atributo do nó de evento (`phase`), agora com `phase_source = llm` quando vem do modelo de linguagem.
+
+## Análises que podem ser realizadas
+
+> A completar.
+
+## Ferramentas
+
+- **Google Colab** para todos os experimentos.
+- **Gemini API** (`google-genai`), modelo `gemini-3.5-flash-lite`, camada gratuita. O modelo `gemini-3.5-flash` completo foi testado, mas deu muitos erros de limite na camada gratuita; os modelos 2.5 não estavam disponíveis para contas novas.
+- **sentence-transformers** para os embeddings (MiniLM e PubMedBERT).
+- **scikit-learn** para as regressões logísticas e as métricas, reaproveitando o código da etapa 2 (`project2/src/fases_temporais.py`).
+- **PyTorch** e **Hugging Face `transformers`** para ajustar o BiomedBERT em classificação de tokens (GPU T4 do Colab, cerca de 15 minutos para os três modelos).
+- O extrator da etapa 2 (`project2/src/build_graph.py`) para gerar os rótulos fracos.
+
+## Resultados
+
+### Linha do tempo
+
+1. **O LLM posiciona todos os eventos e acerta 18 a mais que a etapa 2** (80 contra 62), com acurácia só 3 pontos menor (0,741 contra 0,775).
+2. **"Regras primeiro" não ajuda.** Nos 41 eventos que as regras decidem, o LLM acerta 36 e as regras 33. Por isso o LLM sozinho fica acima de regras + LLM, o contrário do que esperávamos.
+3. **Embeddings de frase cobrem mais, mas erram mais.** Com as características da etapa 2, chegam a 95% de cobertura e 67 acertos, mas a acurácia cai para 0,65. O modelo biomédico não supera o geral. Na validação cruzada com rótulos de regra eles empatam com a etapa 2 (0,74 contra 0,734); só caem na referência, que inclui eventos sem regra.
+4. **A fase é uma propriedade do documento, não da frase.** O embedding de uma frase representa do que ela fala (um exame, um sintoma), não quando acontece. A projeção t-SNE mostra isso: só a apresentação forma grupos. O LLM, que lê o relato inteiro, é o único método que melhora.
+
+![Projeção t-SNE dos embeddings PubMedBERT, cor = fase dada pela regra](assets/images/tsne_fases.png)
+
+5. **Mais da metade dos erros do LLM (15 de 28) está num caso só**, o PMC9529523_01: a paciente volta um ano depois com toxicidade da hidroxicloroquina, e o LLM classifica a investigação dessa readmissão como `CURSO`, enquanto a referência diz `SEGUIMENTO`. Fora desse caso, o LLM acerta 84%. É uma questão de definição, já que a readmissão é o episódio principal do relato; o grupo revisou a referência e manteve `SEGUIMENTO`.
+
+### Relações
+
+1. **O LLM é o melhor método isolado nas duas relações.** Em `INDICATES`, F1 0,905 contra 0,851 do Naive Bayes, com precisão 0,905 (o Naive Bayes dizia "sim" para quase tudo). Em `TREATS`, F1 0,862 contra 0,833.
+2. **Regras e LLM se completam em `TREATS`:** regras OU LLM chega a F1 0,881. Em `INDICATES` as regras não acrescentam nada, porque o LLM já aceita todos os 24 pares que elas aceitam.
+3. **Exigir concordância com o Naive Bayes piora:** "LLM E Naive Bayes" perde revocação sem ganhar precisão.
+4. **Os erros são equilibrados** (8 falsos positivos e 8 falsos negativos em 97). Parte dos falsos negativos é discutível na própria referência: em "packed red blood cells and platelets for worsening anemia and thrombocytopenia, respectively", o LLM diz que as hemácias não tratam a trombocitopenia, o que está correto pela palavra "respectively". Os falsos positivos típicos são coocorrências sem relação, como "hydroxychloroquine level ... (in SLE, the target level is...)".
+
+### Entidades
+
+1. **Nenhum modelo de linguagem supera o léxico da V3+ em F1** (0,656). O melhor resultado com modelo é V3+ + LLM (0,636), seguido de V1 + BiomedBERT MACCROBAT + rótulos fracos (0,629), que chega quase ao mesmo ponto da V3+ partindo só do léxico manual da V1.
+2. **O LLM é o que mais encontra**: sozinho, recupera 79% das entidades da V2, contra 52% da V3+, e é o único que vai bem em condições (0,73) e tratamentos (0,79), os tipos em que os léxicos falham. Unido à V3+, chega a 89% de revocação.
+3. **A precisão do LLM (0,47) está subestimada pela referência.** A V2 é um léxico ampliado à mão, não uma anotação exaustiva. Entre os 211 trechos do LLM que não sobrepõem nada da V2 há muitas entidades corretas que a V2 não tem, como *systemic lupus erythematosus*, *interstitial lung disease*, *pulmonary hypertension*, *CRP*, *ferritin*, *nitroglycerin* e *mycophenolate mofetil*. Outra parte vem do alinhamento: o LLM lista "fever" uma vez e o trecho é marcado em todas as ocorrências, inclusive em "no fever". A lista está em [`llm_fora_da_v2_para_revisao.csv`](outputs/evaluation/entities/llm_fora_da_v2_para_revisao.csv), com contexto e uma coluna para revisão manual.
+4. **Rótulos fracos ensinam o léxico, não além dele.** O BiomedBERT treinado só com os rótulos da V1 reproduz a V1 (revocação 0,385 contra 0,381, com precisão menor). A perda de treino chega a 0,014: o modelo aprende a decorar os termos, e o que o léxico não marca vira exemplo negativo.
+5. **O MACCROBAT traz o que faltava, mas no esquema dele.** Treinado só no MACCROBAT, o BiomedBERT acha 84% das entidades da V2 (97% dos exames), mas prevê 755 trechos, porque o MACCROBAT anota como sintoma ou exame qualquer achado, inclusive negado ou normal. Somado aos rótulos fracos, o modelo fica entre os dois: precisão 0,79, revocação 0,43, e acerta 27 entidades que nem a V3+ tinha, como *headaches*, *malaise*, *alopecia*, *sepsis*, *pericardial effusion*, *thrombotic microangiopathy*, *amoxicillin* e *plasmapheresis*.
+6. **Exigir concordância não ajuda.** Uma combinação testada depois de ver os resultados, manter só os trechos em que LLM e BiomedBERT MACCROBAT concordam, não melhorou a precisão (0,49) e, unida à V3+, deu F1 0,653.
+
+### Aplicação
+
+> A completar (Henrique): paciente virtual.
+
+## Como Modelos de Linguagem foram Usados
+
+| Tarefa | Modelo | Como |
+|---|---|---|
+| Fase temporal de cada evento | Gemini `gemini-3.5-flash-lite` | zero-shot, relato inteiro no prompt, uma palavra de resposta |
+| Fase temporal de cada evento | MiniLM e PubMedBERT (embeddings) | representação da frase para uma regressão logística treinada com rótulos de regra |
+| Relações `INDICATES` e `TREATS` | Gemini `gemini-3.5-flash-lite` | zero-shot, pergunta de sim ou não por par, relato inteiro no prompt |
+| Entidades | Gemini `gemini-3.5-flash-lite` | zero-shot, relato inteiro no prompt, resposta em JSON com trecho e tipo |
+| Entidades | BiomedBERT (`microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext`) | ajuste fino em classificação de tokens com rótulos fracos do extrator V1, com o MACCROBAT e com os dois juntos |
+| > a completar (aplicação) | | |
+
+## Referências Bibliográficas
+
+> A completar.
