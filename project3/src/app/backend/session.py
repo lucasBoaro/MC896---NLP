@@ -8,7 +8,7 @@ import uuid
 from dataclasses import dataclass, field
 from typing import Any
 
-from llm import LLMConfigurationError, chat_as_patient, evaluate_submission, match_exams_with_llm
+from llm import LLMConfigurationError, chat_as_patient, match_exams_with_llm
 
 
 EXAM_SYNONYMS_PT_EN: list[tuple[list[str], list[str]]] = [
@@ -200,7 +200,6 @@ class ConsultationSession:
     revealed_node_ids: set[str] = field(default_factory=set)
     history: list[dict[str, str]] = field(default_factory=list)
     unlocked_exams: list[dict[str, Any]] = field(default_factory=list)
-    submitted: bool = False
     secret_terms: list[str] = field(default_factory=list)
 
     @classmethod
@@ -435,35 +434,10 @@ class ConsultationSession:
             "results": newly_unlocked or all_matched_serialized,
         }
 
-    def submit(self, diagnosis_input: str, treatment_input: str) -> dict[str, Any]:
-        self.submitted = True
+    def build_graph(self) -> dict[str, Any]:
+        """Subgrafo completo do caso, marcando o que foi investigado na sessão. Não chama o LLM."""
         nodes = self.case_data["nodes"]
         edges = self.case_data["edges"]
-
-        target_conditions = [n for n in nodes if self.node_roles.get(n["id"]) == "diagnosis"]
-        target_treatments = [n for n in nodes if self.node_roles.get(n["id"]) == "treatment"]
-        revealed_nodes = [n for n in nodes if n["id"] in self.revealed_node_ids]
-
-        node_label_map = {n["id"]: n["label"] for n in nodes}
-        node_label_map[self.case_data["case_node"]["id"]] = self.case_data["case_id"]
-
-        enriched_edges_for_eval = [
-            {
-                **e,
-                "source_label": node_label_map.get(e["source"], e["source"]),
-                "target_label": node_label_map.get(e["target"], e["target"]),
-            }
-            for e in edges
-        ]
-
-        evaluation = evaluate_submission(
-            diagnosis_input=diagnosis_input,
-            treatment_input=treatment_input,
-            target_conditions=target_conditions,
-            target_treatments=target_treatments,
-            edges=enriched_edges_for_eval,
-            revealed_nodes=revealed_nodes,
-        )
 
         # Monta subgrafo completo para o Debriefing
         graph_nodes: list[dict[str, Any]] = []
@@ -522,7 +496,6 @@ class ConsultationSession:
             "case_id": self.case_id,
             "case_title": cnode.get("title", ""),
             "demographics": cnode.get("demographics_pt", ""),
-            "evaluation": evaluation,
             "graph": {
                 "nodes": graph_nodes,
                 "links": graph_links,

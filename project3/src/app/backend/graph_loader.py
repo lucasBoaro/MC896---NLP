@@ -130,6 +130,63 @@ def _format_demographics_pt(age_raw: str, gender_raw: str) -> str:
     return g
 
 
+def _merge_key(node: dict[str, Any]) -> tuple[str, str]:
+    """Chave para fundir menções repetidas: tipo + nome normalizado (minúsculas, sem pontuação, sem plural simples)."""
+    text = re.sub(r"[^a-z0-9]+", " ", (node.get("label") or node.get("mention_text") or "").lower()).strip()
+    tokens = text.split()
+    if tokens:
+        last = tokens[-1]
+        if len(last) > 4 and last.endswith("s") and not last.endswith(("ss", "us", "is")):
+            tokens[-1] = last[:-1]
+    return node["type"], " ".join(tokens)
+
+
+def _merge_duplicate_mentions(
+    nodes: list[dict[str, Any]], edges: list[dict[str, Any]]
+) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+    """Funde, dentro de um caso, os nós do mesmo tipo com o mesmo nome normalizado.
+
+    Cada menção vira um nó no extrator, então "electrocardiogram" citado cinco vezes gera
+    cinco nós. Aqui fica um nó por conceito (a primeira menção, que define fase e evidência),
+    com ``mention_count``; as arestas são redirecionadas e as repetidas, removidas.
+    """
+    representative: dict[tuple[str, str], dict[str, Any]] = {}
+    id_map: dict[str, str] = {}
+    merged: list[dict[str, Any]] = []
+    for n in nodes:  # já ordenados por posição no relato
+        key = _merge_key(n)
+        if not key[1]:
+            key = (n["type"], n["id"])
+        rep = representative.get(key)
+        if rep is None:
+            rep = {**n, "mention_count": 1, "merged_ids": [n["id"]]}
+            representative[key] = rep
+            merged.append(rep)
+        else:
+            rep["mention_count"] += 1
+            rep["merged_ids"].append(n["id"])
+            if n.get("entity_source") == "lexicon":
+                rep["entity_source"] = "lexicon"
+            for t in n.get("time") or []:
+                if t not in rep["time"]:
+                    rep["time"] = [*rep["time"], t]
+        id_map[n["id"]] = rep["id"]
+
+    seen: set[tuple[str, str, str]] = set()
+    merged_edges: list[dict[str, Any]] = []
+    for e in edges:
+        src = id_map.get(e["source"], e["source"])
+        tgt = id_map.get(e["target"], e["target"])
+        if src == tgt:
+            continue
+        key = (src, tgt, e["relation"])
+        if key in seen:
+            continue
+        seen.add(key)
+        merged_edges.append({**e, "source": src, "target": tgt})
+    return merged, merged_edges
+
+
 class KnowledgeGraphStore:
     """Mantém todos os casos clínicos e seus subgrafos enriquecidos em memória."""
 
@@ -454,6 +511,8 @@ class KnowledgeGraphStore:
                 key=lambda n: (n["sentence_id"], n["start"] if n["start"] >= 0 else 999999),
             )
             cedges = edges_by_case.get(cid, [])
+            mentions_before = len(cnodes)
+            cnodes, cedges = _merge_duplicate_mentions(cnodes, cedges)
 
             type_counts = defaultdict(int)
             for n in cnodes:
@@ -494,6 +553,7 @@ class KnowledgeGraphStore:
                     "gender": cnode["gender"],
                     "split": cnode["split"],
                     "node_count": len(cnodes),
+                    "mention_count": mentions_before,
                     "edge_count": len(cedges),
                     "symptom_count": type_counts["Symptom"],
                     "exam_count": type_counts["Exam"],

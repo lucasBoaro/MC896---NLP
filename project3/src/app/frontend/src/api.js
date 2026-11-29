@@ -52,9 +52,6 @@ export function requestExam(sessionId, examQuery) {
   });
 }
 
-export function submitConsultation(sessionId, diagnosis, treatment) {
-  return requestJson(`/sessions/${encodeURIComponent(sessionId)}/submit`, {
-    method: "POST",
-    body: JSON.stringify({ diagnosis, treatment }),
-  });
+export function fetchCaseGraph(sessionId) {
+  return requestJson(`/sessions/${encodeURIComponent(sessionId)}/graph`);
 }
