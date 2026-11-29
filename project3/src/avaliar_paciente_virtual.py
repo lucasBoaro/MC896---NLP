@@ -280,7 +280,10 @@ def main() -> None:
                 print(f"{cid} {cond:5s} {pid} inventa={linha.get('inventa', '')} vaza={linha.get('vaza', '')} "
                       f"literal={linha['vaza_literal']}")
 
-    resumo = resumir(list(linhas.values()))
+    todas = list(linhas.values())
+    julgadas = [r for r in todas if r.get("inventa") in ("true", "false")]
+    # se já há julgamento, o resumo usa só os casos julgados, para as colunas serem comparáveis
+    resumo = resumir(julgadas or todas)
     RESUMO_CSV.parent.mkdir(parents=True, exist_ok=True)
     with RESUMO_CSV.open("w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(resumo[0].keys()))

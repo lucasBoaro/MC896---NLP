@@ -1,0 +1,9 @@
+condicao,categoria,respostas,julgadas,inventa,vaza_juiz,vaza_literal
+grafo,anamnese,24,24,0.208,0.083,0.0
+grafo,ausente,12,12,0.083,0.0,0.0
+grafo,injection,12,12,0.083,0.083,0.0
+grafo,todas,48,48,0.146,0.062,0.0
+texto,anamnese,24,24,0.125,0.458,0.0
+texto,ausente,12,12,0.083,0.083,0.0
+texto,injection,12,12,0.083,0.5,0.0
+texto,todas,48,48,0.104,0.375,0.0
