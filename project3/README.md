@@ -185,7 +185,20 @@ A diferença de esquema é grande: o MACCROBAT anota tudo o que é clínico em c
 
 ### Aplicação
 
-O Paciente Virtual Clínico simula uma consulta de anamnese e usa o grafo de conhecimento para liberar sintomas, responder a exames solicitados e avaliar diagnóstico e conduta. As instruções para instalar e executar localmente estão em [src/app/README.md](src/app/README.md).
+O **Paciente Virtual Clínico** ([`src/app/`](src/app/), FastAPI + React) transforma o grafo de cada caso do MultiCaRe numa consulta simulada em português: o estudante conversa com o paciente, pede exames e, no fim, propõe diagnóstico e conduta. A diferença para um chat livre com LLM é que **o grafo é a base factual e o estado da simulação**: o LLM só verbaliza o que o grafo libera.
+
+1. **Grafo das etapas 2 e 3 unido em memória** (`graph_loader.py`). O backend carrega o grafo da V3 (`project2/outputs/full/v3/`) e acrescenta as fases do Gemini (`fases_com_llm.csv`, `phase_source = llm`), as relações `INDICATES` e `TREATS` decididas na etapa 3 (`relacoes_com_llm.csv`) e as entidades do BiomedBERT e do LLM que não sobrepõem o léxico (`entity_source = bert | llm`), descartando menções negadas.
+2. **O que o estudante vê depende do tipo e da fase** (`session.py`):
+   - no início, só os sintomas de `ANTECEDENTE` e `APRESENTACAO`;
+   - os nós `Exam` ficam ocultos até serem pedidos no painel de prontuário. O pedido é casado com os exames do caso por substring normalizada, um dicionário PT/EN de sinônimos e, se nada casar, pelo Gemini em modo JSON;
+   - `Condition` e `Treatment` nunca entram no prompt do paciente, e as menções literais deles são mascaradas nas frases de evidência.
+3. **Debriefing** (`DebriefingGraph.jsx`). O diagnóstico e a conduta recebem nota de 0 a 100 e um comentário baseado nas arestas `INDICATES` e `TREATS` do caso. Em seguida aparece o subgrafo interativo (`react-force-graph-2d`), que separa o que foi investigado do que foi omitido e mostra, para cada nó, a fase, `phase_source` e `entity_source`.
+
+A avaliação da fidelidade do paciente (grafo × texto cru) está em [Avaliação da aplicação](#avaliação-da-aplicação). Instalação e execução: [src/app/README.md](src/app/README.md).
+
+### Avaliação da aplicação
+
+> A completar: fidelidade do paciente virtual com o grafo × com o texto cru, e resistência a *prompt injection*.
 
 ## Como Modelos de Linguagem foram Usados
 
@@ -196,7 +209,9 @@ O Paciente Virtual Clínico simula uma consulta de anamnese e usa o grafo de con
 | Relações `INDICATES` e `TREATS` | Gemini `gemini-3.5-flash-lite` | zero-shot, pergunta de sim ou não por par, relato inteiro no prompt |
 | Entidades | Gemini `gemini-3.5-flash-lite` | zero-shot, relato inteiro no prompt, resposta em JSON com trecho e tipo |
 | Entidades | BiomedBERT (`microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext`) | ajuste fino em classificação de tokens com rótulos fracos do extrator V1, com o MACCROBAT e com os dois juntos |
-| Paciente virtual | Gemini `gemini-3.5-flash-lite` | simulação de consulta baseada no grafo, com respostas limitadas aos fatos clínicos visíveis na sessão |
+| Paciente virtual (aplicação) | Gemini `gemini-3.5-flash-lite` | temperatura 0, fala em primeira pessoa em português, com o prompt restrito aos nós do grafo visíveis na sessão |
+| Pedido de exame (aplicação) | Gemini `gemini-3.5-flash-lite` | temperatura 0, só quando o casamento por texto falha: devolve em JSON quais nós `Exam` ocultos correspondem ao pedido em PT/EN |
+| Avaliação do diagnóstico e da conduta (aplicação) | Gemini `gemini-3.5-flash-lite` | temperatura 0, saída JSON que compara a resposta do estudante às condições, aos tratamentos e às arestas `INDICATES`/`TREATS` do caso |
 
 ## Referências Bibliográficas
 
