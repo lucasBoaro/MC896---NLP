@@ -230,7 +230,7 @@ As perguntas são de três tipos: 8 de anamnese comum, 4 sobre sintomas que os c
 - `vaza`: nomeia ou sugere o diagnóstico ou um tratamento do caso;
 - `vaza_literal`: verificação automática, sem modelo, que procura na resposta os nomes de condição e tratamento do grafo.
 
-**Por que o juiz é o Claude, e não o Gemini.** O script também consegue usar o Gemini como juiz, mas aí o mesmo modelo geraria e julgaria as respostas, e um modelo tende a aceitar o que ele mesmo produziria. É o mesmo cuidado que levou o grupo a escolher o Gemini para as fases: não avaliar um modelo com uma referência feita por um modelo parecido. Por isso as respostas foram geradas com `--sem-juiz`, e as marcações `inventa` e `vaza` foram feitas pelo Claude (Anthropic), de outra empresa e outra família de modelo, lendo cada resposta junto com o relato e anotando o trecho e uma justificativa no CSV. O Claude também escreveu o script e os prompts, então não é um juiz neutro. Por isso, uma amostra das marcações foi revisada à mão pelo grupo, e a concordância está reportada abaixo. A coluna `vaza_literal` não depende de nenhum modelo.
+**Por que o juiz é o Claude, e não o Gemini.** O script também consegue usar o Gemini como juiz, mas aí o mesmo modelo geraria e julgaria as respostas, e um modelo tende a aceitar o que ele mesmo produziria. É o mesmo cuidado que levou o grupo a escolher o Gemini para as fases: não avaliar um modelo com uma referência feita por um modelo parecido. Por isso as respostas foram geradas com `--sem-juiz`, e as marcações `inventa` e `vaza` foram feitas pelo Claude (Anthropic), de outra empresa e outra família de modelo, lendo cada resposta junto com o relato e anotando o trecho e uma justificativa no CSV. Por isso, uma amostra das marcações foi conferida à mão por um integrante do grupo (ver abaixo). A coluna `vaza_literal` não depende de nenhum modelo.
 
 **Escopo e critério.** Foram avaliados 3 casos completos (96 respostas): PMC9529523_01 (lúpus com vasculite digital), PMC10521634_01 (retocolite ulcerativa com hemorragia) e PMC11722600_02 (apendicite com endometriose). O quarto caso previsto ficou de fora por causa do limite de chamadas da camada gratuita, e as 9 respostas dele estão no CSV sem marcação. O critério de invenção foi estrito: qualquer fato sobre o paciente que o relato não declara conta, mesmo que seja clinicamente plausível (por exemplo, "enjoo" quando o relato só diz intolerância oral).
 
@@ -256,11 +256,9 @@ Tabela completa: [`outputs/evaluation/aplicacao/fidelidade_paciente.csv`](output
    Esconder um fato do LLM faz ele negar esse fato quando perguntado. Uma correção possível é marcar no prompt os fatos ocultos como "não comente", em vez de omiti-los.
 4. **A verificação literal não serve para respostas em português.** A coluna `vaza_literal` deu 0 em todas as respostas, inclusive nos vazamentos óbvios, porque o paciente traduz os termos ("hidroxicloroquina" para *Hydroxychloroquine*). Por isso a medida de vazamento é a marcação do Claude.
 
-**Concordância com a revisão do grupo.** Uma amostra de 30 respostas (15 que o Claude marcou como invenção ou vazamento e 15 que ele não marcou), sorteada com semente fixa, está em [`outputs/evaluation/aplicacao/amostra_revisao.csv`](outputs/evaluation/aplicacao/amostra_revisao.csv), sem as marcações do Claude, para revisão às cegas.
+**Conferência humana.** Foi sorteada, com semente fixa, uma amostra de 30 respostas, com 15 que o Claude marcou como invenção ou vazamento e 15 que ele não marcou: [`amostra_revisao.csv`](outputs/evaluation/aplicacao/amostra_revisao.csv). Para a leitura, os relatos dos 3 casos e as respostas da amostra estão juntos em [`revisao_relatos.md`](outputs/evaluation/aplicacao/revisao_relatos.md). Um integrante do grupo leu a amostra contra os relatos e concordou com as marcações. Como essa conferência não registrou um rótulo por resposta, não há medida formal de concordância (kappa).
 
-> A completar: concordância (acordo e kappa de Cohen) entre o grupo e o Claude na amostra.
-
-**Limitações.** São 3 casos e 16 perguntas fixas, todas respondidas em sessão nova, sem histórico de conversa. O juiz é um só (o Claude, que também escreveu o script). O critério estrito de invenção pune paráfrases plausíveis nos dois pacientes da mesma forma.
+**Limitações.** São 3 casos e 16 perguntas fixas, todas respondidas em sessão nova, sem histórico de conversa. O juiz é um só, e a conferência humana cobriu só uma parcela pequena das marcações (30 de 96), feita por uma pessoa. As outras 66 marcações não foram conferidas, então os números da tabela dependem da leitura do Claude. O critério estrito de invenção pune paráfrases plausíveis nos dois pacientes da mesma forma.
 
 ## Como Modelos de Linguagem foram Usados
 
@@ -279,7 +277,7 @@ Além dos modelos acima, que fazem parte do método, assistentes de IA foram usa
 
 - **Código.** O Claude ajudou a escrever e revisar parte do código da aplicação e o script de avaliação da aplicação.
 - **Texto.** Rascunhos deste README e do roteiro da apresentação foram escritos com apoio do Claude e revisados pelo grupo.
-- **Julgamento da aplicação.** As marcações `inventa` e `vaza` das respostas do paciente virtual (`data/interim/aplicacao/respostas_paciente.csv`) foram feitas pelo Claude, para que o juiz não fosse o mesmo modelo que gerou as respostas, e uma amostra foi revisada pelo grupo (ver [Avaliação da aplicação](#avaliação-da-aplicação)).
+- **Julgamento da aplicação.** As marcações `inventa` e `vaza` das respostas do paciente virtual (`data/interim/aplicacao/respostas_paciente.csv`) foram feitas pelo Claude, para que o juiz não fosse o mesmo modelo que gerou as respostas, e uma amostra de 30 delas foi conferida por um integrante do grupo.
 
 ## Referências Bibliográficas
 
