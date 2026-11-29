@@ -10,12 +10,12 @@ Diferentemente de um chatbot médico genérico baseado apenas em prompt livre, n
 2. **Separação temporal e funcional por fases e tipos (`graph_loader.py`):**
    - **Visíveis desde o início (`initial`):** Queixas e sintomas iniciais (`APRESENTACAO` / `ANTECEDENTE`).
    - **Ocultos sob demanda (`exam`):** Exames físicos, laboratoriais, de imagem e histopatológicos (`Exam`), liberados apenas quando solicitados pelo estudante (com *matching* bilíngue PT/EN por substring normalizada, dicionário clínico e *fallback* via `gemini-3.5-flash-lite`).
-   - **Ocultos até o fechamento (`diagnosis` e `treatment`):** Condições diagnósticas e tratamentos do caso, usados exclusivamente na avaliação final e no debriefing.
+   - **Ocultos até o fechamento (`diagnosis` e `treatment`):** Condições diagnósticas e tratamentos do caso, revelados apenas na tela do grafo.
 3. **Integração direta com a Etapa 3:** Unifica em memória o grafo base `project2/outputs/full/v3/` com:
    - Fases temporais classificadas pelo LLM (`project3/data/interim/fases/fases_com_llm.csv`, marcadas com `phase_source = "llm"`).
    - Relações clínicas `INDICATES` e `TREATS` validadas na Etapa 3 (`project3/data/interim/relations/relacoes_com_llm.csv`).
    - Entidades clínicas extraídas por BiomedBERT e LLM (`project3/outputs/evaluation/entities/`), preservando `entity_source` (`"lexicon"`, `"bert"`, `"llm"`).
-4. **Debriefing visual interativo (`DebriefingGraph.jsx`):** Avalia a hipótese diagnóstica e a conduta frente às arestas `INDICATES` e `TREATS` e renderiza o subgrafo interativo completo em `react-force-graph-2d`, destacando fatos investigados vs. omitidos e exibindo a proveniência (`phase_source` e `entity_source`) de cada nó.
+4. **Grafo do caso (`DebriefingGraph.jsx`):** O botão "Ver Grafo do Caso" lista as condições e os tratamentos do caso e renderiza o subgrafo interativo completo em `react-force-graph-2d`, destacando fatos investigados vs. omitidos e exibindo a proveniência (`phase_source` e `entity_source`) de cada nó. Não usa o LLM.
 
 ---
 
@@ -101,9 +101,10 @@ http://localhost:5173
 2. **Consultório Virtual (`ConsultationRoom` + `ExamPanel`):**
    - Converse em português com o paciente virtual para explorar a história clínica.
    - No painel lateral **Prontuário em Construção**, solicite exames em português ou inglês (ex.: `exame físico`, `hemograma`, `tomografia`, `ECG`, `biópsia`).
-   - Clique em **Concluir Consulta e Propor Diagnóstico** para registrar sua hipótese diagnóstica e conduta terapêutica (`DiagnosisModal`).
-3. **Debriefing e Grafo (`DebriefingGraph`):**
-   - Confira as notas de diagnóstico e conduta (0 a 100), os acertos/omissões e o comentário clínico fundamentado nas arestas `INDICATES` e `TREATS`.
+   - Clique em **Ver Grafo do Caso** quando quiser ver o grafo.
+3. **Grafo do Caso (`DebriefingGraph`):**
+   - Confira as condições e os tratamentos do caso (o gabarito, oculto durante a conversa).
+   - Use **Voltar à Conversa** para continuar a consulta; a conversa é mantida.
    - Explore o subgrafo interativo do caso passando o mouse ou clicando nos nós para inspecionar `type`, `phase`, `phase_source` (`llm`, `rules`, `lexicon`), `entity_source` (`lexicon`, `bert`, `llm`) e a frase original de evidência.
 
 ---
@@ -117,4 +118,4 @@ http://localhost:5173
 | `POST` | `/sessions` | Inicia uma sessão (`{ "case_id": "..." }`) e retorna `session_id` + `initial_facts` |
 | `POST` | `/sessions/{session_id}/chat` | Envia pergunta ao paciente virtual restrito aos `visible_nodes` |
 | `POST` | `/sessions/{session_id}/exams` | Solicita exame complementar (`{ "exam_query": "..." }`) e revela nós correspondentes |
-| `POST` | `/sessions/{session_id}/submit` | Avalia diagnóstico/conduta e retorna o JSON do avaliador + subgrafo completo anotado |
+| `GET` | `/sessions/{session_id}/graph` | Retorna o subgrafo completo do caso, com os nós investigados na sessão marcados (sem chamar o LLM) |

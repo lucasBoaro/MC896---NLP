@@ -156,7 +156,7 @@ Os nós e arestas são os da etapa 2: `Case` e as entidades `Symptom`, `Exam`, `
 | Entidade | `phase_source` | `regra`, `modelo` (etapa 2), `llm` (etapa 3) | quem decidiu a fase |
 | `TREATS`, `INDICATES` | `method` | `rules`, `naive_bayes`, `llm` | quem decidiu a relação. Quando regra e LLM concordam, fica `llm` |
 
-Na aplicação, cada entidade também recebe um estado de visibilidade, guardado na sessão e não no grafo: sintomas de `ANTECEDENTE` e `APRESENTACAO` ficam visíveis desde o início, exames ficam ocultos até serem pedidos, e condições e tratamentos ficam como gabarito, revelados só no debriefing.
+Na aplicação, cada entidade também recebe um estado de visibilidade, guardado na sessão e não no grafo: sintomas de `ANTECEDENTE` e `APRESENTACAO` ficam visíveis desde o início, exames ficam ocultos até serem pedidos, e condições e tratamentos ficam como gabarito, revelados só na tela do grafo.
 
 ## Análises que podem ser realizadas
 
@@ -206,14 +206,14 @@ Na aplicação, cada entidade também recebe um estado de visibilidade, guardado
 
 ### Aplicação
 
-O **Paciente Virtual Clínico** ([`src/app/`](src/app/), FastAPI + React) transforma o grafo de cada caso do MultiCaRe numa consulta simulada em português: o estudante conversa com o paciente, pede exames e, no fim, propõe diagnóstico e conduta. A diferença para um chat livre com LLM é que **o grafo é a base factual e o estado da simulação**: o LLM só verbaliza o que o grafo libera.
+O **Paciente Virtual Clínico** ([`src/app/`](src/app/), FastAPI + React) transforma o grafo de cada caso do MultiCaRe numa consulta simulada em português: o usuário conversa com o paciente, pede exames e, quando quiser, abre o grafo completo do caso. A diferença para um chat livre com LLM é que **o grafo é a base factual e o estado da simulação**: o LLM só verbaliza o que o grafo libera.
 
 1. **Grafo das etapas 2 e 3 unido em memória** (`graph_loader.py`). O backend carrega o grafo da V3 (`project2/outputs/full/v3/`) e acrescenta as fases do Gemini (`fases_com_llm.csv`, `phase_source = llm`), as relações `INDICATES` e `TREATS` decididas na etapa 3 (`relacoes_com_llm.csv`) e as entidades do BiomedBERT e do LLM que não sobrepõem o léxico (`entity_source = bert | llm`), descartando menções negadas.
 2. **O que o estudante vê depende do tipo e da fase** (`session.py`):
    - no início, só os sintomas de `ANTECEDENTE` e `APRESENTACAO`;
    - os nós `Exam` ficam ocultos até serem pedidos no painel de prontuário. O pedido é casado com os exames do caso por substring normalizada, um dicionário PT/EN de sinônimos e, se nada casar, pelo Gemini em modo JSON;
    - `Condition` e `Treatment` nunca entram no prompt do paciente, e as menções literais deles são mascaradas nas frases de evidência.
-3. **Debriefing** (`DebriefingGraph.jsx`). O diagnóstico e a conduta recebem nota de 0 a 100 e um comentário baseado nas arestas `INDICATES` e `TREATS` do caso. Em seguida aparece o subgrafo interativo (`react-force-graph-2d`), que separa o que foi investigado do que foi omitido e mostra, para cada nó, a fase, `phase_source` e `entity_source`.
+3. **Grafo do caso** (`DebriefingGraph.jsx`). O botão "Ver Grafo do Caso" revela as condições e os tratamentos (o gabarito) e mostra o subgrafo interativo (`react-force-graph-2d`), que separa o que foi investigado na conversa do que ficou de fora e mostra, para cada nó, a fase, `phase_source` e `entity_source`. Dá para voltar à conversa e abrir o grafo de novo. Uma versão anterior pedia ao usuário um diagnóstico e uma conduta e os avaliava com o Gemini; ela foi retirada, porque o foco do projeto é o grafo e não o treino clínico.
 
 A avaliação da fidelidade do paciente (grafo × texto cru) está em [Avaliação da aplicação](#avaliação-da-aplicação). Instalação e execução: [src/app/README.md](src/app/README.md).
 
@@ -271,7 +271,6 @@ Tabela completa: [`outputs/evaluation/aplicacao/fidelidade_paciente.csv`](output
 | Entidades | BiomedBERT (`microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext`) | ajuste fino em classificação de tokens com rótulos fracos do extrator V1, com o MACCROBAT e com os dois juntos |
 | Paciente virtual (aplicação) | Gemini `gemini-3.5-flash-lite` | temperatura 0, fala em primeira pessoa em português, com o prompt restrito aos nós do grafo visíveis na sessão |
 | Pedido de exame (aplicação) | Gemini `gemini-3.5-flash-lite` | temperatura 0, só quando o casamento por texto falha: devolve em JSON quais nós `Exam` ocultos correspondem ao pedido em PT/EN |
-| Avaliação do diagnóstico e da conduta (aplicação) | Gemini `gemini-3.5-flash-lite` | temperatura 0, saída JSON que compara a resposta do estudante às condições, aos tratamentos e às arestas `INDICATES`/`TREATS` do caso |
 
 Além dos modelos acima, que fazem parte do método, assistentes de IA foram usados em alguns momentos como ferramentas de apoio ao grupo:
 

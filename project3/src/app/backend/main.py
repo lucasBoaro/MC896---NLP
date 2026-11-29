@@ -49,11 +49,6 @@ class ExamRequest(BaseModel):
     exam_query: str = Field(..., min_length=1)
 
 
-class SubmitRequest(BaseModel):
-    diagnosis: str = Field(default="")
-    treatment: str = Field(default="")
-
-
 @app.get("/health")
 def health_check() -> dict[str, Any]:
     api_key = get_configured_api_key()
@@ -97,8 +92,6 @@ def chat_with_patient(session_id: str, payload: ChatRequest) -> dict[str, Any]:
     session = session_manager.get_session(session_id)
     if not session:
         raise HTTPException(status_code=404, detail="Sessão de consulta não encontrada.")
-    if session.submitted:
-        raise HTTPException(status_code=400, detail="Esta consulta já foi encerrada.")
 
     try:
         return session.chat(payload.message)
@@ -116,8 +109,6 @@ def request_exam(session_id: str, payload: ExamRequest) -> dict[str, Any]:
     session = session_manager.get_session(session_id)
     if not session:
         raise HTTPException(status_code=404, detail="Sessão de consulta não encontrada.")
-    if session.submitted:
-        raise HTTPException(status_code=400, detail="Esta consulta já foi encerrada.")
 
     try:
         return session.request_exam(payload.exam_query)
@@ -128,27 +119,10 @@ def request_exam(session_id: str, payload: ExamRequest) -> dict[str, Any]:
         ) from exc
 
 
-@app.post("/sessions/{session_id}/submit")
-def submit_consultation(session_id: str, payload: SubmitRequest) -> dict[str, Any]:
+@app.get("/sessions/{session_id}/graph")
+def get_case_graph(session_id: str) -> dict[str, Any]:
+    """Revela o subgrafo do caso (incluindo condições e tratamentos), sem avaliação por LLM."""
     session = session_manager.get_session(session_id)
     if not session:
         raise HTTPException(status_code=404, detail="Sessão de consulta não encontrada.")
-
-    if not payload.diagnosis.strip() and not payload.treatment.strip():
-        raise HTTPException(
-            status_code=400,
-            detail="Preencha ao menos a hipótese diagnóstica ou a proposta de conduta.",
-        )
-
-    try:
-        return session.submit(
-            diagnosis_input=payload.diagnosis.strip(),
-            treatment_input=payload.treatment.strip(),
-        )
-    except LLMConfigurationError as exc:
-        raise HTTPException(status_code=503, detail=str(exc)) from exc
-    except Exception as exc:  # noqa: BLE001
-        raise HTTPException(
-            status_code=502,
-            detail=f"Erro ao avaliar submissão com {MODEL_NAME}: {exc}",
-        ) from exc
+    return session.build_graph()

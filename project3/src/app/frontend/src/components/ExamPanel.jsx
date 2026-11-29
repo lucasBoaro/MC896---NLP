@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import {
   CheckCircle2,
-  ClipboardCheck,
+  Network,
   FileSearch,
   FlaskConical,
   Info,
@@ -33,7 +33,7 @@ export default function ExamPanel({
   requestingExam,
   examFeedback,
   onRequestExam,
-  onOpenDiagnosisModal,
+  onShowGraph,
 }) {
   const [examInput, setExamInput] = useState("");
 
@@ -221,11 +221,11 @@ export default function ExamPanel({
       <div className="p-4 border-t border-slate-200 bg-slate-50">
         <button
           type="button"
-          onClick={onOpenDiagnosisModal}
+          onClick={onShowGraph}
           className="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-emerald-600 text-white text-sm font-bold shadow-sm hover:bg-emerald-700 transition"
         >
-          <ClipboardCheck className="w-4 h-4" />
-          Concluir Consulta e Propor Diagnóstico
+          <Network className="w-4 h-4" />
+          Ver Grafo do Caso
         </button>
       </div>
     </aside>

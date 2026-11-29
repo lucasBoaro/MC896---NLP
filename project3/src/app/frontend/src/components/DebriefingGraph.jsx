@@ -2,14 +2,13 @@ import React, { useCallback, useEffect, useMemo, useRef, useState } from "react"
 import ForceGraph2D from "react-force-graph-2d";
 import {
   Award,
-  CheckCircle2,
   Eye,
   Filter,
   Maximize2,
+  MessageCircle,
   Network,
   RotateCcw,
   Sparkles,
-  XCircle,
 } from "lucide-react";
 
 const CATEGORY_META = {
@@ -58,25 +57,16 @@ function getNodeCategory(node) {
   return "omitted";
 }
 
-function ScoreCard({ title, score, accentClass, barClass }) {
-  return (
-    <div className="bg-slate-50 rounded-xl p-4 border border-slate-200">
-      <div className="flex items-center justify-between mb-2">
-        <span className="text-xs font-bold uppercase tracking-wider text-slate-600">{title}</span>
-        <span className={`text-xl font-extrabold ${accentClass}`}>{score}/100</span>
-      </div>
-      <div className="w-full h-2.5 bg-slate-200 rounded-full overflow-hidden">
-        <div
-          className={`h-full rounded-full transition-all duration-500 ${barClass}`}
-          style={{ width: `${Math.max(0, Math.min(100, score))}%` }}
-        />
-      </div>
-    </div>
-  );
-}
+export default function DebriefingGraph({ data, onNewCase, onBackToConsult }) {
+  const { graph, case_id, case_title, demographics } = data;
 
-export default function DebriefingGraph({ data, onNewCase }) {
-  const { evaluation, graph, case_id, case_title, demographics, studentSubmission } = data;
+  const answerKey = useMemo(() => {
+    const uniq = (role) =>
+      [...new Set(graph.nodes.filter((n) => n.role === role).map((n) => n.label))].sort((x, y) =>
+        x.localeCompare(y)
+      );
+    return { conditions: uniq("diagnosis"), treatments: uniq("treatment") };
+  }, [graph]);
 
   const fgRef = useRef(null);
   const containerRef = useRef(null);
@@ -266,7 +256,7 @@ export default function DebriefingGraph({ data, onNewCase }) {
           <div className="flex flex-wrap items-center gap-2">
             <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-bold bg-teal-50 text-teal-700 border border-teal-200">
               <Award className="w-3.5 h-3.5" />
-              Debriefing Clínico · {case_id}
+              Grafo do Caso · {case_id}
             </span>
             <span className="text-xs text-slate-500">{demographics}</span>
           </div>
@@ -281,158 +271,50 @@ export default function DebriefingGraph({ data, onNewCase }) {
           </p>
         </div>
 
-        <button
-          type="button"
-          onClick={onNewCase}
-          className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-teal-600 text-white text-sm font-bold shadow-sm hover:bg-teal-700 transition shrink-0"
-        >
-          <RotateCcw className="w-4 h-4" />
-          Iniciar Novo Caso
-        </button>
+        <div className="flex flex-wrap gap-2 shrink-0">
+          <button
+            type="button"
+            onClick={onBackToConsult}
+            className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl border border-slate-300 text-slate-700 text-sm font-bold hover:bg-slate-100 transition"
+          >
+            <MessageCircle className="w-4 h-4" />
+            Voltar à Conversa
+          </button>
+          <button
+            type="button"
+            onClick={onNewCase}
+            className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-teal-600 text-white text-sm font-bold shadow-sm hover:bg-teal-700 transition"
+          >
+            <RotateCcw className="w-4 h-4" />
+            Iniciar Novo Caso
+          </button>
+        </div>
       </div>
 
-      {/* Evaluation Panel */}
-      <div className="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-6">
+      {/* Gabarito do caso: condições e tratamentos, que ficam ocultos durante a consulta */}
+      <div className="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-          <ScoreCard
-            title="Nota de Diagnóstico"
-            score={evaluation.diagnosis_score}
-            accentClass="text-emerald-700"
-            barClass="bg-emerald-500"
-          />
-          <ScoreCard
-            title="Nota de Conduta / Tratamento"
-            score={evaluation.treatment_score}
-            accentClass="text-violet-700"
-            barClass="bg-violet-500"
-          />
-        </div>
-
-        {/* Student Submission Summary */}
-        {studentSubmission && (
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs bg-slate-50 rounded-xl p-4 border border-slate-200">
-            <div>
-              <span className="font-bold text-slate-600 uppercase">Sua Hipótese Diagnóstica:</span>
-              <p className="text-slate-800 mt-1">{studentSubmission.diagnosis || "—"}</p>
+          {[
+            { title: "Condições / Diagnósticos no Grafo", items: answerKey.conditions, cls: "bg-emerald-50 text-emerald-800 border-emerald-200" },
+            { title: "Tratamentos / Condutas no Grafo", items: answerKey.treatments, cls: "bg-violet-50 text-violet-800 border-violet-200" },
+          ].map((group) => (
+            <div key={group.title} className="rounded-xl border border-slate-200 p-4 space-y-3">
+              <h3 className="text-xs font-bold uppercase tracking-wider text-slate-700">
+                {group.title} ({group.items.length})
+              </h3>
+              {group.items.length > 0 ? (
+                <div className="flex flex-wrap gap-1.5 text-xs">
+                  {group.items.map((label) => (
+                    <span key={label} className={`px-2.5 py-1 rounded-lg border font-medium ${group.cls}`}>
+                      {label}
+                    </span>
+                  ))}
+                </div>
+              ) : (
+                <p className="text-xs text-slate-400 italic">Nenhum nó deste tipo no grafo do caso.</p>
+              )}
             </div>
-            <div>
-              <span className="font-bold text-slate-600 uppercase">Sua Conduta Proposta:</span>
-              <p className="text-slate-800 mt-1">{studentSubmission.treatment || "—"}</p>
-            </div>
-          </div>
-        )}
-
-        {/* Matched vs Missed Lists */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-          {/* Conditions */}
-          <div className="rounded-xl border border-slate-200 p-4 space-y-3">
-            <h3 className="text-xs font-bold uppercase tracking-wider text-slate-700">
-              Condições / Diagnósticos no Grafo
-            </h3>
-            <div className="space-y-2 text-xs">
-              <div>
-                <span className="font-semibold text-emerald-700 flex items-center gap-1 mb-1">
-                  <CheckCircle2 className="w-3.5 h-3.5" />
-                  Contemplados ({evaluation.matched_conditions?.length || 0})
-                </span>
-                {evaluation.matched_conditions?.length > 0 ? (
-                  <div className="flex flex-wrap gap-1.5">
-                    {evaluation.matched_conditions.map((c, idx) => (
-                      <span
-                        key={idx}
-                        className="px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-800 border border-emerald-200 font-medium"
-                      >
-                        {c}
-                      </span>
-                    ))}
-                  </div>
-                ) : (
-                  <p className="text-slate-400 italic">Nenhuma condição contemplada diretamente.</p>
-                )}
-              </div>
-
-              <div className="pt-1">
-                <span className="font-semibold text-rose-700 flex items-center gap-1 mb-1">
-                  <XCircle className="w-3.5 h-3.5" />
-                  Omitidos ({evaluation.missed_conditions?.length || 0})
-                </span>
-                {evaluation.missed_conditions?.length > 0 ? (
-                  <div className="flex flex-wrap gap-1.5">
-                    {evaluation.missed_conditions.map((c, idx) => (
-                      <span
-                        key={idx}
-                        className="px-2.5 py-1 rounded-lg bg-rose-50 text-rose-800 border border-rose-200 font-medium"
-                      >
-                        {c}
-                      </span>
-                    ))}
-                  </div>
-                ) : (
-                  <p className="text-slate-400 italic">Nenhuma condição omitida!</p>
-                )}
-              </div>
-            </div>
-          </div>
-
-          {/* Treatments */}
-          <div className="rounded-xl border border-slate-200 p-4 space-y-3">
-            <h3 className="text-xs font-bold uppercase tracking-wider text-slate-700">
-              Tratamentos / Condutas no Grafo
-            </h3>
-            <div className="space-y-2 text-xs">
-              <div>
-                <span className="font-semibold text-emerald-700 flex items-center gap-1 mb-1">
-                  <CheckCircle2 className="w-3.5 h-3.5" />
-                  Contemplados ({evaluation.matched_treatments?.length || 0})
-                </span>
-                {evaluation.matched_treatments?.length > 0 ? (
-                  <div className="flex flex-wrap gap-1.5">
-                    {evaluation.matched_treatments.map((t, idx) => (
-                      <span
-                        key={idx}
-                        className="px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-800 border border-emerald-200 font-medium"
-                      >
-                        {t}
-                      </span>
-                    ))}
-                  </div>
-                ) : (
-                  <p className="text-slate-400 italic">Nenhum tratamento contemplado diretamente.</p>
-                )}
-              </div>
-
-              <div className="pt-1">
-                <span className="font-semibold text-violet-700 flex items-center gap-1 mb-1">
-                  <XCircle className="w-3.5 h-3.5" />
-                  Omitidos ({evaluation.missed_treatments?.length || 0})
-                </span>
-                {evaluation.missed_treatments?.length > 0 ? (
-                  <div className="flex flex-wrap gap-1.5">
-                    {evaluation.missed_treatments.map((t, idx) => (
-                      <span
-                        key={idx}
-                        className="px-2.5 py-1 rounded-lg bg-violet-50 text-violet-800 border border-violet-200 font-medium"
-                      >
-                        {t}
-                      </span>
-                    ))}
-                  </div>
-                ) : (
-                  <p className="text-slate-400 italic">Nenhum tratamento omitido!</p>
-                )}
-              </div>
-            </div>
-          </div>
-        </div>
-
-        {/* Clinical Feedback */}
-        <div className="bg-teal-50/60 border border-teal-200 rounded-xl p-4">
-          <h3 className="text-xs font-bold uppercase tracking-wider text-teal-900 mb-1.5">
-            Feedback Preceptor (Relações INDICATES & TREATS)
-          </h3>
-          <p className="text-sm text-slate-800 leading-relaxed whitespace-pre-line">
-            {evaluation.feedback}
-          </p>
+          ))}
         </div>
       </div>
 

@@ -12,7 +12,7 @@ const SUGGESTED_QUESTIONS = [
 
 export default function ConsultationRoom({
   session,
-  onOpenDiagnosisModal,
+  onShowGraph,
   onUnlockedCountChange,
   onError,
 }) {
@@ -266,7 +266,7 @@ export default function ConsultationRoom({
           requestingExam={requestingExam}
           examFeedback={examFeedback}
           onRequestExam={handleRequestExam}
-          onOpenDiagnosisModal={onOpenDiagnosisModal}
+          onShowGraph={onShowGraph}
         />
       </div>
     </div>

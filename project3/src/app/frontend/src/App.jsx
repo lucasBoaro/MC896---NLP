@@ -1,9 +1,8 @@
 import React, { useEffect, useState } from "react";
 import { Activity, AlertTriangle, CheckCircle2, Network, Stethoscope, ClipboardList } from "lucide-react";
-import { fetchCases, fetchHealth, startSession, submitConsultation } from "./api";
+import { fetchCaseGraph, fetchCases, fetchHealth, startSession } from "./api";
 import CaseSelector from "./components/CaseSelector";
 import ConsultationRoom from "./components/ConsultationRoom";
-import DiagnosisModal from "./components/DiagnosisModal";
 import DebriefingGraph from "./components/DebriefingGraph";
 
 export default function App() {
@@ -15,10 +14,8 @@ export default function App() {
 
   const [sessionData, setSessionData] = useState(null);
   const [startingCaseId, setStartingCaseId] = useState("");
-  const [isModalOpen, setIsModalOpen] = useState(false);
-  const [submitting, setSubmitting] = useState(false);
+  const [loadingGraph, setLoadingGraph] = useState(false);
   const [debriefData, setDebriefData] = useState(null);
-  const [unlockedExamsCount, setUnlockedExamsCount] = useState(0);
 
   useEffect(() => {
     loadInitialData();
@@ -48,7 +45,6 @@ export default function App() {
       const sess = await startSession(caseId);
       const caseSummary = cases.find((c) => c.case_id === caseId) || null;
       setSessionData({ ...sess, summary: caseSummary });
-      setUnlockedExamsCount(0);
       setDebriefData(null);
       setScreen("consult");
     } catch (err) {
@@ -58,29 +54,24 @@ export default function App() {
     }
   }
 
-  async function handleSubmitDiagnosis(diagnosis, treatment) {
-    if (!sessionData) return;
-    setSubmitting(true);
+  async function handleShowGraph() {
+    if (!sessionData || loadingGraph) return;
+    setLoadingGraph(true);
     setGlobalError("");
     try {
-      const res = await submitConsultation(sessionData.session_id, diagnosis, treatment);
-      setDebriefData({
-        ...res,
-        studentSubmission: { diagnosis, treatment },
-      });
-      setIsModalOpen(false);
+      // Busca a cada clique: o grafo marca o que já foi investigado até agora
+      setDebriefData(await fetchCaseGraph(sessionData.session_id));
       setScreen("debrief");
     } catch (err) {
       setGlobalError(err.message);
     } finally {
-      setSubmitting(false);
+      setLoadingGraph(false);
     }
   }
 
   function handleResetToCases() {
     setSessionData(null);
     setDebriefData(null);
-    setIsModalOpen(false);
     setGlobalError("");
     setScreen("select");
   }
@@ -88,7 +79,7 @@ export default function App() {
   const steps = [
     { id: "select", label: "1. Seleção de Caso", icon: ClipboardList },
     { id: "consult", label: "2. Consultório Virtual", icon: Stethoscope },
-    { id: "debrief", label: "3. Debriefing & Grafo", icon: Network },
+    { id: "debrief", label: "3. Grafo do Caso", icon: Network },
   ];
 
   return (
@@ -214,27 +205,23 @@ export default function App() {
           />
         )}
 
-        {screen === "consult" && sessionData && (
-          <>
+        {/* A consulta continua montada enquanto o grafo é exibido, para não perder a conversa */}
+        {sessionData && screen !== "select" && (
+          <div className={screen === "consult" ? "" : "hidden"}>
             <ConsultationRoom
               session={sessionData}
-              onOpenDiagnosisModal={() => setIsModalOpen(true)}
-              onUnlockedCountChange={setUnlockedExamsCount}
+              onShowGraph={handleShowGraph}
               onError={(msg) => setGlobalError(msg)}
             />
-            <DiagnosisModal
-              isOpen={isModalOpen}
-              onClose={() => setIsModalOpen(false)}
-              onSubmit={handleSubmitDiagnosis}
-              submitting={submitting}
-              caseId={sessionData.case_id}
-              unlockedExamsCount={unlockedExamsCount}
-            />
-          </>
+          </div>
         )}
 
         {screen === "debrief" && debriefData && (
-          <DebriefingGraph data={debriefData} onNewCase={handleResetToCases} />
+          <DebriefingGraph
+            data={debriefData}
+            onNewCase={handleResetToCases}
+            onBackToConsult={() => setScreen("consult")}
+          />
         )}
       </main>
     </div>
