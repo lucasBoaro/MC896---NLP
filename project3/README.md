@@ -115,7 +115,13 @@ Tabelas completas: [`outputs/evaluation/fases/`](outputs/evaluation/fases/), [`o
 
 ## Trabalhos Estudados
 
-> A completar.
+- **Transformers biomédicos.** O BERT (Devlin et al., 2019) aprende representações contextuais por modelagem de linguagem mascarada e é ajustado para classificação de tokens, que é como fazemos o NER. Gu et al. (2021) mostram que, no domínio biomédico, pré-treinar do zero só com texto do PubMed (PubMedBERT, hoje BiomedBERT) é melhor que partir de um modelo geral. Por isso escolhemos esse modelo e não o BERT original.
+- **Anotação de relatos de caso.** Caufield et al. (2019) propõem um esquema de anotação para relatos de caso do PubMed Central e publicam o MACCROBAT com 200 relatos anotados. É o mesmo gênero de texto do MultiCaRe, o que o torna a segunda fonte de dados mais natural para treinar e comparar.
+- **LLMs como extratores clínicos.** Agrawal et al. (2022) mostram que LLMs grandes, sem ajuste fino e com prompts bem definidos, extraem informação de textos clínicos com qualidade competitiva com modelos supervisionados. Foi a hipótese testada nas três frentes com o Gemini zero-shot.
+- **Embeddings de frase.** O Sentence-BERT (Reimers e Gurevych, 2019) gera embeddings de frase comparáveis por cosseno. Usamos dois modelos dessa família (MiniLM, de Wang et al., 2020, e um PubMedBERT ajustado para busca) para representar o contexto de cada evento na frente de fases.
+- **Supervisão fraca.** Seguimos Ratner et al. (2017), como na etapa 2: o extrator de regras gera os rótulos do BiomedBERT "fraco". O resultado (o modelo reproduz o léxico) é um caso conhecido dessa abordagem, em que o que as regras não marcam vira exemplo negativo.
+- **Grafo como base do LLM.** Pan et al. (2024) organizam as formas de unir LLMs e grafos de conhecimento. A aplicação segue a linha em que o grafo dá os fatos e o LLM só gera a linguagem, como no GraphRAG (Edge et al., 2024). O objetivo é reduzir a alucinação, que Ji et al. (2023) descrevem como gerar conteúdo sem apoio na fonte.
+- **Prompt injection.** Greshake et al. (2023) mostram que instruções colocadas na entrada podem fazer o LLM ignorar o prompt de sistema. É o risco que testamos na aplicação, quando o estudante tenta fazer o paciente revelar o diagnóstico.
 
 ## Fonte de Dados Adicionais
 
@@ -139,11 +145,26 @@ A diferença de esquema é grande: o MACCROBAT anota tudo o que é clínico em c
 
 ## Modelo Lógico
 
-> A completar. A fase continua sendo um atributo do nó de evento (`phase`), agora com `phase_source = llm` quando vem do modelo de linguagem.
+![Modelo Lógico de Grafos](../project2/assets/images/modelo-logico-grafos.png)
+
+Os nós e arestas são os da etapa 2: `Case` e as entidades `Symptom`, `Exam`, `Condition` e `Treatment`; arestas `HAS_SYMPTOM`, `UNDERWENT_EXAM`, `DIAGNOSED_WITH` e `RECEIVED_TREATMENT` entre o caso e as entidades; `TREATS`, `INDICATES` e `BEFORE` entre entidades. A etapa 3 não cria tipos novos. Ela acrescenta atributos que registram de onde veio cada informação, para que a aplicação e as comparações saibam o que foi produzido por regra e o que foi produzido por modelo:
+
+| Elemento | Atributo | Valores | Significado |
+|---|---|---|---|
+| Entidade | `entity_source` | `lexicon`, `bert`, `llm` | quem encontrou a menção. As de `bert` e `llm` entram só quando não sobrepõem uma do léxico |
+| Entidade | `phase` | `ANTECEDENTE`, `APRESENTACAO`, `CURSO`, `SEGUIMENTO` | fase do relato, como na etapa 2 |
+| Entidade | `phase_source` | `regra`, `modelo` (etapa 2), `llm` (etapa 3) | quem decidiu a fase |
+| `TREATS`, `INDICATES` | `method` | `rules`, `naive_bayes`, `llm` | quem decidiu a relação. Quando regra e LLM concordam, fica `llm` |
+
+Na aplicação, cada entidade também recebe um estado de visibilidade, guardado na sessão e não no grafo: sintomas de `ANTECEDENTE` e `APRESENTACAO` ficam visíveis desde o início, exames ficam ocultos até serem pedidos, e condições e tratamentos ficam como gabarito, revelados só no debriefing.
 
 ## Análises que podem ser realizadas
 
-> A completar.
+- Onde o modelo de linguagem ganha das regras em cada frente (entidades, relações, fases), e quanto custa (chamadas, tempo, revisão).
+- Que tipos de entidade cada método encontra: os léxicos ficam com sintomas e exames frequentes; o LLM e o BiomedBERT treinado no MACCROBAT recuperam condições e tratamentos.
+- Quanto a referência da V2 subestima a precisão do LLM, revisando as entidades que ele achou fora da V2 ([`llm_fora_da_v2_para_revisao.csv`](outputs/evaluation/entities/llm_fora_da_v2_para_revisao.csv)).
+- Quais relações `TREATS` e `INDICATES` só existem graças ao LLM, e quais combinações (regras OU LLM) dão o melhor equilíbrio.
+- Para o ensino: quais exames o estudante pediu e quais omitiu antes de chegar ao diagnóstico, e se o paciente virtual responde só com o que está no grafo do caso.
 
 ## Ferramentas
 
@@ -213,6 +234,22 @@ A avaliação da fidelidade do paciente (grafo × texto cru) está em [Avaliaç�
 | Pedido de exame (aplicação) | Gemini `gemini-3.5-flash-lite` | temperatura 0, só quando o casamento por texto falha: devolve em JSON quais nós `Exam` ocultos correspondem ao pedido em PT/EN |
 | Avaliação do diagnóstico e da conduta (aplicação) | Gemini `gemini-3.5-flash-lite` | temperatura 0, saída JSON que compara a resposta do estudante às condições, aos tratamentos e às arestas `INDICATES`/`TREATS` do caso |
 
+Além dos modelos acima, que fazem parte do método, assistentes de IA foram usados em alguns momentos como ferramentas de apoio ao grupo:
+
+- **Código.** O Claude ajudou a escrever e revisar parte do código da aplicação e o script de avaliação da aplicação.
+- **Texto.** Rascunhos deste README e do roteiro da apresentação foram escritos com apoio do Claude e revisados pelo grupo.
+
 ## Referências Bibliográficas
 
-> A completar.
+- Agrawal, M.; Hegselmann, S.; Lang, H.; Kim, Y.; Sontag, D. (2022). Large language models are few-shot clinical information extractors. *Proceedings of EMNLP 2022*, 1998–2022.
+- Caufield, J. H.; Zhou, Y.; Bai, Y.; Liem, D. A.; Garlid, A. O.; Chang, K.-W.; Sun, Y.; Ping, P.; Wang, W. (2019). A Comprehensive Typing System for Information Extraction from Clinical Narratives. *medRxiv*. https://doi.org/10.1101/19009118
+- Devlin, J.; Chang, M.-W.; Lee, K.; Toutanova, K. (2019). BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding. *Proceedings of NAACL-HLT 2019*, 4171–4186.
+- Edge, D. et al. (2024). From Local to Global: A Graph RAG Approach to Query-Focused Summarization. *arXiv:2404.16130*.
+- Greshake, K.; Abdelnabi, S.; Mishra, S.; Endres, C.; Holz, T.; Fritz, M. (2023). Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection. *Proceedings of the 16th ACM Workshop on Artificial Intelligence and Security*, 79–90.
+- Gu, Y.; Tinn, R.; Cheng, H.; Lucas, M.; Usuyama, N.; Liu, X.; Naumann, T.; Gao, J.; Poon, H. (2021). Domain-Specific Language Model Pretraining for Biomedical Natural Language Processing. *ACM Transactions on Computing for Healthcare*, 3(1), 1–23.
+- Ji, Z. et al. (2023). Survey of Hallucination in Natural Language Generation. *ACM Computing Surveys*, 55(12), 1–38.
+- Nievas Offidani, M.; Roffet, F.; González Galtier, M. C.; Massiris, M.; Delrieux, C. (2025). An Open-Source Clinical Case Dataset for Medical Image Classification and Multimodal AI Applications. *Data*, 10(8), 123. https://doi.org/10.3390/DATA10080123
+- Pan, S.; Luo, L.; Wang, Y.; Chen, C.; Wang, J.; Wu, X. (2024). Unifying Large Language Models and Knowledge Graphs: A Roadmap. *IEEE Transactions on Knowledge and Data Engineering*, 36(7), 3580–3599.
+- Ratner, A.; Bach, S. H.; Ehrenberg, H.; Fries, J.; Wu, S.; Ré, C. (2017). Snorkel: Rapid Training Data Creation with Weak Supervision. *Proceedings of the VLDB Endowment*, 11(3), 269–282.
+- Reimers, N.; Gurevych, I. (2019). Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks. *Proceedings of EMNLP-IJCNLP 2019*, 3982–3992.
+- Wang, W.; Wei, F.; Dong, L.; Bao, H.; Yang, N.; Zhou, M. (2020). MiniLM: Deep Self-Attention Distillation for Task-Agnostic Compression of Pre-Trained Transformers. *Advances in NeurIPS 33*.
