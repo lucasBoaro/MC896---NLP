@@ -14,7 +14,7 @@ Notebooks do Google Colab (instruções em [`src/README.md`](src/README.md)):
 - [Relações com LLM](pipelines/notebooks/relacoes_llm_gemini.ipynb)
 - [Entidades com LLM e BiomedBERT (inclui o MACCROBAT)](pipelines/notebooks/entidades_llm_bert.ipynb)
 
-> A completar: link da aplicação.
+Aplicação local: [Paciente Virtual Clínico](src/app/README.md) (instalação e execução).
 
 ## Metodologia
 
@@ -185,7 +185,7 @@ A diferença de esquema é grande: o MACCROBAT anota tudo o que é clínico em c
 
 ### Aplicação
 
-> A completar (Henrique): paciente virtual.
+O Paciente Virtual Clínico simula uma consulta de anamnese e usa o grafo de conhecimento para liberar sintomas, responder a exames solicitados e avaliar diagnóstico e conduta. As instruções para instalar e executar localmente estão em [src/app/README.md](src/app/README.md).
 
 ## Como Modelos de Linguagem foram Usados
 
@@ -196,7 +196,7 @@ A diferença de esquema é grande: o MACCROBAT anota tudo o que é clínico em c
 | Relações `INDICATES` e `TREATS` | Gemini `gemini-3.5-flash-lite` | zero-shot, pergunta de sim ou não por par, relato inteiro no prompt |
 | Entidades | Gemini `gemini-3.5-flash-lite` | zero-shot, relato inteiro no prompt, resposta em JSON com trecho e tipo |
 | Entidades | BiomedBERT (`microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext`) | ajuste fino em classificação de tokens com rótulos fracos do extrator V1, com o MACCROBAT e com os dois juntos |
-| > a completar (aplicação) | | |
+| Paciente virtual | Gemini `gemini-3.5-flash-lite` | simulação de consulta baseada no grafo, com respostas limitadas aos fatos clínicos visíveis na sessão |
 
 ## Referências Bibliográficas
 
