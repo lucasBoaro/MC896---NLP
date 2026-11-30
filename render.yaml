@@ -1,0 +1,19 @@
+# Backend do Paciente Virtual (projeto 3) no Render, plano gratuito.
+# O frontend fica no GitHub Pages (project3/app/). O backend lê os grafos de
+# project2/ e project3/ deste repositório, por isso o build usa o repositório inteiro.
+services:
+  - type: web
+    name: paciente-virtual-mc896
+    runtime: python
+    plan: free
+    region: oregon
+    buildCommand: pip install -r project3/src/app/backend/requirements.txt
+    startCommand: cd project3/src/app/backend && uvicorn main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.7
+      - key: GEMINI_API_KEY
+        sync: false # preenchida no painel do Render, nunca no repositório
+      - key: MAX_CHAT_PER_SESSION
+        value: "30"

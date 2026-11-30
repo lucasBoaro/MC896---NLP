@@ -19,18 +19,27 @@ app = FastAPI(
     version="1.0.0",
 )
 
+# Origens locais de desenvolvimento + o site no GitHub Pages.
+# Outras origens podem ser acrescentadas com ALLOWED_ORIGINS="https://a,https://b".
+DEFAULT_ORIGINS = [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:5174",
+    "http://127.0.0.1:5174",
+    "https://lucasboaro.github.io",
+]
+EXTRA_ORIGINS = [o.strip() for o in os.getenv("ALLOWED_ORIGINS", "").split(",") if o.strip()]
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[
-        "http://localhost:5173",
-        "http://127.0.0.1:5173",
-        "http://localhost:5174",
-        "http://127.0.0.1:5174",
-    ],
-    allow_credentials=True,
+    allow_origins=DEFAULT_ORIGINS + EXTRA_ORIGINS,
+    allow_credentials=False,
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
+# Limite de mensagens por consulta, para que o site público não esgote a cota do Gemini
+MAX_CHAT_PER_SESSION = int(os.getenv("MAX_CHAT_PER_SESSION", "30"))
 
 # Carregamento 100% em memória ao iniciar o servidor
 graph_store = KnowledgeGraphStore()
@@ -92,6 +101,12 @@ def chat_with_patient(session_id: str, payload: ChatRequest) -> dict[str, Any]:
     session = session_manager.get_session(session_id)
     if not session:
         raise HTTPException(status_code=404, detail="Sessão de consulta não encontrada.")
+
+    if len(session.history) // 2 >= MAX_CHAT_PER_SESSION:
+        raise HTTPException(
+            status_code=429,
+            detail=f"Limite de {MAX_CHAT_PER_SESSION} mensagens por consulta atingido. Inicie um novo caso.",
+        )
 
     try:
         return session.chat(payload.message)
