@@ -119,3 +119,17 @@ http://localhost:5173
 | `POST` | `/sessions/{session_id}/chat` | Envia pergunta ao paciente virtual restrito aos `visible_nodes` |
 | `POST` | `/sessions/{session_id}/exams` | Solicita exame complementar (`{ "exam_query": "..." }`) e revela nós correspondentes |
 | `GET` | `/sessions/{session_id}/graph` | Retorna o subgrafo completo do caso, com os nós investigados na sessão marcados (sem chamar o LLM) |
+
+---
+
+## Publicação (GitHub Pages + Render)
+
+- **Backend** no [Render](https://render.com), plano gratuito, configurado em [`render.yaml`](../../../render.yaml) na raiz do repositório. A chave fica na variável de ambiente `GEMINI_API_KEY`, cadastrada no painel do Render. `MAX_CHAT_PER_SESSION` (padrão 30) limita as mensagens por consulta, para proteger a cota gratuita do Gemini. O servidor dorme após 15 minutos sem uso e leva cerca de 1 minuto para acordar.
+- **Frontend** no GitHub Pages, em `project3/app/`. Para gerar de novo depois de mudar o frontend:
+
+  ```bash
+  cd project3/src/app/frontend
+  npm run build:pages
+  ```
+
+  A URL do backend vem de [`frontend/.env.pages`](frontend/.env.pages). O CORS do backend já aceita `https://lucasboaro.github.io`; outras origens entram em `ALLOWED_ORIGINS`.

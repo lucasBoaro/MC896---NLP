@@ -14,7 +14,7 @@ Notebooks do Google Colab (instruções em [`src/README.md`](src/README.md)):
 - [Relações com LLM](pipelines/notebooks/relacoes_llm_gemini.ipynb)
 - [Entidades com LLM e BiomedBERT (inclui o MACCROBAT)](pipelines/notebooks/entidades_llm_bert.ipynb)
 
-Aplicação local: [Paciente Virtual Clínico](src/app/README.md) (instalação e execução).
+Aplicação on-line: [Paciente Virtual Clínico](https://lucasboaro.github.io/MC896---NLP/project3/app/). O servidor gratuito dorme sem uso, então a primeira abertura pode levar cerca de 1 minuto. Para rodar localmente: [instruções](src/app/README.md).
 
 ## Metodologia
 
