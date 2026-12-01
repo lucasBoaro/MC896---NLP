@@ -3,7 +3,7 @@
 
 ## Slides
 
-> A completar: link para `assets/slides/apresentacao-projeto3.pdf`.
+[Slides da parte 3 (PDF)](assets/slides/apresentacao-projeto3.pptx.pdf).
 
 ## Demonstração Executável
 
