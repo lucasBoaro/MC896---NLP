@@ -9,10 +9,10 @@
 
 Notebooks do Google Colab (instruções em [`src/README.md`](src/README.md)):
 
-- [Fases temporais com LLM](pipelines/notebooks/fases_llm_gemini.ipynb)
-- [Fases temporais com embeddings](pipelines/notebooks/fases_embeddings.ipynb)
-- [Relações com LLM](pipelines/notebooks/relacoes_llm_gemini.ipynb)
-- [Entidades com LLM e BiomedBERT (inclui o MACCROBAT)](pipelines/notebooks/entidades_llm_bert.ipynb)
+- [Fases temporais com LLM](pipelines/notebooks/fases_llm_gemini.ipynb) · [abrir no Colab](https://colab.research.google.com/github/lucasBoaro/MC896---NLP/blob/main/project3/pipelines/notebooks/fases_llm_gemini.ipynb)
+- [Fases temporais com embeddings](pipelines/notebooks/fases_embeddings.ipynb) · [abrir no Colab](https://colab.research.google.com/github/lucasBoaro/MC896---NLP/blob/main/project3/pipelines/notebooks/fases_embeddings.ipynb)
+- [Relações com LLM](pipelines/notebooks/relacoes_llm_gemini.ipynb) · [abrir no Colab](https://colab.research.google.com/github/lucasBoaro/MC896---NLP/blob/main/project3/pipelines/notebooks/relacoes_llm_gemini.ipynb)
+- [Entidades com LLM e BiomedBERT (inclui o MACCROBAT)](pipelines/notebooks/entidades_llm_bert.ipynb) · [abrir no Colab](https://colab.research.google.com/github/lucasBoaro/MC896---NLP/blob/main/project3/pipelines/notebooks/entidades_llm_bert.ipynb)
 
 Aplicação on-line: [Paciente Virtual Clínico](https://lucasboaro.github.io/MC896---NLP/project3/app/). O servidor gratuito dorme sem uso, então a primeira abertura pode levar cerca de 1 minuto. Para rodar localmente: [instruções](src/app/README.md).
 
@@ -145,7 +145,7 @@ A diferença de esquema é grande: o MACCROBAT anota tudo o que é clínico em c
 
 ## Modelo Lógico
 
-![Modelo Lógico de Grafos](../project2/assets/images/modelo-logico-grafos.png)
+![Modelo Lógico de Grafos](assets/images/modelo-logico-grafos.png)
 
 Os nós e arestas são os da etapa 2: `Case` e as entidades `Symptom`, `Exam`, `Condition` e `Treatment`; arestas `HAS_SYMPTOM`, `UNDERWENT_EXAM`, `DIAGNOSED_WITH` e `RECEIVED_TREATMENT` entre o caso e as entidades; `TREATS`, `INDICATES` e `BEFORE` entre entidades. A etapa 3 não cria tipos novos. Ela acrescenta atributos que registram de onde veio cada informação, para que a aplicação e as comparações saibam o que foi produzido por regra e o que foi produzido por modelo:
 
@@ -216,6 +216,14 @@ O **Paciente Virtual Clínico** ([`src/app/`](src/app/), FastAPI + React) transf
    - os nós `Exam` ficam ocultos até serem pedidos no painel de prontuário. O pedido é casado com os exames do caso por substring normalizada, um dicionário PT/EN de sinônimos e, se nada casar, pelo Gemini em modo JSON;
    - `Condition` e `Treatment` nunca entram no prompt do paciente, e as menções literais deles são mascaradas nas frases de evidência.
 3. **Grafo do caso** (`DebriefingGraph.jsx`). O botão "Ver Grafo do Caso" revela as condições e os tratamentos (o gabarito) e mostra o subgrafo interativo (`react-force-graph-2d`), que separa o que foi investigado na conversa do que ficou de fora e mostra, para cada nó, a fase, `phase_source` e `entity_source`. Dá para voltar à conversa e abrir o grafo de novo. Uma versão anterior pedia ao usuário um diagnóstico e uma conduta e os avaliava com o Gemini; ela foi retirada, porque o foco do projeto é o grafo e não o treino clínico.
+
+![Consultório virtual: conversa com o paciente e prontuário com os fatos liberados pelo grafo](assets/images/app_consultorio.png)
+
+*Consultório virtual: à esquerda, a conversa; à direita, o prontuário com os sintomas visíveis desde o início (com fase e origem, como `LLM`) e o pedido de exames.*
+
+![Grafo do caso: condições e tratamentos revelados e subgrafo interativo](assets/images/app_grafo.png)
+
+*Grafo do caso: condições e tratamentos (o gabarito) e o subgrafo interativo com as arestas `INDICATES`, `TREATS` e `BEFORE`.*
 
 A avaliação da fidelidade do paciente (grafo × texto cru) está em [Avaliação da aplicação](#avaliação-da-aplicação). Instalação e execução: [src/app/README.md](src/app/README.md).
 
